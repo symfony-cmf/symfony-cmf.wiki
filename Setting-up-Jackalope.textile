@@ -14,5 +14,4 @@ git submodule update
 * *Run phpunit* from the api-tests directory. You should have a lot of failed tests (hey, it's always a wip), but no exception. If you have something like this, it works (yeah, FAILURES are ok ;) ):
 FAILURES!
 Tests: 224, Assertions: 99, Failures: 8, Errors: 183, Incomplete: 6, Skipped: 10.
-
 (Note: Currently doesn't work with PHPUnit 3.5, use PHPUnit 3.4 (the latest stable release))
