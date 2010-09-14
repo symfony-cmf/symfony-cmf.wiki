@@ -146,6 +146,7 @@ h3. Cons
 
 h2. "eZ Publish":http://ez.no/ezpublish
 
+h3. Pros
 * Open Source
 * MVC
 * Extensible
@@ -158,3 +159,6 @@ h2. "eZ Publish":http://ez.no/ezpublish
 * Clustering support
 * Advanced policies system
 * Advanced caching system
+
+h3. Cons
+* Interface needs overhaul
