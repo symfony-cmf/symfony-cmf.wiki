@@ -1,4 +1,4 @@
-http://www.sympalphp.org
+"http://www.sympalphp.org":http://www.sympalphp.org
 
 h2. Pros
 *
