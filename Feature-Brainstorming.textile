@@ -1,4 +1,4 @@
-This page has been summarize on the [[Feature Voting]] page as well as things that were brought up else where. However there is now a "User Voice":http://symfonycmf.uservoice.com page where the actual features should be added and voting shall take place.
+This page has been summarize on the [[Feature Voting]] page as well as things that were brought up else where. However in order to better manage the voting process please add the items that are important to you to the issue tracker, where the final voting will take place.
 
 h2. Juan Madrigal
 
