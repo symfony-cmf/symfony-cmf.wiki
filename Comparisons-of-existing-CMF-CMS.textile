@@ -15,6 +15,18 @@ h3. Cons
 * Commercial Product
 * Hosted
 
+h2. "ModX Revolution":http://modxcms.com/
+
+h3. Pros
+* Interface
+* MVC API
+* Community
+* Documentation
+
+h3. Cons
+* Lack of LDAP/Active Directory/Open Directory Integration
+
+
 h2. "Apostrophe":http://www.apostrophenow.com/
 
 h3. Pros
