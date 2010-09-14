@@ -39,10 +39,11 @@ h2. Bruno Reis
 
 h2. David Buchmann
 * multilanguage with customisable behaviour (language fallback, only show requested language...)
-* content types with fields (=> doctrine integration)
+* a way to define what fields a node has (content type, best would be to use doctrine for definition and layout as much as possible)
 * allow for frontend editing or separate admin backend (clients sometimes insist on one or the other)
 * content publish workflows, revisions, diff, annotations
 * handle content deployments
+* general menu concept allowing more than one menu
 * allow for further plugins to handle various aspects of the cmf
 * something like the drupal "block" concept for placing information blocks in the layout?
 
