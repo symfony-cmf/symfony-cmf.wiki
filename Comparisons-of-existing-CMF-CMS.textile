@@ -63,6 +63,17 @@ h3. Cons
 * Commercial
 * Hosted
 
+h2. "Magento":http://www.magentocommerce.com/
+
+h3. Pros
+* Zend Framework
+* Built in shopping cart and Content Management
+* Very flexible extendable API
+* Opensource with optional commercial support
+
+h3. Cons
+* Community edition lacks features found in commercial offerring
+
 
 
 h2. "ExpressionEngine":http://expressionengine.com/
