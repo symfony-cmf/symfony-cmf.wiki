@@ -46,3 +46,15 @@ h2. Peter Manser
 * templating
 * automatic deployment (packaging?)
 * caching mechanism
+
+h2. Ryan Weaver
+* inline editing
+* (eventually) drafting of the content
+* centralized media management
+* support for multiple sites
+* content-routing mechanism (this isn't really a feature, but much more core to a CMF - it's the issue of having a specific url mapped to a specific set of content. That being said, if generic and made as a component, it would be neat to offer for use in normal Symfony2 apps)
+* users & roles system (permissions)
+* theming (perhaps called by a different name elsewhere - the ability to have a different template/stylesheets on a page-by-page or section-by-section basis)
+* API for retrieving and mutating content
+* templating / template creation (clients like drag-and-drop driven templates while developers like templates to be hardcoded where the client simply fills in the predefined area. I'm sure smarter people than I have thought about this problem.)
+* "inline objects". This is the idea that, in JCR-speak, nodes could be embedded right into the middle of content areas and then rendered within the content. I'm not sure if this is even a good idea or if someone smarter than me has implemented it. I created "sfInlineObject":http://github.com/weaverryan/sfInlineObjectPlugin to do this. It allows nodes to be referenced inside plain text without hardcoding (e.g. to create a link from one page to another, you'd embed an inline reference to the node and not just hard-code in its url)
