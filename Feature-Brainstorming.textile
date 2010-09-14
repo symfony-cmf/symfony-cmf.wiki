@@ -13,6 +13,7 @@ h2. Juan Madrigal
 * Themes
 * jQuery over Prototype
 * MongoDB support
+* Versioning
 
 h2. Frantisek Troster
 
