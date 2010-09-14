@@ -1,0 +1,3 @@
+If you want some useful articles and applications dealing with Jcr, you can go to the apache wiki page, lot of great stuff here : "JcrLinks":http://wiki.apache.org/jackrabbit/JcrLinks
+
+The liip team made presentation about Jackalope, JCR and PHP, check "their slides":http://slides.liip.ch/img/documents/20090923_jackalope_openexpo.pdf
