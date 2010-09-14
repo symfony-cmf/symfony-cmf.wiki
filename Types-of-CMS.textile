@@ -49,6 +49,8 @@ For users based in many offices working under the same umbrella company. Numbers
 
 Enterprise systems can contain millions of assets, including some sensitive data. Security and comprehensive advanced search is a must.
 
+Integration with other technologies is also a key concern, including CRMs and integrating and enriching data from various (legacy) sources like ERP systems and 3rd party webservices.
+
 h3. Example systems
 
 h4. Microsoft Sharepoint
