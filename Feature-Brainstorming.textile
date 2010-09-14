@@ -1,20 +1,4 @@
-This page has been summarize on the [[Feature Voting]] page as well as things that were brought up else where. However in order to better manage the voting process please add the items that are important to you to the issue tracker, where the final voting will take place.
-
-h2. Juan Madrigal
-
-* In-context/inline editing (See Slate CMS: http://slatecms.wvu.edu/)
-* Intuitive interface (Slate CMS, ExpressionEngine, and PyroCMS; avoid anything that looks like Drupal its very confusing for users)
-* Ability to update the CMS content with an IDE/Text Editor instead of solely using the web interface
-* Extensible plugin architecture
-* Optional capability to use XML/XSLT for building templates (See Symphony CMS: http://symphony-cms.com/)
-* Drag & drop media/files (See PimCore: http://www.pimcore.org/features/videos)
-* LDAP/Active Directory/Open Directory integration/account management
-* Multiple site support where users have their own personal space
-* Themes
-* jQuery over Prototype
-* MongoDB support
-* Versioning
-* Translation/Localization Engine
+Please list all the features you would like to see in the upcoming Symfony CMF. What I thought is we could write down all the features, have a discussion of what is really needed and should be part of the CMF. Than create a specification draft for each feature which would be followed by the developers responsible for the feature.
 
 h2. Frantisek Troster
 
@@ -98,3 +82,12 @@ h2. Vincent Jousse
 * I18n
 * ACL (fine granularity)
 * Media management (with webdav interface ?)
+
+h2. Ollie Harridge
+* The ability to define roles determining the functionality available in the backend. Examples are SEO specialists, content editors, managers, IT professionals, translators, etc who each must have their needs considered.
+* The ability to manage content objects as well as static pages. For example products, blog items, special offers, hotels etc. Pagination and filtering these lists should be made easy for the developer to manage in the templates. Front-end features like carousels of objects can be customised and added to any page.
+* Easy content movement between servers/environments
+* Powerful and fast searching, tagging and filtering of media (plus WebDav interface)
+* Workflow tools for user notification, content status and approval
+* Comprehensive preview/versioning - view the whole website at any version (past or future) including deleted pages and restructured navigation. Release management for managers to approve, plan, organise and put live a bunch of changes in the future or far future.
+* The option to restrict the type and design of content inside a template, to prevent the content editor from getting "creative" with the layout.
