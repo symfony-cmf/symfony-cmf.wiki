@@ -26,6 +26,7 @@ h2. Lukas Smith
 h2. Bruno Reis
 
 * ability to perform A/B tests on different contents using different templates/components as the variations and the events of the system as the conversions. 
+* have a support for a "namespaced" access control where you can define groups and credentials that are related to a specific namespace. This would help on multiple sites because we can relate some namespaces to a specific site. 
 
 h2. David Buchmann
 * multilanguage with customisable behaviour (language fallback, only show requested language...)
