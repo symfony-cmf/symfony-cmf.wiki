@@ -1,7 +1,52 @@
 Feel free to compare the various features of existing CMF/CMS and the pros and cons of features.
 
+h2. "Slate":http://slatecms.wvu.edu/
+
+h3. Pros
+* In-context/Inline Editing
+* Intuitive interface
+* Easily extendable via Plugin/Components
+* Content can be updated via IDE/Text Editor as well as web interface
+
+h3. Cons
+* Lack of built in LDAP/Active Directory/Open Directory
+
+h2. "ExpressionEngine":http://expressionengine.com/
+
+h3. Pros
+* Easily extendable via Plugin/Components
+* Great documentation and books are available
+
+h3. Cons
+* Interface was better in v1.6
+* Lack of built in LDAP/Active Directory/Open Directory
+* Lack of In-context/Inline Editing
+* Setting up multiple sites and managing needs to be improved upon
+
+h2. "Symphony":http://symphony-cms.com/
+
+h3. Pros
+* Clean looking interface
+* XML/XSLT Templates
+
+h3. Cons
+* Lack of built in LDAP/Active Directory/Open Directory
+* Lack of In-context/Inline Editing
+* Setting up multiple sites and managing needs to be improved upon
+
 h2. "Wordpress":http://wordpress.org/
 * One thing that's handy with Wordpress is that templates are not tied to specific datatypes. This is really handy as you don't need to extend or re-implement a datatype just so that you can have a different template.
 
 h2. "Silverstripe":http://www.silverstripe.org/
-* Clients always love Silverstripe's administration section.  It's desktop-app-esque and that's familiar to users.  We ("Pixel Fusion":http://pixelfusion.co.nz ) have created a similar interface for our internal Symfony CMF utilising Sencha's "ExtJS":http://www.sencha.com/products/js/
+* Clients always love Silverstripe's administration section.  It's desktop-app-esque and that's familiar to users.  We ("Pixel Fusion":http://pixelfusion.co.nz ) have created a similar interface for our internal Symfony CMF utilising Sencha's
+"ExtJS":http://www.sencha.com/products/js/
+
+h2. "PimCore":http://www.pimcore.org/
+
+h3. Pros
+* In-context/Inline Editing
+* Drag & Drop Media
+
+h3. Cons
+* Lack of built in LDAP/Active Directory/Open Directory
+* Interface needs work
