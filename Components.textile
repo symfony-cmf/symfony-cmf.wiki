@@ -25,21 +25,34 @@ h2. Non-CMF Components
 
 Important components that don't fall strictly under the category of CMF (e.g. aren't perfectly content-related). Please add more - the idea is the many of this bundles will need to be made (and made well) either by us, or others in the community (but ideally with significant feedback).
 
-* Menu bundle
+* *User management* (one WIP with "DoctrineUserBundle":http://symfony2bundles.org/knplabs/DoctrineUserBundle)
+symfony 1.x examples:
+  "sfDoctrineGuardPlugin":http://www.symfony-project.org/plugins/sfDoctrineGuardPlugin
+
+* *Menu system*
 symfony 1.x examples:
   "ioMenuPlugin":http://github.com/weaverryan/ioMenuPlugin
   "ioDoctrineMenuPlugin":http://github.com/weaverryan/ioDoctrineMenuPlugin
 
-* Image transformation bundle (may exist already with "ImagineBundle":http://symfony2bundles.org/avalanche123/ImagineBundle)
+* *Image transformation* (may exist already with "ImagineBundle":http://symfony2bundles.org/avalanche123/ImagineBundle)
 symfony 1.x examples:
   "sfImageTransformPlugin":http://www.symfony-project.org/plugins/sfImageTransformPlugin
   "sfImageTransformExtraPlugin":http://github.com/caefer/sfImageTransformExtraPlugin
 
-* Content filtering (should look to use "eZ Components Document":http://ezcomponents.org/docs/tutorials/Document)
+* *Content filtering* (should look to use "eZ Components Document":http://ezcomponents.org/docs/tutorials/Document)
 symfony 1.x example:
   "sfContentFilterPlugin":http://github.com/weaverryan/sfContentFilterPlugin
 
-* Asset combination/minification
+* *Asset combination/minification*
 symfony 1.x examples:
   "npAssetsOptimizerPlugin":http://github.com/n1k0/npAssetsOptimizerPlugin
   "swCombinePlugin":http://www.symfony-project.org/plugins/swCombinePlugin
+
+* *Asset dependency management*: The idea that something should manage asset dependencies (e.g. jquery meta requires jquery), asset paths (what is the path to "jquery") and allow interoperability between bundles (so that each bundle doesn't package and try to include the same asset over and over again).
+symfony 1.x examples:
+  "sfDynamicsPlugin":http://www.symfony-project.org/plugins/sfDynamicsPlugin
+  "sfAssetsManagerPlugin":http://www.symfony-project.org/plugins/sfAssetsManagerPlugin
+
+* *Object chooser*: a system to, at the very least, replace select widgets with a browsable & previewable library of any object in the system
+symfony 1.x examples:
+  (none) We use on internally, and there was another in-house solution mentioned at Symfony live during the CMS presentation. A very simple idea, but it does not seem to really be implemented.
