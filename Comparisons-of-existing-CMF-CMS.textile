@@ -73,6 +73,7 @@ h3. Pros
 
 h3. Cons
 * Community edition lacks features found in commercial offerring
+* Interface can be overwhelming
 
 h2. "ExpressionEngine":http://expressionengine.com/
 
