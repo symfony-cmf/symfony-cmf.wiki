@@ -1,7 +1,9 @@
 Welcome to the symfony-cmf wiki!
 
-For the moment, you can check how to setup a *Jackrabbit server* on your computer : [[Running a Jackrabbit server]]
+The aim of this project is to provide a Framework for Content Management on top of Symfony2.
+At this point we are considering to base the solution on top of the JCR specification in order to achieve separation of the frontend, storage and transport layers in order to enable people to pick and choose the right approaches for their CMS without having to reimplement various bundles over again just because they for example use a different storage server. This will also enable hybrid setups, where for example a PHP frontend gets content from a Java backend.
 
+For the moment, you can check how to setup a *Jackrabbit server* on your computer : [[Running a Jackrabbit server]]
 You can read some *documentation* about Jackrabbit, JCR and Jackalope one the [[Useful Links about JCR and Jackrabbit]] page.
 
-More to come soon.
+Here is an overview of [[Types of CMS]]. The [[Feature Brainstorming Page]] is meant to put down what people want to see supported, it will be structured later on to define the core features, but should also enable groups of peoples to find each other that have more niche features in mind. [[Useful Links about CMF/CMS]] features links about concepts in the CMF/CMS space.
