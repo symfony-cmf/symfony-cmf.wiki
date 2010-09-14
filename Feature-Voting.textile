@@ -1,3 +1,5 @@
+This is a summary of everything from the brainstorming page as well as things that were brought up else where. However there is now a "User Voice":http://symfonycmf.uservoice.com page where the actual features should be added and voting shall take place.
+
 * module/plugin system to ensure flexibility (including sensible dependency management)
 * ability to turn the apps into OS installable packages
 * simple clear API for developers to add new functionality or extend existing functionality as well as get a system up and running
