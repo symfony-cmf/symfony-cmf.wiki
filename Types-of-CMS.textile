@@ -84,3 +84,7 @@ Uses ExtJS for the admin area. Allows page building and intriguing social connec
 h4. MODx Revolution
 
 Not played with in depth (yet), but looks a very promising CMF. Would have used Doctrine had it been in existence when first planned.
+
+h4. pimcore
+
+Built on the Zend Framework and uses ExtJS for the frontend. Some really interesting features, including Webdav support for asset browsing and the ability to communicate with Java using the Java-PHP-Bridge, the Zend Java bridge and Apache Thrift.
