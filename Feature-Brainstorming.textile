@@ -1,5 +1,18 @@
 Please list all the features you would like to see in the upcoming Symfony CMF. What I thought is we could write down all the features, have a discussion of what is really needed and should be part of the CMF. Than create a specification draft for each feature which would be followed by the developers responsible for the feature.
 
+h2. Juan Madrigal
+
+* In-context/inline editing (See Slate CMS: http://slatecms.wvu.edu/)
+* Intuitive interface (Slate CMS, ExpressionEngine, and PyroCMS; avoid anything that looks like Drupal its very confusing for users)
+* Ability to update the CMS content with an IDE/Text Editor instead of solely using the web interface
+* Extensible plugin architecture
+* Optional capability to use XML/XSLT for building templates (See Symphony CMS: http://symphony-cms.com/)
+* Drag & drop media/files (See PimCore: http://www.pimcore.org/features/videos)
+* LDAP/Active Directory/Open Directory integration/account management
+* Multiple site support where users have their own personal space
+* Themes
+* jQuery over Prototype
+
 h2. Frantisek Troster
 
 * easily integrate CMF components into any project not only CMS, but also into intranet applications, where there could be use of easy content management
