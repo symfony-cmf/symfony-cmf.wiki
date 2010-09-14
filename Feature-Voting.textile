@@ -1,0 +1,40 @@
+* module/plugin system to ensure flexibility (including sensible dependency management)
+* ability to turn the apps into OS installable packages
+* simple clear API for developers to add new functionality or extend existing functionality as well as get a system up and running
+* RESTful API
+* separation of concerns (MVC)
+** which includes a properly separated view (any kind of templating possible: PHP, XML/XSLT etc.)
+** ability to reuse business logic with different persistence servers (RDBMS, NoSQL ..)
+* import/export mechanism for content(-subtrees)/configuration (dev<->staging<->production)
+* backup
+* replication (aka horizontal scaling)
+* multidomain support
+* multiple language (i18n, l10n) support
+** fallback to default language, if no translation available
+** customizable fallback behavior by preferred language or even user preferences
+* multilevel caches (Symphony ESI)
+* enable end users to build large parts of the website on their own via the admin tool to increase the target audience
+* social media integration aka opensocial/opengraph
+* single sign on (openID, facebook connect etc.)
+* centralized media/asset management
+** ability to manage content from other clients (for example via webdav)
+** efficient handling for public, secret and ACL controlled content
+* ability to set optional workflow definitions 
+** are there standardized methods/languges to define workflows? (azcWorkflow?)
+** GUI support for simple editorial process
+** audit trail (who, when, why, what)
+** content change staging (ability to keep a previous version visible on the site, while preparing changes)
+* access permissions (ACL)
+** ability to show custom content per user/group/role under the same URL (to enable a/b testing)
+* focus on usability in all aspects of the system
+** clearly separate the parts of the backend providing developer tools versus editor content admnistration
+* themeable Websites (same website, different look (see http://www.csszengarden.com) )
+** LESS/SASS (variables in CSS as the default approach to bundled styles)
+* different output modes (PDF, Atom, RSS, etc)
+* powerful content and content structure management tools
+** visioning
+** ability to preview page changes
+** drag&drop site page structure management
+** support inline editing
+** ability integrate reoccurring (dynamic) content on several pages (aka widget/snippet library)
+* support split frontend (website) and backend (administration) (-> ability to run both on separate servers)
