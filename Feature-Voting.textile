@@ -16,7 +16,7 @@ This is a summary of everything from the [[Feature Brainstorming]] page as well 
 ** fallback to default language, if no translation available
 ** customizable fallback behavior by preferred language or even user preferences
 ** XLIFF import & export of multilingual content for integration with Translation Management platforms used by professional translation agencies, this helps large organisations with volume of content that needs to be translated in multiple languages. Also, this will allow creation of a translation workflow within the CMS where the export of source content for the translation agency and importing of translated content can become an intermediate step between authoring and publishing allowing users to keep their content consistent across multiple languages.
-* multilevel caches (Symphony ESI)
+* multilevel caches (Symfony ESI)
 * enable end users to build large parts of the website on their own via the admin tool to increase the target audience
 * social media integration aka opensocial/opengraph
 * single sign on (openID, facebook connect etc.)
