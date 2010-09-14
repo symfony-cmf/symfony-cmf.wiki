@@ -1,7 +1,19 @@
 "http://diem-project.org":http://diem-project.org
 
 h2. Pros
-*
+* Good UI with the "hey it's cool" effect
+* Compromise between an administration interface and an inline editable page: admin forms can be opened on the frontend. It avoids some problems with inline editing and website layout
+* Improved admin interface
+* Documentation and Lorem Ipsum tutorial: a good way to start with diem (like Jobeet)
+* All the Diem related stuff is on Github (website and documentation too), you can modify and fork it as you want
+* People available for support (on the IRC channel or mailing list)
 
 h2. Cons
-*
+* Most of the plugins require Diem to work: lot of work that can't be shared with the community
+* Lack of developer API
+* Lack of a real flexible layout engine (will come with 5.2)
+* Not efficient on large websites: Page structure in the database is heavy
+* Documentation: hard to keep up to date for ornicar, wich is the only one to master the core of Diem
+
+h2. Team
+* "http://github.com/diem-project/diem/blob/master/COPYRIGHT":http://github.com/diem-project/diem/blob/master/COPYRIGHT
