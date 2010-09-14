@@ -27,6 +27,13 @@ h2. Bruno Reis
 
 * ability to perform A/B tests on different contents using different templates/components as the variations and the events of the system as the conversions. 
 * have a support for a "namespaced" access control where you can define groups and credentials that are related to a specific namespace. This would help on multiple sites because we can relate some namespaces to a specific site. 
+* allow user defined node types 
+* auto generation of ui components for specific node types. 
+* a good way to contol acces to specific contents and content groups (not only to specific features). 
+* a ui for frontend layout with the possibility to add and configure components to slots (I  like a lot Diem´s approach on this with the DnD)
+* a very good integrated search with support for faceted search, highlight, synonyms, stop words ...
+* easy acess to different renderings of nodes using a rest api (I don´t know if it´s a JCR standard, but like the Day approach of using a content addres and a rendering "sufix". Something like /projects/symfony-cms/features.html and /projects/symfony-cms/features.simpleList.html  )
+
 
 h2. David Buchmann
 * multilanguage with customisable behaviour (language fallback, only show requested language...)
