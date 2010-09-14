@@ -33,9 +33,9 @@
 ** LESS/SASS (variables in CSS as the default approach to bundled styles)
 * different output modes (PDF, Atom, RSS, etc)
 * powerful content and content structure management tools
-* versioning
+* *versioning
 ** ability to preview page changes
 ** drag&drop site page structure management
-* support inline editing
+** support inline editing
 ** ability integrate reoccurring (dynamic) content on several pages (aka widget/snippet library)
 * support split frontend (website) and backend (administration) (-> ability to run both on separate servers)
