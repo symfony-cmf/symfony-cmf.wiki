@@ -71,3 +71,12 @@ h2. Ryan Weaver
 h2. Jonathan H. Wage
 * Developer UI for rapid CMS application development similar to what you can do with other popular CMS like Drupal where lots of the development is done in the UI and less in the code. This widens the scope of the type of developer that can use the CMS from drupal type developers to senior web application architects.
 * Clear separation of developer UI and Client/Editor UI and never mixing the two.
+
+h2. Vincent Jousse
+* Easy data/content synchronization between dev/stage env and prod
+* Content management interface which does not limit the design possibilities. That is to say: not only inline editing (imho, apostrophe websites are easily recognizable)
+* Easy and documented plugin/bundle/whateveryouwant interface/api: we must attract developers of addons
+* Attractive UI: not only in term of appearance, but also in term of usability
+* I18n
+* ACL (fine granularity)
+* Media management (with webdav interface ?)
