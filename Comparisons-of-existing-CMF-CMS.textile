@@ -143,3 +143,18 @@ h3. Pros
 h3. Cons
 * Lack of built in LDAP/Active Directory/Open Directory
 * Interface needs work
+
+h2. "eZ Publish":http://ez.no/ezpublish
+
+* Open Source
+* MVC
+* Extensible
+* Content meta model with possibility to define different pages types
+* Worklfow and Trigger
+* OpenOffice import/export
+* Webdav support to upload documents and images
+* Community
+* Frontend editing
+* Clustering support
+* Advanced policies system
+* Advanced caching system
