@@ -35,3 +35,14 @@ h2. David Buchmann
 * handle content deployments
 * allow for further plugins to handle various aspects of the cmf
 * something like the drupal "block" concept for placing information blocks in the layout?
+
+h2. Peter Manser
+* multilanguage support
+* social media integration
+* RSS / API
+* users & roles system (permissions)
+* moderation features
+* (nice) file handling (user upload like video, audio, picture, ...)
+* templating
+* automatic deployment (packaging?)
+* caching mechanism
