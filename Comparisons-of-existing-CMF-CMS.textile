@@ -164,15 +164,19 @@ h3. Cons
 * Interface needs overhaul
 * Lack of built in LDAP/Active Directory/Open Directory
 
-h2."Drupal":http://www.drupal.org
+h2. "Drupal":http://www.drupal.org
 
 h3. Pros
 * Massive use base
 * Massive archive of modules to extend the core
 * You can almost build a complete, complex, website not even touching the code
 * OpenSource
+* "Everything is a node" makes it easy to understand the concept for an user
 
 h3. Cons
 * Not MVC
 * Not (yet) fully ready for PHP 5.3.x
 * Modules aren't moderated very well
+* "Everything is a node" makes it hard to do special enhancements
+* "Everything is a node" together with lack of decent architecture makes database model nasty
+* "Everything is a node" makes it hard to tweak db performance
