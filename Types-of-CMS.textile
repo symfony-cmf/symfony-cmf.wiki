@@ -38,7 +38,30 @@ Not sure if a medium one or an large/enterprise system - can be use for both. Th
 
 h2. Large CMS
 
-[Someone else needs to fill in - I have no expertise with enterprise systems]
+For users based in many offices working under the same umbrella company. Numbers of concurrent users can be in the 100s with separate websites for each office in a range of languages. There are users with different specialities who need different interfaces depending on their jobs. Roles include:
+* SEO specialists (who needs to edit link titles, page titles, descriptions, google analytics custom variables etc)
+* Content Editors (who write content)
+* Content Managers (requests content, handles navigation, sanity checks and puts live)
+* Managers (who want activity reports)
+* IT department (who want super-user access)
+* Translators 
+* Designers (who create and tag images)
+
+Enterprise systems can contain millions of assets, including some sensitive data. Security and comprehensive advanced search is a must.
+
+h3. Example systems
+
+h4. Microsoft Sharepoint
+
+http://sharepoint.microsoft.com
+
+h4. Alfresco
+
+http://www.alfresco.com
+
+h4. Day
+
+http://www.day.com/day/en/products.html
 
 h2. CMS with Ecommerce
 
