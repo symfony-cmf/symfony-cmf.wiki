@@ -1,0 +1,12 @@
+You need a working and *running* version of a Jackrabbit server on localhost, port 8080. See the [[Running a Jackrabbit server]] page.
+
+* *Download the test workspace* on the Liip wiki : "https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2":https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2
+
+Unpack and copy the tests directory into your jackrabbit/workspaces/ directory
+
+* *Clone the jackalope project*
+git clone git://github.com/jackalope/jackalope.git
+
+* *Run phpunit* from the jackalope root dir to test if jackalope is working fine (it should)
+
+_To do: document how to have a working version of the api-tests (submodule url is the private one for now)_
