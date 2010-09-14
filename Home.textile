@@ -6,4 +6,4 @@ At this point we are considering to base the solution on top of the JCR specific
 For the moment, you can check how to setup a *Jackrabbit server* on your computer : [[Running a Jackrabbit server]]
 You can read some *documentation* about Jackrabbit, JCR and Jackalope one the [[Useful Links about JCR and Jackrabbit]] page.
 
-Here is an overview of [[Types of CMS]]. The [[Feature Brainstorming Page]] is meant to put down what people want to see supported, it will be structured later on to define the core features, but should also enable groups of peoples to find each other that have more niche features in mind. [[Useful Links about CMF/CMS]] features links about concepts in the CMF/CMS space.
+The [[Types of CMS]] page gives an overview of the types of CMS that are out there and should help us better define the requirements for the CMF. The [[Feature Brainstorming Page]] is meant to put down what people want to see supported, it will be structured later on to define the core features, but should also enable groups of peoples to find each other that have more niche features in mind. [[Useful Links about CMF/CMS]] features links about concepts in the CMF/CMS space.
