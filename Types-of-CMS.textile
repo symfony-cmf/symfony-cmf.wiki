@@ -36,19 +36,19 @@ h4. Drupal
 
 Not sure if a medium one or an large/enterprise system - can be use for both. Those of us who know the curse of so many module know what the bundle system we design must avoid.
 
-h3. Large CMS
+h2. Large CMS
 
 [Someone else needs to fill in - I have no expertise with enterprise systems]
 
-h3. CMS with Ecommerce
+h2. CMS with Ecommerce
 
 It appears only large ecommerce packages (and by this I mean larger than Magento) include a fully integrated CMS, rather than a bolt-on for static pages. In our minds the whole site should be content-managed, and products inserted into the CMS, rather than CMS pages linked to from the 'core' catalog system. This allows the user experience to be customised, and makes it possible for the site to stand out further, be better search engine optimised, and relate to prospective purchasers in a way that traditional category/product tree systems can't.
 
-h3. Web application
+h2. Web application
 
 Our experiences with clients who want to micromanage their web applications has convinced us that some form of CMS for every screen is vital - a way to let the client manage all language strings in an application, and possibly switch out images and blocks/components within the website.
 
-h3. Existing CMS's to refer to
+h2. Existing CMS's to refer to
 
 For UI Design
 For user interface design for the manager, these are the systems I have bookmarked and think we can learn from:
