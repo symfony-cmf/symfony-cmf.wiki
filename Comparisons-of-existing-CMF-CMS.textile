@@ -172,6 +172,7 @@ h3. Pros
 * You can almost build a complete, complex, website not even touching the code
 * OpenSource
 * "Everything is a node" makes it easy to understand the concept for an user
+* Easy to start, no "programming" skills needed
 
 h3. Cons
 * Not MVC
