@@ -12,6 +12,7 @@ h2. Juan Madrigal
 * Multiple site support where users have their own personal space
 * Themes
 * jQuery over Prototype
+* MongoDB support
 
 h2. Frantisek Troster
 
