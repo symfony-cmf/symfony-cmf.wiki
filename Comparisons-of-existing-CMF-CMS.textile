@@ -20,7 +20,7 @@ h2. "ModX Revolution":http://modxcms.com/
 h3. Pros
 * Interface
 * MVC API
-* "MVC2":http://rtfm.modx.com/display/revolution20/Developer+Introduction
+* "MVC2":http://rtfm.modx.com/display/revolution20/Developer+Introduction#DeveloperIntroduction-WhatisMVC²%3F
 * Community
 * Documentation
 
