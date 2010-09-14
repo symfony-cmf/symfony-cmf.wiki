@@ -1,10 +1,16 @@
 So as to not compete with other Symfony2 bundles, CMF components should be limited to functionality that is exclusively related to content management.  If an existing bundle fulfils requirements, we should endeavour to co-operate with the team developing that bundle rather duplicating their efforts (eg: DoctrineUserBundle for user management).
 
-*Content Repository*
+*Content Repository Client API*
 JCR compatible interfaces, common functionality and unit tests.
 
-*Content Repository - Doctrine*
-The standard backend, using PHP and Doctrine.
+*Content Repository Client - Jackalope*
+The standard client.
 
-*Content Repository - Jackrabbit*
-Jackrabbit backend. Powered by Jackalope?
+*Content Repository Transport - Jackalope Davex*
+Transport layer implementing the extended Webdav protocol Davex
+
+*Content Repository Backend - Doctrine*
+The standard backend, using PHP and Doctrine (there might be a need for a RDBMS and NoSQL or even a hybrid).
+
+*Content Repository Transport - Native PHP*
+Transport layer that directly makes an instance of the PHP backend and passes the fetched objects back in a single process context
