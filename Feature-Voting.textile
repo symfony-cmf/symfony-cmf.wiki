@@ -15,6 +15,7 @@ This is a summary of everything from the [[Feature Brainstorming]] page as well 
 * multiple language (i18n, l10n) support/translation engine
 ** fallback to default language, if no translation available
 ** customizable fallback behavior by preferred language or even user preferences
+** XLIFF import & export of multilingual content for integration with Translation Management platforms used by professional translation agencies, this helps large organisations with volume of content that needs to be translated in multiple languages. Also, this will allow creation of a translation workflow within the CMS where the export of source content for the translation agency and importing of translated content can become an intermediate step between authoring and publishing allowing users to keep their content consistent across multiple languages.
 * multilevel caches (Symphony ESI)
 * enable end users to build large parts of the website on their own via the admin tool to increase the target audience
 * social media integration aka opensocial/opengraph
@@ -36,9 +37,11 @@ This is a summary of everything from the [[Feature Brainstorming]] page as well 
 ** LESS/SASS (variables in CSS as the default approach to bundled styles)
 * different output modes (PDF, Atom, RSS, etc)
 * powerful content and content structure management tools
-* *versioning
+** Inline layout editing with similar to Diem with drag & drop zones and widgets.
+** versioning
 ** ability to preview page changes
 ** drag&drop site page structure management
 ** support inline editing
 ** ability integrate reoccurring (dynamic) content on several pages (aka widget/snippet library)
 * support split frontend (website) and backend (administration) (-> ability to run both on separate servers)
+* WURFL driven Content Adaptation support for controlling view rendering on Mobile phones and other devices.
