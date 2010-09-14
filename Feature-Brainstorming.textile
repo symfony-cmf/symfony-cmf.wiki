@@ -33,7 +33,8 @@ h2. Bruno Reis
 * a ui for frontend layout with the possibility to add and configure components to slots (I  like a lot Diem´s approach on this with the DnD)
 * a very good integrated search with support for faceted search, highlight, synonyms, stop words ...
 * easy acess to different renderings of nodes using a rest api (I don´t know if it´s a JCR standard, but like the Day approach of using a content addres and a rendering "sufix". Something like /projects/symfony-cms/features.html and /projects/symfony-cms/features.simpleList.html  )
-
+* Easy versioning, reverting to old content, contibutors list to contents. 
+* A nice to use customizable workflow toll. 
 
 h2. David Buchmann
 * multilanguage with customisable behaviour (language fallback, only show requested language...)
