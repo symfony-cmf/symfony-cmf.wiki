@@ -74,8 +74,6 @@ h3. Pros
 h3. Cons
 * Community edition lacks features found in commercial offerring
 
-
-
 h2. "ExpressionEngine":http://expressionengine.com/
 
 h3. Pros
@@ -98,6 +96,21 @@ h3. Cons
 * Lack of built in LDAP/Active Directory/Open Directory
 * Lack of In-context/Inline Editing
 * Setting up multiple sites and managing needs to be improved upon
+
+h2. "MailChimp":http://www.mailchimp.com/features
+
+h3. Pros
+* Email CMS/Manager
+* Easy system for creating email templates
+* Built in address book/contacts manager
+* Built in Web Analytics
+* Intuitive Interface
+
+h2. Cons
+* Lacks full CMS capabilities
+* Commercial
+* Hosted
+
 
 h2. "Wordpress":http://wordpress.org/
 * One thing that's handy with Wordpress is that templates are not tied to specific datatypes. This is really handy as you don't need to extend or re-implement a datatype just so that you can have a different template.
