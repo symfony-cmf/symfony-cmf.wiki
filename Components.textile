@@ -61,3 +61,5 @@ symfony 1.x examples:
 symfony 1.x examples:
   "sfEleAdminI18nPlugin":http://www.symfony-project.org/plugins/sfEleAdminI18nPlugin allows the strings to be allocated to categories and sub-categories for easy navigation in the editor.
   "mgI18nPlugin":http://www.symfony-project.org/plugins/mgI18nPlugin is a databased translation editor that finds strings on the current page and displays them in the web debug bar for editing.
+
+* *UI/Theme*: a system to provide unified concept to create themes. It should also provide a JS framework and one for CSS.
