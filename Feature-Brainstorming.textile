@@ -26,3 +26,12 @@ h2. Lukas Smith
 h2. Bruno Reis
 
 * ability to perform A/B tests on different contents using different templates/components as the variations and the events of the system as the conversions. 
+
+h2. David Buchmann
+* multilanguage with customisable behaviour (language fallback, only show requested language...)
+* content types with fields (=> doctrine integration)
+* allow for frontend editing or separate admin backend (clients sometimes insist on one or the other)
+* content publish workflows, revisions, diff, annotations
+* handle content deployments
+* allow for further plugins to handle various aspects of the cmf
+* something like the drupal "block" concept for placing information blocks in the layout?
