@@ -1,1 +1,10 @@
 So as to not compete with other Symfony2 bundles, CMF components should be limited to functionality that is exclusively related to content management.  If an existing bundle fulfils requirements, we should endeavour to co-operate with the team developing that bundle rather duplicating their efforts (eg: DoctrineUserBundle for user management).
+
+*Content Repository*
+JCR compatible interfaces, common functionality and unit tests.
+
+*Content Repository - Doctrine*
+The standard backend, using PHP and Doctrine.
+
+*Content Repository - Jackrabbit*
+Jackrabbit backend. Powered by Jackalope?
