@@ -1,6 +1,7 @@
 "http://diem-project.org":http://diem-project.org
 
 h2. Pros
+* Uses Symfony Dependency Injection Container
 * Good UI with the "hey it's cool" effect
 * Compromise between an administration interface and an inline editable page: admin forms can be opened on the frontend. It avoids some problems with inline editing and website layout
 * Improved admin interface
