@@ -56,3 +56,8 @@ symfony 1.x examples:
 * *Object chooser*: a system to, at the very least, replace select widgets with a browsable & previewable library of any object in the system
 symfony 1.x examples:
   (none) We use on internally, and there was another in-house solution mentioned at Symfony live during the CMS presentation. A very simple idea, but it does not seem to really be implemented.
+
+* *I18n Editor*: a system to allow translators to easily find and translate static strings. Preferably with a list of pages that are affected by the change.
+symfony 1.x examples:
+  "sfEleAdminI18nPlugin":http://www.symfony-project.org/plugins/sfEleAdminI18nPlugin allows the strings to be allocated to categories and sub-categories for easy navigation in the editor.
+  "mgI18nPlugin":http://www.symfony-project.org/plugins/mgI18nPlugin is a databased translation editor that finds strings on the current page and displays them in the web debug bar for editing.
