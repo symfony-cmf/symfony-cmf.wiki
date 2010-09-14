@@ -1,7 +1,20 @@
 "http://www.apostrophenow.com/":http://www.apostrophenow.com/
 
 h2. Pros
-*
+* Symfony-based
+* Open source
+* In-context inline editing
+* Intuitive interface
+* Integrated blogging and content reuse
+* Versioning
+* Easy integration with other Symfony code
+* Extension mechanisms built on Symfony tools like actions, components, templates and partials
+* Strong media repository
+* YouTube API integration
+* Active developer community
+* Per-page user permissions
+* In production use
+* Stable and mature
 
 h2. Cons
-*
+* Current version is Symfony 1.4-based; will be rewritten for 2.0 as/when 2.0 stabilizes
