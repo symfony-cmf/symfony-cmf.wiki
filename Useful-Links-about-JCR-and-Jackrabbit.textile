@@ -4,7 +4,7 @@ bq. Content Repository API for Java (JCR) is a specification for a Java platform
 
 "Version 3 aka JCR-333":http://jcp.org/en/jsr/detail?id=333 of the JCR specification is currently being worked on and aims for a 2012 final release.
 
-If you want some useful articles and applications dealing with Jcr, you can go to the apache wiki page, lot of great stuff the "jackrabbit links on the apache wiki":http://wiki.apache.org/jackrabbit/JcrLinks
+If you want some useful articles and applications dealing with Jcr, you can go to the apache wiki page, lot of great stuff here: "jackrabbit links":http://wiki.apache.org/jackrabbit/JcrLinks
 
 The liip team made presentation about Jackalope, JCR and PHP, check "their slides":http://slides.liip.ch/img/documents/20090923_jackalope_openexpo.pdf
 
