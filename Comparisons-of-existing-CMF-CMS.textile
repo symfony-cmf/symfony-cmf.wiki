@@ -3,5 +3,5 @@ Feel free to compare the various features of existing CMF/CMS and the pros and c
 h2. "Wordpress":http://wordpress.org/
 * One thing that's handy with Wordpress is that templates are not tied to specific datatypes. This is really handy as you don't need to extend or re-implement a datatype just so that you can have a different template.
 
-h3. "Silverstripe":http://www.silverstripe.org/
+h2. "Silverstripe":http://www.silverstripe.org/
 * Clients always love Silverstripe's administration section.  It's desktop-app-esque and that's familiar to users.  We ("Pixel Fusion":http://pixelfusion.co.nz ) have created a similar interface for our internal Symfony CMF utilising Sencha's "ExtJS":http://www.sencha.com/products/js/
