@@ -91,3 +91,9 @@ h2. Ollie Harridge
 * Workflow tools for user notification, content status and approval
 * Comprehensive preview/versioning - view the whole website at any version (past or future) including deleted pages and restructured navigation. Release management for managers to approve, plan, organise and put live a bunch of changes in the future or far future.
 * The option to restrict the type and design of content inside a template, to prevent the content editor from getting "creative" with the layout.
+
+h2. Marek Trylinski
+ * managing content in time
+ * use html5boilerplate
+ * web installer
+ * great WYSIWYG
