@@ -2,7 +2,6 @@
 
 h2. Pros
 * Uses Symfony Dependency Injection Container
-* Good UI with the "hey it's cool" effect
 * Compromise between an administration interface and an inline editable page: admin forms can be opened on the frontend. It avoids some problems with inline editing and website layout
 * Improved admin interface
 * Documentation and Lorem Ipsum tutorial: a good way to start with diem (like Jobeet)
@@ -10,6 +9,7 @@ h2. Pros
 * People available for support (on the IRC channel or mailing list)
 
 h2. Cons
+* Unintuitive cluttered user interface
 * Most of the plugins require Diem to work: lot of work that can't be shared with the community
 * Lack of developer API
 * Lack of a real flexible layout engine (will come with 5.2)
