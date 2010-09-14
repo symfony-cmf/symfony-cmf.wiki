@@ -11,3 +11,11 @@ The liip team made presentation about Jackalope, JCR and PHP, check "their slide
 "*PHP interfaces*":http://github.com/k-fish/PHPCR for the *JCR API* (from the typo3 project)
 *A PHP client* for JCR (work in progress): the "*Jackalope* project":https://fosswiki.liip.ch/display/jackalope/Home 
 A set of "*Jackalope API Tests*":http://github.com/jackalope/jackalope-api-tests
+
+*Content Modeling*
+
+"David's Model: A guide for content modeling":http://wiki.apache.org/jackrabbit/DavidsModel
+
+*JCR and RDBMS*
+
+"JCR or RDBMS - why, when, how?":http://www.scribd.com/doc/11163161/JCR-or-RDBMS-why-when-how
