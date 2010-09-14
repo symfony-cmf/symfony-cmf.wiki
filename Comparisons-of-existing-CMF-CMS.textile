@@ -21,7 +21,7 @@ h3. Cons
 * Interface was better in v1.6
 * Lack of built in LDAP/Active Directory/Open Directory
 * Lack of In-context/Inline Editing
-* Setting up multiple sites and managing needs to be improved upon
+* Setting up multiple sites and managing them needs to be improved upon
 
 h2. "Symphony":http://symphony-cms.com/
 
