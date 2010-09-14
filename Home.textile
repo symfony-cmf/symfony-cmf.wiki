@@ -1,1 +1,5 @@
 Welcome to the symfony-cmf wiki!
+
+For the moment, you can just check how to setup a *Jackrabbit server* on your computer : [[Running a Jackrabbit server]]
+
+More to come soon.
