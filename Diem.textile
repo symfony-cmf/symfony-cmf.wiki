@@ -1,4 +1,4 @@
-http://diem-project.org
+"http://diem-project.org":http://diem-project.org
 
 h2. Pros
 *
