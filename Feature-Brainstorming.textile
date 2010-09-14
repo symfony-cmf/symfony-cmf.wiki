@@ -14,3 +14,8 @@ Please list all the features you would like to see in the upcoming Symfony CMF. 
 
 *Pablo Godel*
 - provides RESTful API to manage pages/content
+
+*Lukas Smith*
+- ability to easy move content/configuration between dev-staging-production in all directions
+- target users are end users and developers with end users being responsible for content, and developers for business logic and configuration (no need to enable end users to "program" the web site)
+- "enterprise" features like i18n, l10n, versioning, workflows, ACLs etc.
