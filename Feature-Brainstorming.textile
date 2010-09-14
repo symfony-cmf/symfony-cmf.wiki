@@ -97,3 +97,8 @@ h2. Marek Trylinski
  * use html5boilerplate
  * web installer
  * great WYSIWYG
+
+h2. Tom Boutell
+ * Ease of deployment: I should not need dozens of externals beyond Symfony to deploy a basic CMS built on this
+ * PHP-based options for all required components (upgrade paths to harder-to-install tools are fine)
+ * Easy things should be easy, hard things should be possible/findable if you are looking for them; don't drown the system in a blizzard of features, all presented as equally important
