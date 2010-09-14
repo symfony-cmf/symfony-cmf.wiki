@@ -1,0 +1,5 @@
+I found these experience "concept slides":http://www.slideshare.net/wrybit/typo3-50-experience-concept for Typo3 v5 Phoenix, which point out some good user flows
+
+The "typo3 UI team page":http://typo3.org/teams/usability/t35ui/ also contains a fair bit on interesting information
+
+This "screencast":http://www.day.com/day/en/resources/video/develop-webapp-content-repository.html#body-video about day.com's JCR solution for developers useful.
