@@ -43,6 +43,7 @@ h2. "Slate":http://slatecms.wvu.edu/
 h3. Pros
 * In-context inline editing
 * Intuitive interface
+* Multiple site management/support
 * Easily extendable via Plugin/Components
 * Content can be updated via IDE/Text Editor as well as web interface
 * Versioning
