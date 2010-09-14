@@ -15,8 +15,6 @@ h3. Cons
 * Commercial Product
 * Hosted
 
-
-
 h2. "Apostrophe":http://www.apostrophenow.com/
 
 h3. Pros
@@ -38,6 +36,7 @@ h3. Cons
 * Current version is Symfony 1.4-based; will be rewritten for 2.0 as/when 2.0 stabilizes
 * Installion is complex
 * Interface needs work
+* Lack of LDAP/Active Directory/Open Directory Integration
 
 
 h2. "Slate":http://slatecms.wvu.edu/
@@ -50,7 +49,7 @@ h3. Pros
 * Versioning
 
 h3. Cons
-* Lack of built in LDAP/Active Directory/Open Directory
+* Lack of LDAP/Active Directory/Open Directory Integration
 
 h2. "ExpressionEngine":http://expressionengine.com/
 
