@@ -11,6 +11,7 @@ This is a summary of everything from the [[Feature Brainstorming]] page as well 
 * backup
 * replication (aka horizontal scaling)
 * multidomain support
+* build system to publish content to development, staging and production server
 * multiple language (i18n, l10n) support/translation engine
 ** fallback to default language, if no translation available
 ** customizable fallback behavior by preferred language or even user preferences
