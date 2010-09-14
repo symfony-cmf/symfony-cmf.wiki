@@ -14,3 +14,6 @@ As a result:
 Some relevant links about Jackrabbit:
 http://wiki.apache.org/jackrabbit/DataStore
 http://wiki.apache.org/jackrabbit/PersistenceManagerFAQ
+
+Some thoughts:
+ - Since RDBMS and even NoSQL are not really ideal for tree traversal, the solution might be to keep the tree structure in some cache (APC, memcache, XML, YAML, PHP Array).
