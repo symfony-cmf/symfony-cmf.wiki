@@ -162,3 +162,4 @@ h3. Pros
 
 h3. Cons
 * Interface needs overhaul
+* Lack of built in LDAP/Active Directory/Open Directory
