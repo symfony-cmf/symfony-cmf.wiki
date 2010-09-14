@@ -1,12 +1,28 @@
 Feel free to compare the various features of existing CMF/CMS and the pros and cons of features.
 
+h2. "Adobe Business Catalyst":http://businesscatalyst.com/webinvaders/play-home.html?sdid=GYLUY
+
+h3. Pros
+* In-context inline editing
+* Built in Web Analytics
+* Built in Web Forms Builder
+* Built in Shopping Cart Capability
+* Built in Email Marketing/Mailing system
+* Built in Reporting Tools
+* Easy to use
+
+h3. Cons
+* Commercial Product
+* Hosted
+
+
+
 h2. "Apostrophe":http://www.apostrophenow.com/
 
 h3. Pros
 * Symfony-based
 * Open source
 * In-context inline editing
-* Intuitive interface
 * Integrated blogging and content reuse
 * Versioning
 * Easy integration with other Symfony code
@@ -20,6 +36,9 @@ h3. Pros
 
 h3. Cons
 * Current version is Symfony 1.4-based; will be rewritten for 2.0 as/when 2.0 stabilizes
+* Installion is complex
+* Interface needs work
+
 
 h2. "Slate":http://slatecms.wvu.edu/
 
