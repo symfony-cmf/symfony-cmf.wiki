@@ -11,4 +11,6 @@ Please list all the features you would like to see in the upcoming Symfony CMF. 
 - has clean separation of frontend so it's easy to switch user interface/visualization
 - maybe support LESS or SASS
 - unlimited templating (every template easily replaceable)
+
+*Pablo Godel*
 - provides RESTful API to manage pages/content
