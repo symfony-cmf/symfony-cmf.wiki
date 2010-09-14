@@ -1,5 +1,7 @@
 Welcome to the symfony-cmf wiki!
 
-For the moment, you can just check how to setup a *Jackrabbit server* on your computer : [[Running a Jackrabbit server]]
+For the moment, you can check how to setup a *Jackrabbit server* on your computer : [[Running a Jackrabbit server]]
+
+You can read some *documentation* about Jackrabbit, JCR and Jackalope one the [[Useful Links about JCR and Jackrabbit]] page.
 
 More to come soon.
