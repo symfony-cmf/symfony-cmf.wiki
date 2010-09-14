@@ -14,6 +14,7 @@ h2. Juan Madrigal
 * jQuery over Prototype
 * MongoDB support
 * Versioning
+* Translation/Localization Engine
 
 h2. Frantisek Troster
 
