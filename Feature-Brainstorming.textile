@@ -21,6 +21,7 @@ h2. Lukas Smith
 
 * ability to easy move content/configuration between dev-staging-production in all directions
 * target users are end users and developers with end users being responsible for content, and developers for business logic and configuration (no need to enable end users to "program" the web site)
+* drag'n'drop interface to manage page order
 * "enterprise" features like i18n, l10n, versioning, workflows, ACLs etc.
 
 h2. Bruno Reis
