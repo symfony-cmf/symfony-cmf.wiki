@@ -7,6 +7,10 @@ Unpack and copy the tests directory into your jackrabbit/workspaces/ directory
 * *Clone the "jackalope":https://fosswiki.liip.ch/display/jackalope/Home project* 
 git clone git://github.com/jackalope/jackalope.git
 
-* *Run phpunit* from the jackalope root dir to test if jackalope is working fine (it should)
+* *Update submodules*
+git submodule init
+git submodule update
 
-_To do: document how to have a working version of the api-tests (submodule url is the private one for now)_
+* *Run phpunit* from the api-tests directory. You should have a lot of failed tests (hey, it's always a wip), but no exception. If you have something like this, it works (yeah, FAILURES are ok ;) ):
+FAILURES!
+Tests: 224, Assertions: 99, Failures: 8, Errors: 183, Incomplete: 6, Skipped: 10.
