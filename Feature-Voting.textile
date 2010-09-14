@@ -8,6 +8,7 @@ This is a summary of everything from the [[Feature Brainstorming]] page as well 
 ** which includes a properly separated view (any kind of templating possible: PHP, XML/XSLT etc.)
 ** ability to reuse business logic with different persistence servers (RDBMS, NoSQL ..)
 * import/export mechanism for content(-subtrees)/configuration (dev<->staging<->production)
+* import feature to batch load files and content from external sources into models
 * backup
 * replication (aka horizontal scaling)
 * multidomain support
