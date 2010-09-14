@@ -1,3 +1,7 @@
 If you want some useful articles and applications dealing with Jcr, you can go to the apache wiki page, lot of great stuff here : "JcrLinks":http://wiki.apache.org/jackrabbit/JcrLinks
 
 The liip team made presentation about Jackalope, JCR and PHP, check "their slides":http://slides.liip.ch/img/documents/20090923_jackalope_openexpo.pdf
+
+"*PHP interfaces*":http://github.com/jackalope/phpcr for the *JCR API* (from the typo3 project)
+*A PHP client* for JCR (work in progress): the "*Jackalope* project":https://fosswiki.liip.ch/display/jackalope/Home 
+Set of "*Jackalope API Tests*":http://github.com/jackalope/jackalope-api-tests
