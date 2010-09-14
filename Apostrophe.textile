@@ -4,7 +4,6 @@ h2. Pros
 * Symfony-based
 * Open source
 * In-context inline editing
-* Intuitive interface
 * Integrated blogging and content reuse
 * Versioning
 * Easy integration with other Symfony code
