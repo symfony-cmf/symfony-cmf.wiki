@@ -38,11 +38,10 @@ h3. Cons
 * Interface needs work
 * Lack of LDAP/Active Directory/Open Directory Integration
 
-
 h2. "Slate":http://slatecms.wvu.edu/
 
 h3. Pros
-* In-context/Inline Editing
+* In-context inline editing
 * Intuitive interface
 * Easily extendable via Plugin/Components
 * Content can be updated via IDE/Text Editor as well as web interface
@@ -50,6 +49,21 @@ h3. Pros
 
 h3. Cons
 * Lack of LDAP/Active Directory/Open Directory Integration
+
+h2. "Shopify":http://www.shopify.com/
+
+h3. Pros
+* Intuitive interface
+* In-context inline editing
+* Built in shopping cart
+* Easy extendable API
+* Easy to theme
+
+h3. Cons
+* Commercial
+* Hosted
+
+
 
 h2. "ExpressionEngine":http://expressionengine.com/
 
