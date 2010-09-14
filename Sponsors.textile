@@ -1,7 +1,6 @@
 This is a list of companies that have set aside some hours each week for employees to work on this project.
 
 |_. Company |_. Location |_. Team |
-| "theGOOD":http://thegood.com | Portland, OR USA | "Kris Wallsmith":http://twitter.com/kriswallsmith |
 | "knpLabs":http://knplabs.com | Nantes, France | "Thibault Duplessis":http://twitter.com/ornicar, "Matthieu Bontemps":http://twitter.com/mbontemps |
 | "Devorigin":http://www.devorigin.fr | Le Mans, France | "Vincent Jousse":http://twitter.com/vjousse |
 | "Pixel Fusion":http://pixelfusion.co.nz | Auckland, NZ | "Keri Henare":http://twitter.com/kerihenare |
