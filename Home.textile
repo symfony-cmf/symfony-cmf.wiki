@@ -5,7 +5,7 @@ For contact details check the "README":http://github.com/symfony-cmf/symfony-cmf
 The aim of this project is to provide a Framework for Content Management on top of "Symfony2 PHP framework":http://symfony-reloaded.org/.
 At this point we are considering to base the solution on top of the JCR specification in order to achieve separation of the frontend, storage and transport layers in order to enable people to pick and choose the right approaches for their CMS without having to reimplement various bundles over again just because they for example use a different storage server. This will also enable hybrid setups, where for example a PHP frontend gets content from a Java backend. A [[Architecture Discussion]] about the approaches to take is still open and no final decision has been made as of yet.
 
-For the moment, you can check how to setup a *Jackrabbit server* on your computer : [[Running a Jackrabbit server]]
+For the moment, you can check how to setup a *Jackrabbit server* on your computer: [[Running a Jackrabbit server]] and how to *install Jackalope*: [[Setting up Jackalope]].
 You can read some *documentation* about Jackrabbit, JCR and Jackalope one the [[Useful Links about JCR and Jackrabbit]] page.
 
 The [[Types of CMS]] page gives an overview of the types of CMS that are out there and should help us better define the requirements for the CMF. The [[Feature Brainstorming]] page is meant to put down what people want to see supported, it will be structured later on to define the core features, but should also enable groups of peoples to find each other that have more niche features in mind. [[Useful Links about CMF/CMS]] features links about concepts in the CMF/CMS space.
