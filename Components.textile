@@ -1,5 +1,7 @@
 So as to not compete with other Symfony2 bundles, CMF components should be limited to functionality that is exclusively related to content management.  If an existing bundle fulfils requirements, we should endeavour to co-operate with the team developing that bundle rather duplicating their efforts (eg: DoctrineUserBundle for user management).
 
+h2. Content Repository
+
 *Content Repository Client API*
 JCR compatible interfaces, common functionality and unit tests.
 
@@ -14,3 +16,5 @@ The standard backend, using PHP and Doctrine (there might be a need for a RDBMS 
 
 *Content Repository Transport - Native PHP*
 Transport layer that directly makes an instance of the PHP backend and passes the fetched objects back in a single process context
+
+h2. Interface
