@@ -7,6 +7,7 @@ h3. Pros
 * Intuitive interface
 * Easily extendable via Plugin/Components
 * Content can be updated via IDE/Text Editor as well as web interface
+* Versioning
 
 h3. Cons
 * Lack of built in LDAP/Active Directory/Open Directory
