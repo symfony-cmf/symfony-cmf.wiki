@@ -4,7 +4,7 @@ You need a working and *running* version of a Jackrabbit server on localhost, po
 
 Unpack and copy the tests directory into your jackrabbit/workspaces/ directory
 
-* *Clone the jackalope project*
+* *Clone the "jackalope":https://fosswiki.liip.ch/display/jackalope/Home project* 
 git clone git://github.com/jackalope/jackalope.git
 
 * *Run phpunit* from the jackalope root dir to test if jackalope is working fine (it should)
