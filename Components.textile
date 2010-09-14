@@ -1,4 +1,4 @@
-So as to not compete with other Symfony2 bundles, CMF components should be limited to functionality that is exclusively related to content management.  If an existing bundle fulfils requirements, we should endeavour to co-operate with the team developing that bundle rather duplicating their efforts (eg: DoctrineUserBundle for user management).
+So as to not compete with other Symfony2 bundles, CMF components should focus on functionality that is exclusively related to content management.  However, there is scope for bundles that are not CMF exclusive but for which no bundle currently exists. If an existing bundle fulfils requirements, we should endeavour to co-operate with the team developing that bundle rather duplicating their efforts (eg: DoctrineUserBundle for user management).
 
 h2. Content Repository
 
@@ -19,29 +19,7 @@ Transport layer that directly makes an instance of the PHP backend and passes th
 
 h2. Interface
 
----
-
-h2. Non-CMF Components
-
-Important components that don't fall strictly under the category of CMF (e.g. aren't perfectly content-related). Please add more - the idea is the many of this bundles will need to be made (and made well) either by us, or others in the community (but ideally with significant feedback).
-
-* *User management* (one WIP with "DoctrineUserBundle":http://symfony2bundles.org/knplabs/DoctrineUserBundle)
-symfony 1.x examples:
-  "sfDoctrineGuardPlugin":http://www.symfony-project.org/plugins/sfDoctrineGuardPlugin
-
-* *Menu system*
-symfony 1.x examples:
-  "ioMenuPlugin":http://github.com/weaverryan/ioMenuPlugin
-  "ioDoctrineMenuPlugin":http://github.com/weaverryan/ioDoctrineMenuPlugin
-
-* *Image transformation* (may exist already with "ImagineBundle":http://symfony2bundles.org/avalanche123/ImagineBundle)
-symfony 1.x examples:
-  "sfImageTransformPlugin":http://www.symfony-project.org/plugins/sfImageTransformPlugin
-  "sfImageTransformExtraPlugin":http://github.com/caefer/sfImageTransformExtraPlugin
-
-* *Content filtering* (should look to use "eZ Components Document":http://ezcomponents.org/docs/tutorials/Document)
-symfony 1.x example:
-  "sfContentFilterPlugin":http://github.com/weaverryan/sfContentFilterPlugin
+* *UI/Theme*: a system to provide unified concept to create themes. It should also provide a JS framework and one for CSS.
 
 * *Asset combination/minification*
 symfony 1.x examples:
@@ -53,6 +31,24 @@ symfony 1.x examples:
   "sfDynamicsPlugin":http://www.symfony-project.org/plugins/sfDynamicsPlugin
   "sfAssetsManagerPlugin":http://www.symfony-project.org/plugins/sfAssetsManagerPlugin
 
+h2. Media
+
+* *Image transformation* (may exist already with "ImagineBundle":http://symfony2bundles.org/avalanche123/ImagineBundle)
+symfony 1.x examples:
+  "sfImageTransformPlugin":http://www.symfony-project.org/plugins/sfImageTransformPlugin
+  "sfImageTransformExtraPlugin":http://github.com/caefer/sfImageTransformExtraPlugin
+
+h2. Misc
+
+* *Menu system*
+symfony 1.x examples:
+  "ioMenuPlugin":http://github.com/weaverryan/ioMenuPlugin
+  "ioDoctrineMenuPlugin":http://github.com/weaverryan/ioDoctrineMenuPlugin
+
+* *Content filtering* (should look to use "eZ Components Document":http://ezcomponents.org/docs/tutorials/Document)
+symfony 1.x example:
+  "sfContentFilterPlugin":http://github.com/weaverryan/sfContentFilterPlugin
+
 * *Object chooser*: a system to, at the very least, replace select widgets with a browsable & previewable library of any object in the system
 symfony 1.x examples:
   (none) We use on internally, and there was another in-house solution mentioned at Symfony live during the CMS presentation. A very simple idea, but it does not seem to really be implemented.
@@ -62,4 +58,6 @@ symfony 1.x examples:
   "sfEleAdminI18nPlugin":http://www.symfony-project.org/plugins/sfEleAdminI18nPlugin allows the strings to be allocated to categories and sub-categories for easy navigation in the editor.
   "mgI18nPlugin":http://www.symfony-project.org/plugins/mgI18nPlugin is a databased translation editor that finds strings on the current page and displays them in the web debug bar for editing.
 
-* *UI/Theme*: a system to provide unified concept to create themes. It should also provide a JS framework and one for CSS.
+h2. Existing Bundles
+
+* *User management:* "DoctrineUserBundle":http://symfony2bundles.org/knplabs/DoctrineUserBundle
