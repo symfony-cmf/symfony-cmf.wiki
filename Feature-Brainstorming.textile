@@ -102,3 +102,10 @@ h2. Tom Boutell
  * Ease of deployment: I should not need dozens of externals beyond Symfony to deploy a basic CMS built on this
  * PHP-based options for all required components (upgrade paths to harder-to-install tools are fine)
  * Easy things should be easy, hard things should be possible/findable if you are looking for them; don't drown the system in a blizzard of features, all presented as equally important
+
+h2. Zuhair Naqvi
+ * WURFL driven Content Adaptation support for controlling view rendering on Mobile phones and other devices.
+ * XLIFF import & export of multilingual content for integration with Translation Management platforms used by professional translation agencies, this helps large organisations with volume of content that needs to be translated in multiple languages. Also, this will allow creation of a translation workflow within the CMS where the export of source content for the translation agency and importing of translated content can become an intermediate step between authoring and publishing allowing users to keep their content consistent across multiple languages.
+ * Inline layout editing with similar to Diem with drag & drop zones and widgets (my clients love this feature of Diem)
+ * Symfony dependency injection container for CMF features to be available as services
+ * Admin generator themes
