@@ -9,12 +9,13 @@ Lukas
 Daniel
 Pascal
 Bernhard
+Michel
 ..
 
 What we did:
 At around 10:10 we started. Lukas gave a general overview of the discussions so far, the decisions (initial voting http://github.com/symfony-cmf/symfony-cmf/issues/closed/?labels=initial%20voting#sort=votes, mission statement) and current issues to address. There were a few discussions about JCR as well as the admin generator. Since a few people arrived a bit later, we split up for about 30min where Lukas gave the same speed to the late comers, while the others started discussing some technical ideas (?). We then came together again and decided to split up into research groups:
 - Scrum (Lukas, Daniel, ..?)
-- Admin Generator (Jon, Kris, ..)
+- Admin Generator (Jon, Kris, Bernhard, Michel..)
 - JCR Spec reading (Nils, ..)
 - JCR PHP Interfaces review (Benjamin, David via IRC ..)
 - Infrastructure (Frank)
