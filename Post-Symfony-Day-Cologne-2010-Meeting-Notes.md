@@ -1,36 +1,48 @@
 Symfony2 CMF Meetup up October 9th at Interlutions in Cologne
+======
 
 Attendees:
-Nils
-Benjamim
-Jon
-Kris
-Lukas
-Daniel
-Pascal
-Bernhard
-Michel
-..
+-----------
+ * Nils
+ * Benjamim
+ * Jon
+ * Kris
+ * Lukas
+ * Daniel
+ * Pascal
+ * Bernhard
+ * Michel
+ * ..
 
 What we did:
-At around 10:10 we started. Lukas gave a general overview of the discussions so far, the decisions (initial voting http://github.com/symfony-cmf/symfony-cmf/issues/closed/?labels=initial%20voting#sort=votes, mission statement) and current issues to address. There were a few discussions about JCR as well as the admin generator. Since a few people arrived a bit later, we split up for about 30min where Lukas gave the same speed to the late comers, while the others started discussing some technical ideas (?). We then came together again and decided to split up into research groups:
-- Scrum (Lukas, Daniel, ..?)
-- Admin Generator (Jon, Kris, Bernhard, Michel..)
-- JCR Spec reading (Nils, ..)
-- JCR PHP Interfaces review (Benjamin, David via IRC ..)
-- Infrastructure (Frank)
+-----------
+At around 10:10 we started. Lukas gave a general overview of the discussions so far, the decisions (initial voting [[http://github.com/symfony-cmf/symfony-cmf/issues/closed/?labels=initial%20voting#sort=votes]], mission statement) and current issues to address. There were a few discussions about JCR as well as the admin generator. Since a few people arrived a bit later, we split up for about 30min where Lukas gave the same speed to the late comers, while the others started discussing some technical ideas (?). We then came together again and decided to split up into research groups:
+
+ * Scrum (Lukas, Daniel, ..?)
+ * Admin Generator (Jon, Kris, Bernhard, Michel..)
+ * JCR Spec reading (Nils, ..)
+ * JCR PHP Interfaces review (Benjamin, David via IRC ..)
+ * Infrastructure (Frank)
 
 After lunch and a bit more team research we can together again at around 16:00 to discuss the findings:
 
 Admin Generator (Jon):
+-----------
 Apparently there are some initial interfaces ready, but still a few bigger decisions to take, where Fabien also needs to give feedback. The core idea is to provide a set of interfaces as a basis. One key aspect to solve well is the question of many2one and many2many references. On top of the interfaces the ORM/ODM/JCR specific things will be implemented. The idea is to make it possible to still use configuration generated actual code, but also be able to generate code from these configs. The entire system will rely a lot on twig's form integration to enable customization. Furthermore we clarified that we expect that if we use unobtrusive javascript, then we would make it possible for users to easily add dynamic functionality using a javascript library of their choosing. In order to facilitate this (as well as CSS styling) we should automatically set sensible css classes based on the the of widget, form element and group names etc.
 
 (Kris:) This could be more of an "admin framework" which registers certain "views" based on a DIC tag. The person constructing an admin page will be able to do so by calling on these views (i.e. edit, list, show), embedding them in other views (i.e. side-by-side translation) using a thing configuration layer of some sort. The core admin library would be the glue between the model and these views. The core admin system will be built using views and the admin system can be enhanced using views -- everything is a view -- same idea as "everything is a bundle."
 
-Scrum/Infrastructure (Lukas/Frank)
+(Bernhard:) The idea for developing the admin was to undergo the following phases:
 
+1. draw mockups for different use cases
+2. implement these mockups
+3. improve their usability
+4. abstract the resulting code into modular and extensible code
+
+Scrum/Infrastructure (Lukas/Frank)
+-----------
 A lot of the thoughts are based around what Karsten told at the Zurich meeting in September. Some information can be found here:
-http://news.typo3.org/news/article/scrumify-phoenix/
+[[http://news.typo3.org/news/article/scrumify-phoenix/]]
 
 One major concern was where to find the product owners. Typo3 apparently uses a pool of their key developers for this. Maybe there are developer compatible sales/marketing people working in companies that are interest? Potentially some experienced developers with limited development time. For example Lukas isn't sure how much code he can contribute.
 
@@ -47,7 +59,9 @@ We then talked about tools. We decided that our requirements for a scrum tool ar
 Jon also mentioned that ServerGrove had donated a server for Open Source use that is currently being used by Doctrine that is still quite underused. We decided that this would be the best place for our server infrastructure (assuming ServerGrove/Pablo approves, which we assume he will).
 
 JCR PHP Interfaces (Benjamin)
+-----------
 It seems David had already pondered about how to make the interface more PHP-ish. It seems several iterators should be changed to used the PHP interface. Furthermore property objects should be dropped and just be handled as array's on the client side. We also discussed that Jackalope's transport layer should serve to bridge differences between the PHP and Java world, like method names, object tree's vs. arrays. Speaking array's we felt that it should also be possible to support associate array's by simply saving them as two separate multi value fields, one for the keys and one for the values. The conversion to namespaces looks to be a big task that needs to be more or less done in one swoop (does the ZF conversion tool help?).
 
 Conclusion
+-----------
 At 17:00 we concluded the meeting. We felt we managed to increase the understanding of the current state significantly and greatly benefited from meeting in person. Lukas said that over the summer he didn't want to push the pace too much in order to not alienate people who are on vacation etc. However now he wants to pick up the pace. Therefore he will soon send out an email with a link to this protocol, an email to initiate user story writing, an email to start forming of teams. Furthermore the aim is to push forward pseudo code and proof of concept development with the aim to have code committed this month.
