@@ -64,4 +64,6 @@ It seems David had already pondered about how to make the interface more PHP-ish
 
 Conclusion
 -----------
-At 17:00 we concluded the meeting. We felt we managed to increase the understanding of the current state significantly and greatly benefited from meeting in person. Lukas said that over the summer he didn't want to push the pace too much in order to not alienate people who are on vacation etc. However now he wants to pick up the pace. Therefore he will soon send out an email with a link to this protocol, an email to initiate user story writing, an email to start forming of teams. Furthermore the aim is to push forward pseudo code and proof of concept development with the aim to have code committed this month.
+At 16:10 we concluded the meeting. We felt we managed to increase the understanding of the current state significantly and greatly benefited from meeting in person. We agreed that we feel that JCR is the right basis, because we expect that we can make it possible for people to not have to run a full JCR backend if they do not want to.
+
+Lukas said that over the summer he didn't want to push the pace too much in order to not alienate people who are on vacation etc. However now he wants to pick up the pace. Therefore he will soon send out an email with a link to this protocol, an email to initiate user story writing, an email to start forming of teams. Furthermore the aim is to push forward pseudo code and proof of concept development with the aim to have code committed this month.
