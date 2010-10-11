@@ -16,6 +16,8 @@ A set of "*Jackalope API Tests*":http://github.com/jackalope/jackalope-api-tests
 
 "David's Model: A guide for content modeling":http://wiki.apache.org/jackrabbit/DavidsModel
 
-*JCR and RDBMS*
+*JCR and RDBMS/NoSQL*
 
 "JCR or RDBMS - why, when, how?":http://www.scribd.com/doc/11163161/JCR-or-RDBMS-why-when-how
+"Querying and Searching using JCR":http://docs.jboss.org/modeshape/latest/manuals/reference/html/jcr-query-and-search.html
+"Object/Content Mapping framework (ocm)":http://incubator.apache.org/graffito/jcr-mapping/index.html
