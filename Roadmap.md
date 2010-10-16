@@ -19,6 +19,7 @@
 *Implement the missing basic stuff against Java backend. This must be ready when people start coding the components, so they have something to test against. The PHP version will provide the same interfaces, so switching to that is done in Phase 2 once its ready.*
 
 *Ticket numbers refer to https://jira.liip.ch/browse/JACK*
+
 * Adaptions for JACK-32
 * JACK-15: Finish basic read including API tests
 * JACK-16: Finish basic write including API tests
