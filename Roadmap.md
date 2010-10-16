@@ -6,16 +6,16 @@
 * Conclusions on Java -> PHP interface cleanup: 2010-10-19
 * https://fosswiki.liip.ch/display/jackalope/From+JCR+to+PHPCR
 
-# Phase 1: Preparation
+## Phase 1: Preparation
 
-## Basic Architecture
+### Basic Architecture
 **Lead: ???**
 
 * Plan for how do we bring stuff together? Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide.
 * Permissions? (Is the PHPCR permission system right or do we better build a permission system into the CMF for maximum flexibility?)
 * PHPCR storage patterns, including i18n
 
-## Jackalope-Jackrabbit
+### Jackalope-Jackrabbit
 **Lead: David Buchmann**, Helpers??
 
 *Implement the missing basic stuff against Java backend. This must be ready when people start coding the components, so they have something to test against. The PHP version will provide the same interfaces, so switching to that is done in Phase 2 once its ready.*
@@ -31,12 +31,12 @@
 * JACK-12: Finish implementing NodeType
 * JACK-14: Implement security interfaces
 
-## PHPCR to Symfony CMF Mapper
+### PHPCR to Symfony CMF Mapper
 **Lead: Benjamin??**, Helpers: ??
 
 Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Mapper]] for details.
 
-# Phase 2: Implementing
+## Phase 2: Implementing
 **Please somebody who has been in cologne update this section?** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[feature list from froscamp|https://docs.google.com/document/pub?id=1GtXjjry6308og8NlXJl4scCGG1pC3FhoJs9bio0Q-Ys]] could be split onto more than one team, once the foundation architecture has been designed.
 
 * blog, article, news widget
@@ -55,20 +55,20 @@ Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Map
 * archive (cheap)
 * routing of user path to backend repository paths (SEO etc)
 
-## Jackalope-RDBMS
+### Jackalope-RDBMS
 
 *Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
 
-* PDO Storage Layer (table for nodes with workspace, uuid, json dump. second table for tree per workspace)
-* Zend_Lucene for search
+* RDBMS Storage Layer (table for nodes with workspace, uuid, json dump. second table for tree per workspace)
+* Zend_Search_Lucene for search
 
-## Jackalope-Jackrabbit
+### Jackalope-Jackrabbit
 
 * Complete PHPCR API tests
 * Hunt bugs
 * JACK-8: Performance optimizations
 * Fix whatever remains in https://jira.liip.ch/browse/JACK and is relevant
 
-# Phase 3: Nice to haves
+## Phase 3: Nice to haves
 
 * Jackalope-MongoDB, Jackalope-CouchDB
