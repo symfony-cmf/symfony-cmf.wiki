@@ -1,4 +1,6 @@
-# Phase 0: PHPCR API stabilization
+#Roadmap
+
+## Phase 0: PHPCR API stabilization
 **Lead: David**
 
 * Conclusions on Java -> PHP interface cleanup: 2010-10-19
