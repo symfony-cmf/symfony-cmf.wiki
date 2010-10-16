@@ -1,6 +1,6 @@
 Please list all the features you would like to see in the upcoming Symfony CMF. What I thought is we could write down all the features, have a discussion of what is really needed and should be part of the CMF. Then create a specification draft for each feature which would be followed by the developers responsible for the feature.
 
-**For reference only. The list of features has been turned into issues and has been voted on:  http://github.com/symfony-cmf/symfony-cmf/issues/closed?label=initial%20voting#sort=votes**
+**For reference only. The list of features has been turned into issues and has been voted on: [[feature list sorted by votes|http://github.com/symfony-cmf/symfony-cmf/issues/closed?label=initial%20voting#sort=votes]]**
 
 h2. Frantisek Troster
 
