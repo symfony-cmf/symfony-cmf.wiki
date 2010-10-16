@@ -1,5 +1,6 @@
 # Phase 0: PHPCR API stabilization
 **Lead: David**
+
 * Conclusions on Java -> PHP interface cleanup: 2010-10-19
 * https://fosswiki.liip.ch/display/jackalope/From+JCR+to+PHPCR
 
@@ -52,12 +53,14 @@ Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Map
 * routing of user path to backend repository paths (SEO etc)
 
 ## Jackalope-PDO
+
 *Implement a pure PHP Jackalope. I think this must be the PDO one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
 
 * PDO Storage Layer (table for nodes with workspace, uuid, json dump. second table for tree per workspace)
 * Zend_Lucene for search
 
 ## Jackalope-Jackrabbit
+
 * Complete PHPCR API tests
 * Hunt bugs
 * JACK-8: Performance optimizations
