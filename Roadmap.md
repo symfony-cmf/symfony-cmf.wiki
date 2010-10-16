@@ -37,7 +37,7 @@
 Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Mapper]] for details.
 
 ## Phase 2: Implementing
-**Please somebody who has been in cologne update this section?** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[feature list from froscamp|https://docs.google.com/document/pub?id=1GtXjjry6308og8NlXJl4scCGG1pC3FhoJs9bio0Q-Ys]] could be split onto more than one team, once the foundation architecture has been designed.
+**Please somebody who has been in cologne update this section?** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[Rough Time Estimates]] list could be split onto more than one team, once the foundation architecture has been designed.
 
 * blog, article, news widget
 * galleries widget collect resources of a type together (not only images but maybe other stuff too)
