@@ -53,9 +53,9 @@ Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Map
 * archive (cheap)
 * routing of user path to backend repository paths (SEO etc)
 
-## Jackalope-PDO
+## Jackalope-RDBMS
 
-*Implement a pure PHP Jackalope. I think this must be the PDO one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
+*Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
 
 * PDO Storage Layer (table for nodes with workspace, uuid, json dump. second table for tree per workspace)
 * Zend_Lucene for search
