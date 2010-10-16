@@ -7,13 +7,16 @@
 
 ## Basic Architecture
 **Lead: ???**
+
 * Plan for how do we bring stuff together? Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide.
 * Permissions? (Is the PHPCR permission system right or do we better build a permission system into the CMF for maximum flexibility?)
 * PHPCR storage patterns, including i18n
 
 ## Jackalope-Jackrabbit
 **Lead: David Buchmann**, Helpers??
+
 *Implement the missing basic stuff against Java backend. This must be ready when people start coding the components, so they have something to test against. The PHP version will provide the same interfaces, so switching to that is done in Phase 2 once its ready.*
+
 *Ticket numbers refer to https://jira.liip.ch/browse/JACK*
 * Adaptions for JACK-32
 * JACK-15: Finish basic read including API tests
@@ -30,10 +33,27 @@
 Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Mapper]] for details.
 
 # Phase 2: Implementing
+**Please somebody who has been in cologne update this section?** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[feature list from froscamp|https://docs.google.com/document/pub?id=1GtXjjry6308og8NlXJl4scCGG1pC3FhoJs9bio0Q-Ys]] could be split onto more than one team, once the foundation architecture has been designed.
 
-*
+* blog, article, news widget
+* galleries widget collect resources of a type together (not only images but maybe other stuff too)
+* sitemap (block with pieces of the navigation like menu, breadcrumb, full sitemap)
+* multidomain (same content in different looks)
+* multi tenant (one instance with multiple separate sites)
+* content asset management (images, files)
+* i18n, l10n (support symfony2 core concepts)
+* linear workflow (draft, ready, published, archived...)
+* authentication & authorization
+* linear versioning
+* multiple output filter
+* deployment mechanism (for code and content)
+* search client infrastructure
+* archive (cheap)
+* routing of user path to backend repository paths (SEO etc)
 
-## Jackalope-PHP
+## Jackalope-PDO
+*Implement a pure PHP Jackalope. I think this must be the PDO one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
+
 * PDO Storage Layer (table for nodes with workspace, uuid, json dump. second table for tree per workspace)
 * Zend_Lucene for search
 
@@ -42,3 +62,7 @@ Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Map
 * Hunt bugs
 * JACK-8: Performance optimizations
 * Fix whatever remains in https://jira.liip.ch/browse/JACK and is relevant
+
+# Phase 3: Nice to haves
+
+* Jackalope-MongoDB, Jackalope-CouchDB
