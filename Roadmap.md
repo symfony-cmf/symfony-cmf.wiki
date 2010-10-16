@@ -1,7 +1,7 @@
 #Roadmap
 
 ## Phase 0: PHPCR API stabilization
-**Lead: David**
+**Lead: David Buchmann**
 
 * Conclusions on Java -> PHP interface cleanup: 2010-10-19
 * https://fosswiki.liip.ch/display/jackalope/From+JCR+to+PHPCR
@@ -35,6 +35,11 @@
 **Lead: Benjamin??**, Helpers: ??
 
 Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Mapper]] for details.
+
+### User Stories
+**Lead: ???**
+
+Write user stories for the features we want to implement.
 
 ## Phase 2: Implementing
 **Please somebody who has been in cologne update this section?** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[Rough Time Estimates]] list could be split onto more than one team, once the foundation architecture has been designed.
