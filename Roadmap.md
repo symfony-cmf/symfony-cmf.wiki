@@ -1,9 +1,11 @@
 #Roadmap
 
+There are several phases. The main implementation work will happen in Phase 2. We have to start Phase 1 ASAP, so the road gets clear for Phase 2.
+
 ## Phase 0: PHPCR API stabilization
 **Lead: David Buchmann**
 
-* Conclusions on Java -> PHP interface cleanup: 2010-10-19
+* Conclusions on Java -> PHP interface cleanup
 * https://fosswiki.liip.ch/display/jackalope/From+JCR+to+PHPCR
 
 ## Phase 1: Preparation
@@ -11,7 +13,7 @@
 ### Basic Architecture
 **Lead: ???**
 
-* Plan for how do we bring stuff together? Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide.
+* Plan how we bring stuff together. Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide.
 * Permissions? (Is the PHPCR permission system right or do we better build a permission system into the CMF for maximum flexibility?)
 * PHPCR storage patterns, including i18n
 
@@ -42,7 +44,7 @@ Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Map
 Write user stories for the features we want to implement.
 
 ## Phase 2: Implementing
-**Please somebody who has been in cologne update this section?** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[Rough Time Estimates]] list could be split onto more than one team, once the foundation architecture has been designed.
+**Please somebody update this section :-)** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[Rough Time Estimates]] list could be split onto more than one team, once the foundation architecture has been designed.
 
 * blog, article, news widget
 * galleries widget collect resources of a type together (not only images but maybe other stuff too)
@@ -74,6 +76,9 @@ Write user stories for the features we want to implement.
 * JACK-8: Performance optimizations
 * Fix whatever remains in https://jira.liip.ch/browse/JACK and is relevant
 
-## Phase 3: Nice to haves
+## Phase 3: Feature freeze and cleanup
+Sometimes before release, we have to do a feature freeze and focus on making the things we have work properly. Make sure everything is tested and documented. Provide some tutorials for new users to grasp how to use the cmf.
+
+## Phase 4: Nice to haves
 
 * Jackalope-MongoDB, Jackalope-CouchDB
