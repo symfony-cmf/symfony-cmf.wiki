@@ -1,4 +1,4 @@
-All estimations include tests and documentation.
+*All estimations include tests and documentation.*
 
 Community Leadership/Marketing (30 man days)
 
