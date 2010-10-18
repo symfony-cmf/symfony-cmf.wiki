@@ -1,6 +1,7 @@
 #Roadmap
 
 There are several phases. The main implementation work will happen in Phase 2. We have to start Phase 1 ASAP, so the road gets clear for Phase 2.
+We hope to have CMF ready when Symfony2 gets published as stable release. The date for Phase 3 is thus spring 2011.
 
 ## Phase 0: PHPCR API stabilization
 **Lead: David Buchmann**
