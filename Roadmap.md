@@ -3,12 +3,6 @@
 There are several phases. The main implementation work will happen in Phase 2. We have to start Phase 1 ASAP, so the road gets clear for Phase 2.
 We hope to have CMF ready when Symfony2 gets published as stable release. The date for Phase 3 is thus spring 2011.
 
-## Phase 0: PHPCR API stabilization
-**Lead: David Buchmann**
-
-* Conclusions on Java -> PHP interface cleanup
-* https://fosswiki.liip.ch/display/jackalope/From+JCR+to+PHPCR
-
 ## Phase 1: Preparation
 
 ### Basic Architecture
@@ -17,6 +11,12 @@ We hope to have CMF ready when Symfony2 gets published as stable release. The da
 * Plan how we bring stuff together. Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide.
 * Permissions? (Is the PHPCR permission system right or do we better build a permission system into the CMF for maximum flexibility?)
 * PHPCR storage patterns, including i18n
+
+### PHPCR API stabilization
+**Lead: David Buchmann**
+
+* Conclusions on Java -> PHP interface cleanup
+* https://fosswiki.liip.ch/display/jackalope/From+JCR+to+PHPCR
 
 ### Jackalope-Jackrabbit
 **Lead: David Buchmann**, Helpers??
