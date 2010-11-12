@@ -1,8 +1,8 @@
-Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. You might notice that there is none in the below diagram.
+Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. You might notice that there is very little in the below diagram.
 
 [[http://dl.dropbox.com/u/268634/SymfonyCMF/JCRvsRDBMSvsNoSQL.png]]
 
-Now what this diagram skips is that the Userland Code will at times interact with Jackalope directly and this is where JCR gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we will might provide some tools to better integrate these API's into the model's provided by the D2 JCR Manager. For example we might decide to always add a reference to the underlying JCR Node object provided by Jackalope to support node traversal:
+Now what this diagram tries to illustrate with the two arrows is that the Userland Code will at times interact with Jackalope directly and this is where JCR gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we will might provide some tools to better integrate these API's into the model's provided by the D2 JCR Manager. For example we might decide to always add a reference to the underlying JCR Node object provided by Jackalope to support node traversal:
 
 $article->getNode()->getChildren();
 
