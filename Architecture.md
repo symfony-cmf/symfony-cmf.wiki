@@ -1,0 +1,9 @@
+Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. You might notice that there is none in the below diagram.
+
+[[http://dl.dropbox.com/u/268634/SymfonyCMF/JCRvsRDBMSvsNoSQL.png]]
+
+Now what this diagram skips is that the Userland Code will at times interact with Jackalope directly and this is where JCR gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we will might provide some tools to better integrate these API's into the model's provided by the D2 JCR Manager. For example we might decide to always add a reference to the underlying JCR Node object provided by Jackalope to support node traversal:
+
+$article->getNode()->getChildren();
+
+We might also provide a way to mark a model as versioned, which in turn will automatically inject an instance of a class to access versioned variations related to the node underlying the model instance.
