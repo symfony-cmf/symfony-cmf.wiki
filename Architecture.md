@@ -2,6 +2,8 @@ Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. Yo
 
 [[http://dl.dropbox.com/u/268634/SymfonyCMF/JCRvsRDBMSvsNoSQL.png]]
 
+One important aspect here is the "transport layer". Jackalope uses [[Davex|http://wiki.apache.org/jackrabbit/RemoteAccess#DavEx]] (a WebDav dialect) to communicate with Jackrabbit. But we can implement other transport layers. For example we could make a transport layer that communicates with a PHPCR in process on the same server. As a matter of fact this is planned as one transport layer for the PHPCR.
+ 
 Now what this diagram tries to illustrate with the two arrows is that the Userland Code will at times interact with Jackalope directly and this is where JCR gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we might provide some tools to better integrate these API's into the model's provided by the D2 JCR Manager. For example we might decide to always add a reference to the underlying JCR Node object provided by Jackalope to support node traversal:
 
 $article->node->getChildren();
