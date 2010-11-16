@@ -4,17 +4,21 @@ Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. Yo
 
 [[http://dl.dropbox.com/u/268634/SymfonyCMF/JCRvsRDBMSvsNoSQL.png]]
 
+# PHPCR
+
+The [[PHPCR|https://github.com/jackalope/phpcr]] is the PHP interface for the JCR specification. This interface does not mimic the JCR interface 1:1 and instead provides a PHP-ified equivalent API. The [[Jackalope Client|https://github.com/jackalope/jackalope]] implements this interface.
+
 # Transport Layer
 
-One important aspect here is the "transport layer". Jackalope uses [[Davex|http://wiki.apache.org/jackrabbit/RemoteAccess#DavEx]] (a WebDav dialect) to communicate with Jackrabbit. But we can implement other transport layers. For example we could make a transport layer that communicates with the Jackalope Server in process aka within the same PHP request, if both the Jacklope Client and Server reside on the same server.
+One important aspect here is the "transport layer". The [[Jackalope Client|https://github.com/jackalope/jackalope]] uses [[Davex|http://wiki.apache.org/jackrabbit/RemoteAccess#DavEx]] (a WebDav dialect) to communicate with Jackrabbit. But we can implement other transport layers. For example we could make a transport layer that communicates with the Jackalope Server in process aka within the same PHP request, if both the Jacklope Client and Server reside on the same server.
  
 # Direct JCR Access
 
-Now what this diagram tries to illustrate with the two arrows is that the Userland Code will at times interact with Jackalope directly and this is where JCR gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we might provide some tools to better integrate these API's into the model's provided by the D2 JCR Manager.
+Now what this diagram tries to illustrate with the two arrows is that the Userland Code will at times interact with Jackalope directly and this is where using the JCR specification gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we might provide some tools to better integrate these API's into the model's provided by the D2 JCR Manager.
 
 ## Node Traversal
 
-For example we might decide to always add a reference to the underlying JCR Node object provided by Jackalope to support node traversal:
+For example we might decide to always add a reference to the underlying PHPCR Node object provided by Jackalope to support node traversal:
 
 $article->node->getChildren();
 
