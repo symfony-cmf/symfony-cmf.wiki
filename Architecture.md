@@ -6,7 +6,7 @@ Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. Yo
 
 # Transport Layer
 
-One important aspect here is the "transport layer". Jackalope uses [[Davex|http://wiki.apache.org/jackrabbit/RemoteAccess#DavEx]] (a WebDav dialect) to communicate with Jackrabbit. But we can implement other transport layers. For example we could make a transport layer that communicates with a PHPCR in process on the same server. As a matter of fact this is planned as one transport layer for the PHPCR.
+One important aspect here is the "transport layer". Jackalope uses [[Davex|http://wiki.apache.org/jackrabbit/RemoteAccess#DavEx]] (a WebDav dialect) to communicate with Jackrabbit. But we can implement other transport layers. For example we could make a transport layer that communicates with the Jackalope Server in process aka within the same PHP request, if both the Jacklope Client and Server reside on the same server.
  
 # Direct JCR Access
 
