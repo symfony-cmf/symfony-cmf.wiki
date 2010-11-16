@@ -4,13 +4,13 @@ You'll need a working installation of a JCR backend to be able to test JCR clien
 
 Make sure you have a Java Virtual Machine installed on your computer. If not, you can grab one from here: "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 
-Download the latest version of Jackrabbit on the apache page, for the moment it's the 2.1.0 one "http://www.apache.org/dyn/closer.cgi/jackrabbit/2.1.0/jackrabbit-standalone-2.1.0.jar":http://www.apache.org/dyn/closer.cgi/jackrabbit/2.1.0/jackrabbit-standalone-2.1.0.jar
+Download the latest version of Jackrabbit on the apache page, for the moment it's the 2.1.2 one "http://www.apache.org/dyn/closer.cgi/jackrabbit/2.1.2/jackrabbit-standalone-2.1.2.jar":http://www.apache.org/dyn/closer.cgi/jackrabbit/2.1.2/jackrabbit-standalone-2.1.2.jar
 
 Then, in the folder where you downloaded the .jar file, just launch it
 
 <pre>
 <code>
-java -jar jackrabbit-standalone-2.1.0.jar
+java -jar jackrabbit-standalone-2.1.2.jar
 </code>
 </pre>
 
@@ -18,7 +18,7 @@ By default the server is listening on the 8080 port, you can change this by spec
 
 <pre>
 <code>
-java -jar jackrabbit-standalone-2.1.0.jar --port 8888
+java -jar jackrabbit-standalone-2.1.2.jar --port 8888
 </code>
 </pre>
 
