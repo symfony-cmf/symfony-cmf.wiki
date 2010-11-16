@@ -16,8 +16,9 @@ FAILURES!
 Tests: 224, Assertions: 99, Failures: 8, Errors: 183, Incomplete: 6, Skipped: 10.
 (Note: Currently doesn't work with PHPUnit 3.5, use PHPUnit 3.4 (the latest stable release))
 
-* *Possible errors" if you get
+* *Possible errors*
 
+If you get :
 ```bash
 FPHP Fatal error:  Uncaught exception 'PHPCR_NoSuchWorkspaceException' with message 'HTTP 409: tests' in /home/fabriceb/dev/sfcmf/jackalope/src/jackalope/transport/DavexClient.php:393
 Stack trace:
