@@ -30,4 +30,6 @@ foreach($article->node) {...}
 
 We might also provide a way to mark a model as versioned, which in turn will automatically inject an instance of a class to access versioned variations related to the node underlying the model instance:
 
+```php
 $article->version->getAll();
+```
