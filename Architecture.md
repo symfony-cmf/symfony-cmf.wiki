@@ -20,9 +20,11 @@ Now what this diagram tries to illustrate with the two arrows is that the Userla
 
 For example we might decide to always add a reference to the underlying PHPCR Node object provided by Jackalope to support node traversal:
 
+```php
 $article->node->getChildren();
-or just
+//or just
 foreach($article->node) {...}
+```
 
 ## Versioning
 
