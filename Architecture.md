@@ -14,7 +14,7 @@ One important aspect here is the "transport layer". The [[Jackalope Client|https
  
 # Direct PHPCR Access
 
-Now what this diagram tries to illustrate with the two arrows is that the Userland Code will at times interact with Jackalope directly and this is where using the JCR specification gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we might provide some tools to better integrate these API's into the model's provided by the D2 JCR Manager.
+Now what this diagram tries to illustrate with the two arrows is that the Userland Code will at times interact with Jackalope directly and this is where using the JCR specification gets interesting. So for node traversal, versioning etc one will talk to Jackalope directly. Actually depending on the needs we might provide some tools to better integrate these API's into the model's provided by the D2 PHPCR Manager.
 
 ## Node Traversal
 
