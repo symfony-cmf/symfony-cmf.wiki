@@ -1,6 +1,6 @@
 # Overview
 
-Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. You might notice that there is very little in the below diagram.
+Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. You might notice that there is very little difference to the diagram below.
 
 [[http://dl.dropbox.com/u/268634/SymfonyCMF/JCRvsRDBMSvsNoSQL.png]]
 
