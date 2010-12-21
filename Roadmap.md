@@ -68,7 +68,7 @@ Write user stories for the features we want to implement.
 *Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
 
 * RDBMS Storage Layer (table for nodes with workspace, uuid, json dump. second table for tree per workspace)
-* Zend_Search_Lucene for search
+* Search adapter - Provide default of Zend_Search_Lucene but allow for others such as a Solr.
 
 ### Jackalope-Jackrabbit
 
