@@ -14,7 +14,7 @@ Turning to the management, revision history is very useful for these people to r
 
 Row level permissions can be useful in the admin, where users should only be able to edit their own pages. ACL is a complex field and one we will have to cross in the design of our system.
 
-Finally, at this level we find clients want to insert fairly complex styled tables. Having an Excel style datagrid where they can enter the 'data' for the table without messing around with TinyMCE table tools and having to worry about the classes/styles would be very useful.
+Finally, at this level we find clients want to insert fairly complex styled tables. Having an Excel style datagrid[1] where they can enter the 'data' for the table without messing around with TinyMCE table tools and having to worry about the classes/styles would be very useful.
 
 Reporting & A/B testing tools also v useful.
 
@@ -28,7 +28,7 @@ h4. Silverstripe
 
 Even better with custom data types than MODx. The admin interface has versioning of documents and there is a workflow component
 
-h4. ExpressionEngine 2.1
+h4. ExpressionEngine 2.1[2]
 
 Already built on a PHP framework (albeit a poor PHP4 one). But from the way designery types use it, I guess the interface is something we should investigate, as well as the flexibility it has
 
@@ -113,3 +113,6 @@ Not played with in depth (yet), but looks a very promising CMF. Would have used 
 h4. pimcore
 
 Built on the Zend Framework and uses ExtJS for the frontend. Some really interesting features, including Webdav support for asset browsing and the ability to communicate with Java using the Java-PHP-Bridge, the Zend Java bridge and Apache Thrift.
+
+fn1. "Matrix":http://pixelandtonic.com/matrix ExpressionEngine custom field example of a data grid.
+fn2. Google Groups "discussion":https://groups.google.com/d/topic/symfony-cmf-devs/pf7OhAEbnew/discussion on pros of EE2
