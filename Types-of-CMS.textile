@@ -115,4 +115,5 @@ h4. pimcore
 Built on the Zend Framework and uses ExtJS for the frontend. Some really interesting features, including Webdav support for asset browsing and the ability to communicate with Java using the Java-PHP-Bridge, the Zend Java bridge and Apache Thrift.
 
 fn1. "Matrix":http://pixelandtonic.com/matrix ExpressionEngine custom field example of a data grid.
+
 fn2. Google Groups "discussion":https://groups.google.com/d/topic/symfony-cmf-devs/pf7OhAEbnew/discussion on pros of EE2
