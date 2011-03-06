@@ -65,6 +65,11 @@ h4. Day
 
 http://www.day.com/day/en/products.html
 
+h4. eZ Publish
+
+http://share.ez.no
+
+
 h2. CMS with Ecommerce
 
 It appears only large ecommerce packages (and by this I mean larger than Magento) include a fully integrated CMS, rather than a bolt-on for static pages. In our minds the whole site should be content-managed, and products inserted into the CMS, rather than CMS pages linked to from the 'core' catalog system. This allows the user experience to be customised, and makes it possible for the site to stand out further, be better search engine optimised, and relate to prospective purchasers in a way that traditional category/product tree systems can't.
