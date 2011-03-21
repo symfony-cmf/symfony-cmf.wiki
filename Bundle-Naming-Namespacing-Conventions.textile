@@ -1,6 +1,6 @@
 Obviously, we'll want a consistent bundle naming and namespacing conventions. Best practices for bundle naming in Symfony2 can be found here: [[http://symfony.com/doc/2.0/book/bundles.html#bundle-name]]
 
-One idea: Each Cmf bundle (Cmf being a very encompassing term) *uses the Symfony\Cmf vendor namespace*. Then, components are broken down further into category namespaces:
+One idea: Each Cmf bundle (Cmf being a very encompassing term) *uses the Symfony\Cmf vendor namespace*. According to naming rules, there can be Bundle and Component below that namespace. Then, bundles can be broken down further into category namespaces if necessary:
 
- * MenuBundle (vendor namespace = _Symfony\Cmf_, no application namespace)
- * BackendStorageBundle (vendor namespace = _Symfony\Cmf_, application namespace = _Backend_)
+ * MenuBundle (vendor namespace = _Symfony\Cmf\Bundle_, no application namespace)
+ * BackendStorageBundle (vendor namespace = _Symfony\Cmf\Bundle_, application namespace = _Backend_)
