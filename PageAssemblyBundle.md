@@ -13,13 +13,14 @@ Note: In symonfy2, there is the concept of slots (for php templates), called blo
 
 
 Informations about a sections:
-* Name (for the backend + for the controller to render frontend)
-* Controller responsible to render this section
-** can control Order/Filtering (i.e. limit, random entry out of a set)
-* Repository providing list of content available for this section
-** => Allowed Content (i.e. some types)
-* Number of entries min, max (i.e. 0-1, exactly 1, 0-n)
-* Whether this section is different for each menu entry or global
+
+ * Name (for the backend + for the controller to render frontend)
+ * Controller responsible to render this section
+     * can control Order/Filtering (i.e. limit, random entry out of a set)
+ * Repository providing list of content available for this section
+     * => Allowed Content (i.e. some types)
+ * Number of entries min, max (i.e. 0-1, exactly 1, 0-n)
+ * Whether this section is different for each menu entry or global
 
 Frontend:
 Sections handler service that calls the right service based on configuration. If subrequest security goes not into symfony2 core, we have to do security checks here. Sounds like the perfect place for ESI support, too.
@@ -33,38 +34,31 @@ section:<sectionname>.
 The repository could look like the following (but the section module won't
 assume anything, it just uses the repository)
 
-.../navigation/main/<navigation tree>
-              /service/<service navigation tree>
-.../content/sometype/<some distribution>/<contentnode>
-           /othertype/<some distribution>/<othercontent>
+    .../navigation/main/<navigation tree>
+                  /service/<service navigation tree>
+    .../content/sometype/<some distribution>/<contentnode>
+               /othertype/<some distribution>/<othercontent>
 
 The nodes in navigation tree are the ones containing references for the sections. All elements are stored somewhere in content.
 
 "Roadmap"
 
 Version 0: Simple
-* Basic services to do the menu
-* Only individual and global slot config (you can still have by-template
-slots if you use different slot names)
-* Config of slots is manual
+
+ * Basic services to do the menu
+ * Only individual and global section config (you can still have by-template sections if you use different section names)
+ * Config of sections is manual
 
 Version +: Improved
-* Editing & creating content directly from the slot configuration
-* ESI support
-* Menulinks: Menu entry can be a link to other entry in same or other
-menu, or other route, or external http url (=> rendered with target url
-in the template to avoid HTTP redirect)
+
+ * Editing & creating content directly from the section configuration
+ * ESI support
+ * Menulinks: Menu entry can be a link to other entry in same or other menu, or other route, or external http url (=> rendered with target url in the template to avoid HTTP redirect)
 
 Version ++: User friendly and flexible
-* Service to decide available slots and allowed content for that slot on
-this page
-* Read config out of templates or some metadata
-* When creating menu items, backend could check if this route is
-overwritten to some other controller and warn the user in that case. It
-might be still useful to allow to be allowed to edit slots on that page
-because then the app at that route can use the slots system too.
-* Nice editor that shows the slots on the template to assign content
-visually. Frontend edit support?
-* Maybe somebody from apostrophe can help here to get a cool system and
-also something apostrophe can then use for their symfony2 version?
 
+ * Service to decide available sections and allowed content for that section on this page
+ * Read config out of templates or some metadata
+ * When creating menu items, backend could check if this route is overwritten to some other controller and warn the user in that case. It might be still useful to allow to be allowed to edit sections on that page because then the app at that route can use the sections system too.
+ * Nice editor that shows the sections on the template to assign content visually. Frontend edit support?
+ * Maybe somebody from apostrophe can help here to get a cool system and also something apostrophe can then use for their symfony2 version?
