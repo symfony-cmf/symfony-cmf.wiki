@@ -1,4 +1,4 @@
-To map from PHPCR to symfony2, we have the phpcr-odm doctrine project available at doctrine: https://github.com/doctrine/phpcr-odm
+To map from PHPCR to symfony2, we have the phpcr-odm doctrine project available at doctrine: [[https://github.com/doctrine/phpcr-odm]]
 
 ----
 
