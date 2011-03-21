@@ -2,26 +2,37 @@ So as to not compete with other Symfony2 bundles, CMF components should focus on
 
 h2. Content Repository
 
-* *Content Repository Client API*
+* *Content Repository Client API* => PHPCR
 JCR compatible interfaces, common functionality and unit tests.
 
-* *Content Repository Client - Jackalope*
+* *Content Repository Client* => Jackalope
 The standard client.
 
-* *Content Repository Transport - Jackalope Davex*
+* *Content Repository Transport* => Jackalope Davex
 Transport layer implementing the extended Webdav protocol Davex
 
-* *Content Repository Backend - Doctrine*
-The standard backend, using PHP and Doctrine (there might be a need for a RDBMS and NoSQL or even a hybrid).
+* *Content Repository Backend* => doctrine phpcr-odm
+The standard backend, using PHP and Doctrine. Currently based on jackalope
 
-* *Content Repository Transport - Native PHP*
+* *Content Repository Transport - Native PHP* => Not yet implemented
 Transport layer that directly makes an instance of the PHP backend and passes the fetched objects back in a single process context
+
+h2. Content Structure
+
+_These are ideas at the moment, to be discussed and eventually implemented._
+
+* [[PageTypeBundle]]
+
+* [[PageAssemblyBundle]]
+
+* [[MultilangBundle]]
 
 h2. Interface
 
 * *UI/Theme*: a system to provide unified concept to create themes. It should also provide a JS framework and one for CSS.
 
 * *Asset combination/minification*
+If we talk about css and js here, this should be Assetic.
 symfony 1.x examples:
   "npAssetsOptimizerPlugin":http://github.com/n1k0/npAssetsOptimizerPlugin
   "swCombinePlugin":http://www.symfony-project.org/plugins/swCombinePlugin
