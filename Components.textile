@@ -30,7 +30,7 @@ Map different types to different controllers.
 * [[PageAssemblyBundle]]
 Create pages for urls from different elements.
 
-* [[MultilangBundle]]
+* [[MultilangContentBundle]]
 Store multilanguage content in phpcr-odm.
 
 h2. Interface
