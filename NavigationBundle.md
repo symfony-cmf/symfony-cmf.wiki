@@ -1,0 +1,1 @@
+Service to walk through the phpcr tree and gather navigation information. See [[https://github.com/symfony-cmf/NavigationBundle]]
