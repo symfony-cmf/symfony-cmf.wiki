@@ -1,4 +1,8 @@
-*Copied from beberleins email. Please somebody evolve this...*
+To map from PHPCR to symfony2, we have the phpcr-odm doctrine project available at doctrine: https://github.com/doctrine/phpcr-odm
+
+----
+
+*Archived from beberleins email*
 
 Note for this section: There is an Apache project for Java already that does Object/Content mapping which could be a reference: [[http://incubator.apache.org/graffito/jcr-mapping/index.html]]
 
