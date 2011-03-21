@@ -1,10 +1,6 @@
-h1. Naming Conventions
+Obviously, we'll want a consistent bundle naming and namespacing conventions. Best practices for bundle naming in Symfony2 can be found here: [[http://symfony.com/doc/2.0/book/bundles.html#bundle-name]]
 
-Obviously, we'll want a consistent bundle naming and namespacing conventions. Best practices for bundle naming in Symfony2 can be found here: http://docs.symfony-reloaded.org/guides/bundles/best_practices.html#bundle-name
+One idea: Each Cmf bundle (Cmf being a very encompassing term) *uses the Symfony\Cmf vendor namespace*. Then, components are broken down further into category namespaces:
 
-One idea: Each CMF bundle (CMF being a very encompassing term) uses a CMF vendor namespace. Then, components could potentially be broken down further into category namespaces:
-
- * CMFMenuBundle (vendor namespace = _CMF_, no application namespace)
- * CMFBackendStorageBundle (vendor namespace = _CMF_, application namespace = _Backend_)
-
-The above is just an idea, and merits some discussion. An additional consideration is that a menu bundle (without persistence) would not actually be specific to a CMF, but applicable to all Symfony2 projects.
+ * MenuBundle (vendor namespace = _Symfony\Cmf_, no application namespace)
+ * BackendStorageBundle (vendor namespace = _Symfony\Cmf_, application namespace = _Backend_)
