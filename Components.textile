@@ -19,13 +19,19 @@ Transport layer that directly makes an instance of the PHP backend and passes th
 
 h2. Content Structure
 
-_These are ideas at the moment, to be discussed and eventually implemented._
+_Most of these are ideas at the moment, to be discussed and eventually implemented._
+
+* [[NavigationBundle]] (poc implemented)
+Build navigation trees.
 
 * [[PageTypeBundle]]
+Map different types to different controllers.
 
 * [[PageAssemblyBundle]]
+Create pages for urls from different elements.
 
 * [[MultilangBundle]]
+Store multilanguage content in phpcr-odm.
 
 h2. Interface
 
