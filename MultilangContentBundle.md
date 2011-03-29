@@ -5,6 +5,6 @@
  * Navigation: optionally sync the section refs? or main tree with refs and translation trees with refs to main tree?
 
 Can we plug this right into doctrine phpcr-odm? Maybe PostLoad for the lifecycle callbacks would be the place
-http://www.doctrine-project.org/docs/mongodb_odm/1.0/en/reference/annotations-reference.html?highlight=postload#haslifecyclecallbacks
+[[http://www.doctrine-project.org/docs/mongodb_odm/1.0/en/reference/annotations-reference.html?highlight=postload#haslifecyclecallbacks]]
 then people would have to annotate all their documents correctly to get multilang, which sounds ok.
 Calling it manually after loading the model sounds not user friendly at all. Have a translating repository is less than ideal as you have to make doctrine use that repository and people would have to extend from our repository and could not use their impl...
