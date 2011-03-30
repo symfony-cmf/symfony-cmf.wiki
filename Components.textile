@@ -22,7 +22,7 @@ h2. Content Structure
 _Most of these are ideas at the moment, to be discussed and eventually implemented._
 
 * [[NavigationBundle]] (poc implemented)
-Build navigation trees.
+Build navigation trees from menu structures.
 
 * [[PageTypeBundle]]
 Map different types to different controllers.
@@ -38,15 +38,14 @@ h2. Interface
 * *UI/Theme*: a system to provide unified concept to create themes. It should also provide a JS framework and one for CSS.
 
 * *Asset combination/minification*
-If we talk about css and js here, this should be Assetic.
-symfony 1.x examples:
-  "npAssetsOptimizerPlugin":http://github.com/n1k0/npAssetsOptimizerPlugin
-  "swCombinePlugin":http://www.symfony-project.org/plugins/swCombinePlugin
+Use AsseticBundle
 
-* *Asset dependency management*: The idea that something should manage asset dependencies (e.g. jquery meta requires jquery), asset paths (what is the path to "jquery") and allow interoperability between bundles (so that each bundle doesn't package and try to include the same asset over and over again).
+* *Asset dependency management*
+The idea that something should manage asset dependencies (e.g. jquery meta requires jquery), asset paths (what is the path to "jquery") and allow interoperability between bundles (so that each bundle doesn't package and try to include the same asset over and over again).
 symfony 1.x examples:
   "sfDynamicsPlugin":http://www.symfony-project.org/plugins/sfDynamicsPlugin
   "sfAssetsManagerPlugin":http://www.symfony-project.org/plugins/sfAssetsManagerPlugin
+Can Assetic do this as well??
 
 h2. Media
 
@@ -56,11 +55,6 @@ symfony 1.x examples:
   "sfImageTransformExtraPlugin":http://github.com/caefer/sfImageTransformExtraPlugin
 
 h2. Misc
-
-* *Menu system*
-symfony 1.x examples:
-  "ioMenuPlugin":http://github.com/weaverryan/ioMenuPlugin
-  "ioDoctrineMenuPlugin":http://github.com/weaverryan/ioDoctrineMenuPlugin
 
 * *Content filtering* (should look to use "eZ Components Document":http://ezcomponents.org/docs/tutorials/Document)
 symfony 1.x example:
