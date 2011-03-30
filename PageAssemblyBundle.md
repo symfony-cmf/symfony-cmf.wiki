@@ -3,10 +3,10 @@ Issue: Besides the main content of a page, you often need other content fragment
 Scope of this bundle: Only elements that are supposed to be changed by backend users are handled in the repository. Basic things like the navigation menu that are not supposed to be disabled should be handled with direct subrequests from the template. We do not want to recreate the drupal content/config mixup nightmare.
 
 Use Cases:
-* A sidebar entry specific to a single page
-* A sidebar entry that should be shown on manually selected pages
-* A sidebar entry that should be shown on pages determined by some program logic
-* All pages have the sidebar entry
+ * A sidebar entry specific to a single page
+ * A sidebar entry that should be shown on manually selected pages
+ * A sidebar entry that should be shown on pages determined by some program logic
+ * All pages have the sidebar entry
 
 Sidebar entries can both be totally static HTML and applications that generate some information. (automated "related pages", recent news, ...)
 
