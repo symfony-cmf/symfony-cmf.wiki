@@ -1,7 +1,8 @@
  * Interface for content translation service
-     * Default impl that looks for namespaced attribute trans:<langcode> with node reference or child with name trans:<langcode>. If found, set model fields to translated strings.
- * Interface for language order to try (could be based on anything)
+     * Default impl that looks for namespaced attribute trans:<langcode> with node reference or child with name trans:<langcode>. If found, set model fields to translated strings. If not found, throws a not found exception.
+ * Interface for language order to try (could be based on anything), injected
      * Default impl with a langcode array per requested language
+     * To have no language fallback, just use always the current language and no others.
  * Navigation: optionally sync the section refs? or main tree with refs and translation trees with refs to main tree?
 
 Can we plug this right into doctrine phpcr-odm? Maybe PostLoad for the lifecycle callbacks would be the place
