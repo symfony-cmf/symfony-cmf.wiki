@@ -33,6 +33,7 @@ Informations about a sections:
 
 Frontend:
 Sections handler service that calls the right service based on configuration. If subrequest security goes not into symfony2 core, we have to do security checks here. Sounds like the perfect place for ESI support, too.
+{% render "@PageAssembly.Sections.indexAction" with {'sectionname'} %}
 
 Backend:
 Content that is in 1:1 relation with a section could be transparently
@@ -71,3 +72,4 @@ Version ++: User friendly and flexible
  * When creating menu items, backend could check if this route is overwritten to some other controller and warn the user in that case. It might be still useful to allow to be allowed to edit sections on that page because then the app at that route can use the sections system too.
  * Nice editor that shows the sections on the template to assign content visually. Frontend edit support?
  * Maybe somebody from apostrophe can help here to get a cool system and also something apostrophe can then use for their symfony2 version?
+ * Templates for assemblies to import in the navigation elements, to manage whole parts of the site.
