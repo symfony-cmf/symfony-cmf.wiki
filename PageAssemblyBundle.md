@@ -2,6 +2,14 @@ Issue: Besides the main content of a page, you often need other content fragment
 
 Scope of this bundle: Only elements that are supposed to be changed by backend users are handled in the repository. Basic things like the navigation menu that are not supposed to be disabled should be handled with direct subrequests from the template. We do not want to recreate the drupal content/config mixup nightmare.
 
+Use Cases:
+* A sidebar entry specific to a single page
+* A sidebar entry that should be shown on manually selected pages
+* A sidebar entry that should be shown on pages determined by some program logic
+* All pages have the sidebar entry
+
+Sidebar entries can both be totally static HTML and applications that generate some information. (automated "related pages", recent news, ...)
+
 To do this, the PageAssemblyBundle distinguishes "menu items" and "content items". A menu item has its public url and represents an entire web page, as per the [[NavigationBundle]]. Every page has a couple of *sections*. Each section can contain references to content items that should be rendered in that place.
 The template of the page type defines where (and if) to render the contents of each section.
 The backend knows which sections are available and allows to configure what content is assigned into which section.
