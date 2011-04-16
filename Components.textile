@@ -8,14 +8,14 @@ JCR compatible interfaces, common functionality and unit tests.
 * *Content Repository Client* => Jackalope
 The standard client.
 
-* *Content Repository Transport* => Jackalope Davex
-Transport layer implementing the extended Webdav protocol Davex
+* *Content Repository Transport - Jackalope Davex*
+Transport layer implementing the extended Webdav protocol Davex to talk with jackrabbit
+
+* *Content Repository Transport - Native PHP* => using Doctrine DBAL
+Transport layer that stores into standard relational databases with the help of the doctrine database abstraction
 
 * *Content Repository Backend* => doctrine phpcr-odm
 The standard backend, using PHP and Doctrine. Currently based on jackalope
-
-* *Content Repository Transport - Native PHP* => Not yet implemented
-Transport layer that directly makes an instance of the PHP backend and passes the fetched objects back in a single process context
 
 h2. Content Structure
 
