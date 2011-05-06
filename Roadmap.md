@@ -15,11 +15,16 @@ We hope to have CMF ready when Symfony2 gets published as stable release. The da
 ### PHPCR API stabilization
 **Lead: David Buchmann**
 
-* Conclusions on Java -> PHP interface cleanup
-* https://fosswiki.liip.ch/display/jackalope/From+JCR+to+PHPCR
+Planned to work on in May and June 2011 @liip, together with the JCR authors.
+
+* Final decision if anything is missing
+* https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt
+* http://java.net/jira/browse/JSR_333-28
 
 ### Jackalope-Jackrabbit
-**Lead: David Buchmann**, Helpers??
+**Lead: David Buchmann**, Daniel Barsotti
+
+Planned to work on in May 2011 @liip.
 
 *Implement the missing basic stuff against Java backend. This must be ready when people start coding the components, so they have something to test against. The PHP version will provide the same interfaces, so switching to that is done in Phase 2 once its ready.*
 
@@ -29,15 +34,14 @@ We hope to have CMF ready when Symfony2 gets published as stable release. The da
 * JACK-15: Finish basic read including API tests
 * JACK-16: Finish basic write including API tests
 * JACK-33: Tutorial for how to use PHPCR
-* JACK-11: Implement the JCR-SQL2 interfaces for searching
-* JACK-13: Implement the Versioning interfaces
+* <strike>JACK-11: Implement the JCR-SQL2 interfaces for searching</strike>
+* JACK-13: Finish implementing Versioning (get single versions - getting all versions is implemented)
 * JACK-12: Finish implementing NodeType
 * JACK-14: Implement security interfaces
 
-### PHPCR to Symfony CMF Mapper
-**Lead: Benjamin??**, Helpers: ??
+### PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm
 
-Provide a glue library that maps cmf objects into the PHPCR. See [[PHPCR CMF Mapper]] for details.
+Provide a glue library that maps cmf objects into the PHPCR. https://github.com/doctrine/phpcr-odm/
 
 ### User Stories
 **Lead: ???**
@@ -69,6 +73,9 @@ Write user stories for the features we want to implement.
 
 * RDBMS Storage Layer (table for nodes with workspace, uuid, json dump. second table for tree per workspace)
 * Search adapter - Provide default of Zend_Search_Lucene but allow for others such as a Solr.
+
+Work in progress on Jackalope in the DoctrineDBAL branch:
+https://github.com/jackalope/jackalope/tree/DoctrineDBAL
 
 ### Jackalope-Jackrabbit
 
