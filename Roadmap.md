@@ -67,7 +67,7 @@ Write user stories for the features we want to implement.
 * archive (cheap)
 * routing of user path to backend repository paths (SEO etc)
 
-See also [Feature Voting]
+See also [[Feature Voting]]
 
 ### Jackalope-RDBMS
 
