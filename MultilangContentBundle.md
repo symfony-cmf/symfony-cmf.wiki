@@ -1,3 +1,5 @@
+first draft is online at https://github.com/symfony-cmf/MultilangContentBundle
+
  * Interface for content translation service
      * Default impl that looks for namespaced attribute trans:<langcode> with node reference or child with name trans:<langcode>. If found, set model fields to translated strings. If not found, throws a not found exception.
  * Interface for language order to try (could be based on anything), injected
