@@ -67,6 +67,8 @@ Write user stories for the features we want to implement.
 * archive (cheap)
 * routing of user path to backend repository paths (SEO etc)
 
+See also [Feature Voting]
+
 ### Jackalope-RDBMS
 
 *Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
