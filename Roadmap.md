@@ -41,12 +41,10 @@ Planned to work on in May 2011 @liip.
 
 ### PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm
 
-Provide a glue library that maps cmf objects into the PHPCR. https://github.com/doctrine/phpcr-odm/
+Provide a glue library that maps cmf objects into the PHPCR. [[https://github.com/doctrine/phpcr-odm/]]
 
-### User Stories
-**Lead: ???**
+The [PHPCR ODM Roadmap](https://github.com/doctrine/phpcr-odm/wiki/Roadmap) can be found over at the phpcr-odm github project.
 
-Write user stories for the features we want to implement.
 
 ## Phase 2: Implementing
 **Please somebody update this section :-)** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[Rough Time Estimates]] list could be split onto more than one team, once the foundation architecture has been designed.
