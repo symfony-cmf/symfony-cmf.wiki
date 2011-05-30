@@ -21,7 +21,7 @@ By default the server is listening on the 8080 port, you can change this by spec
 
 <pre>
 <code>
-java -jar jackrabbit-standalone-2.1.2.jar --port 8888
+java -jar jackrabbit-standalone-2.2.7-jackalope-SNAPSHOT.jar --port 8888
 </code>
 </pre>
 
