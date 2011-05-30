@@ -4,13 +4,16 @@ You'll need a working installation of a JCR backend to be able to test JCR clien
 
 Make sure you have a Java Virtual Machine installed on your computer. If not, you can grab one from here: "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 
-Download the latest version of Jackrabbit on the apache page, for the moment it's the 2.1.2 one "http://www.apache.org/dyn/closer.cgi/jackrabbit/2.1.2/jackrabbit-standalone-2.1.2.jar":http://www.apache.org/dyn/closer.cgi/jackrabbit/2.1.2/jackrabbit-standalone-2.1.2.jar
+Download the latest version of Jackrabbit from here
+"http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/"
+
+(the 2.2.x branch of apache doesn't have some critical patches we need, see https://github.com/jackalope/jackrabbit/blob/2.2-jackalope/README.jackalope.patches.md for the details)
 
 Then, in the folder where you downloaded the .jar file, just launch it
 
 <pre>
 <code>
-java -jar jackrabbit-standalone-2.1.2.jar
+java -jar jackrabbit-standalone-2.2.7-jackalope-SNAPSHOT.jar
 </code>
 </pre>
 
