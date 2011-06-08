@@ -27,7 +27,7 @@ java -jar jackrabbit-standalone-2.2.7-jackalope-SNAPSHOT.jar --port 8888
 
 <h2>Populating sample content</h2>
 
-Jackrabbit provides a web interface running on http://localhost:8080 (change the port with your own if needed). In the "default workspace" part on the left you'll find a "Populate" link. Go there and populate your workspace with some sample contents.
+Jackrabbit provides a web interface running on http://localhost:8080 (change the port with your own if needed). In the "default workspace" part on the left you'll find a "Populate" link. Go there and populate your workspace with some sample contents. Note that this will not be useable with the Cmf bundles from the sandbox.
 
 Here you go! You have a working JCR backend on your computer.
 
