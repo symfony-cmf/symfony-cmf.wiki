@@ -6,7 +6,7 @@ Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. Yo
 
 # PHPCR
 
-The [[PHPCR|https://github.com/jackalope/phpcr]] is the PHP interface for the JCR specification. This interface does not mimic the JCR interface 1:1 and instead provides a PHP-ified equivalent API. The [[Jackalope Client|https://github.com/jackalope/jackalope]] implements this interface.
+The [[PHPCR|https://phpcr.github.com/]] is the PHP interface for the JCR specification. This interface does not mimic the JCR interface 1:1 and instead provides a PHP-ified equivalent API. The [[Jackalope Client|https://github.com/jackalope/jackalope]] implements this interface.
 
 # Transport Layer
 
