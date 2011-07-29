@@ -12,8 +12,8 @@ We started building a [[Roadmap]] for version 1.0.
 
 h2. Architecture
 
-The aim of this project is to provide a Framework for Content Management on top of "Symfony2 PHP framework":http://symfony.com/.
-It will be based on top of a content repository  in order to achieve separation of the frontend, storage and transport layers in order to enable people to pick and choose the right approaches for their CMS without having to reimplement various bundles over again just because they for example use a different storage server. We plan to use PHPCR, the port of the Java Content Repository (JCR) specification to php. This will also enable hybrid setups, where for example a PHP frontend gets content from a Java backend. See [[Architecture]] for more information.
+The Symfony CMF is a content management framework on top of "Symfony2 PHP framework":http://symfony.com/.
+The storage layer is the phpcr content repository in order to achieve separation of the frontend, storage and transport layers. People can pick and choose the right approaches for their CMS without having to reimplement various bundles over again just because they for example use a different storage server. The phpcr standard also enables hybrid setups, where for example a PHP frontend gets content from a Java backend. See [[Architecture]] for more information.
 
 Have a look at the [[Cmf Sandbox|https://github.com/symfony-cmf/cmf-sandbox]] to see our ideas in action.
 
