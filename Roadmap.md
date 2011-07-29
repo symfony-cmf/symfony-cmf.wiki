@@ -49,16 +49,19 @@ The [PHPCR ODM Roadmap](https://github.com/doctrine/phpcr-odm/wiki/Roadmap) can 
 ## Phase 2: Implementing
 **Please somebody update this section :-)** How do we split teams? On the mailing list, only Frontend/Admin generator got mentioned. I feel that the [[Rough Time Estimates]] list could be split onto more than one team, once the foundation architecture has been designed.
 
+Core bundles go into https://github.com/symfony-cmf/symfony-cmf
+
+* <strike>basic ContentBundle</strike> (done, part of symfony-cmf)
 * blog, article, news widget
 * galleries widget collect resources of a type together (not only images but maybe other stuff too)
-* sitemap (block with pieces of the navigation like menu, breadcrumb, full sitemap)
+* <strike>sitemap (block with pieces of the navigation like menu, breadcrumb, full sitemap)</strike> (done, part of symfony-cmf)
 * multidomain (same content in different looks)
 * multi tenant (one instance with multiple separate sites)
-* content asset management (images, files)
-* i18n, l10n (support symfony2 core concepts)
+* content asset management (images, files). ImagineBundle integration, Sonata MediaBundle integration?
+* i18n, l10n (support symfony2 core concepts). Some work done in symfony-cmf
 * linear workflow (draft, ready, published, archived...)
 * authentication & authorization
-* linear versioning
+* linear versioning control in interfaces
 * multiple output filter
 * deployment mechanism (for code and content)
 * search client infrastructure
