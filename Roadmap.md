@@ -32,8 +32,8 @@ Planned to work on in May 2011 @liip.
 
 * Adaptions for JACK-32
 * <strike>JACK-15: Finish basic read including API tests</strike>
-* JACK-16: Finish basic write including API tests
-* JACK-33: Tutorial for how to use PHPCR
+* JACK-16: Finish basic write including API tests (lots of progress, but the task is epic)
+* <strike>JACK-33: Tutorial for how to use PHPCR</strike>
 * <strike>JACK-11: Implement the JCR-SQL2 interfaces for searching</strike>
 * <strike>JACK-13: Finish implementing Versioning (get single versions - getting all versions is implemented)</strike>
 * JACK-12: Finish implementing NodeType
