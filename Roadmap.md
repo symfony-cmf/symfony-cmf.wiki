@@ -6,6 +6,7 @@
 **Status:** Done
 
 Largely done, minor performance related tweaks might be needed.
+
 * https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt
 * http://java.net/jira/browse/JSR_333-28
 
