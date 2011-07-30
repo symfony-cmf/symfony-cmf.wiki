@@ -50,7 +50,7 @@ Build an administration interface infrastructure. Core topics are
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration)
 
 ### Asset Management ###
-**Lead: dbu**
+**Lead: lsmith77**
 
 Integrate user managed asset management into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.)
 Both backend and frontend.
