@@ -10,7 +10,7 @@ Largely done, minor performance related tweaks might be needed.
 * http://java.net/jira/browse/JSR_333-28
 
 ### Jackalope-Jackrabbit
-**Lead: David Buchmann**, Daniel Barsotti
+**Lead: David Buchmann**, Daniel Barsotti  
 **Status:** Well usable, ongoing improvements
 
 * Implement the missing basic stuff against Java backend: Liip is working on it. Ready to be developped on.
