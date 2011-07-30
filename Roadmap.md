@@ -43,8 +43,9 @@ Core bundles go into the [symfony-cmf repository](https://github.com/symfony-cmf
 **Lead: ???**
 
 Build an administration interface infrastructure. Core topics are
+
 * Tree view for editing the menu and for accessing content to edit.
-* Integration of phpcr-odm with Sonata AdminBundle (#87)
+* Integration of phpcr-odm with Sonata AdminBundle. #87
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration)
 
