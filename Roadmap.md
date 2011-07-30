@@ -95,7 +95,7 @@ Build a blog bundle or make a good existing one work with the symfony cmf. Inclu
 * Documentation: Provide a tutorial for the cmf
 
 ### Jackalope-RDBMS
-**Lead: Benjamin Eberlein**
+**Lead: Benjamin Eberlein**  
 **Status:** Experimental, basic read and write works.
 
 *Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
