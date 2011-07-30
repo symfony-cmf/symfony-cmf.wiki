@@ -85,7 +85,7 @@ Have some sort of authorization system to have content with limited access.
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=security)
 
 ### Standard Content ###
-**Lead: **
+**Lead: ???**
 
 Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds.
 
