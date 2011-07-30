@@ -70,6 +70,7 @@ Both backend and frontend.
 **Lead: ???**
 
 Make sure the translation things work properly. 
+
 * Menu and URL handled in topic Menu and Routing
 * Translation of content: Review the current MultilangContentBundle
 
