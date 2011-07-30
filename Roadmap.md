@@ -31,7 +31,7 @@ Largely done, minor performance related tweaks might be needed.
 
 Provide a glue library that maps cmf objects into the PHPCR. [[https://github.com/doctrine/phpcr-odm/]]
 
-The [PHPCR ODM Roadmap](https://github.com/doctrine/phpcr-odm/wiki/Roadmap) can be found over at the phpcr-odm github project.
+The [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR) list things that should be done or are in progress.
 
 
 ## Phase 2: Implementing
