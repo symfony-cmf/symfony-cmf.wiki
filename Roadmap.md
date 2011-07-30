@@ -2,11 +2,6 @@
 
 ## Phase 1: Preparation
 
-### Basic Architecture
-**Lead: ???**
-
-* Plan how we bring stuff together. Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide.
-
 ### <strike>PHPCR API stabilization</strike>
 **Status:** Done
 
@@ -92,6 +87,12 @@ Build a blog bundle or make a good existing one work with the symfony cmf. Inclu
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle)
 
+### CMF topics without issues ###
+*Other important things that should be pushed forward*
+
+* Page assembly. Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide. Review 
+[SonataPageBundle](https://github.com/sonata-project/SonataPageBundle/) and see if we can integrate this or become compatible. (SonataPageBundle is a rudimentary CMS in one bundle)
+* Documentation: Provide a tutorial for the cmf
 
 ### Jackalope-RDBMS
 **Lead: Benjamin Eberlein**
