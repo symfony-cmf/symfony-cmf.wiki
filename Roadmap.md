@@ -40,7 +40,7 @@ The [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR)
 Core bundles go into the [symfony-cmf repository](https://github.com/symfony-cmf/symfony-cmf)
 
 ### Administration ###
-**Lead: ???**
+**Lead: lsmith77**
 
 Build an administration interface infrastructure. Core topics are
 
@@ -50,7 +50,7 @@ Build an administration interface infrastructure. Core topics are
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration)
 
 ### Asset Management ###
-**Lead: ???**
+**Lead: dbu**
 
 Integrate user managed asset management into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.)
 Both backend and frontend.
@@ -58,7 +58,7 @@ Both backend and frontend.
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle)
 
 ### Menu and routing ###
-**Lead: ???**
+**Lead: dbu**
 
 * Menu is built with the KnpMenuBundle infrastructure
     * Menu entries can be just an URL, a route or a reference to a content
@@ -67,7 +67,7 @@ Both backend and frontend.
 [Issues menu](https://github.com/symfony-cmf/symfony-cmf/issues?labels=menu), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
 
 ### i18n ###
-**Lead: ???**
+**Lead: p16**
 
 Make sure the translation things work properly. 
 
@@ -76,17 +76,18 @@ Make sure the translation things work properly.
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=I18N)
 
+
 ### Security ###
-**Lead: ???**
+**Lead: uwej711**
 
 Have some sort of authorization system to have content with limited access.
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=security)
 
 ### Standard Content ###
-**Lead: ???**
+**Lead: **
 
-Build a blog bundle or make a good existing one work with the symfony cmf. Including comments and RSS feeds.
+Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds.
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle)
 
