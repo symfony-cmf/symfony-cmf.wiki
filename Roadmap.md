@@ -35,7 +35,7 @@ Provide a glue library that maps cmf objects into the PHPCR. [[https://github.co
 The [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR) list things that should be done or are in progress.
 
 
-## Phase 2: [Implementing]
+## Phase 2: Implementing
 
 Core bundles go into the [symfony-cmf repository](https://github.com/symfony-cmf/symfony-cmf)
 
