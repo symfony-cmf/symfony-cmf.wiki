@@ -64,6 +64,8 @@ Both backend and frontend.
     * Menu entries can be just an URL, a route or a reference to a content
 * For content, URL is built as a tree in the repository with references to content (allows for multilang and to have different trees to the same content)
 
+More info at [Routing and Menu]
+
 [Issues menu](https://github.com/symfony-cmf/symfony-cmf/issues?labels=menu), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
 
 ### i18n ###
