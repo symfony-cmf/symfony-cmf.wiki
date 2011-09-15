@@ -1,0 +1,15 @@
+Following the [Symfony Day Cologne 2011](http://www.symfonyday.com/), we will have a hackday on the CMF in Cologne, Germany. [Interlutions](http://www.interlutions.de/kontakt.html) kindly provides room for the hackday. We will start at 10 a.m. and hack until they have to throw us out (or we decide to leave on our own accord).
+
+You can of course join spontaneously, but if you already know you can come, it would be nice to know. Please edit the table below to announce yourself.
+
+<table>
+  <tr><th>Who</th><th>Contact</th><th>Comment</th></tr>
+  <tr><td>David Buchmann</td><td>david@liip.ch</td></tr>
+</table>
+
+h2. Agenda
+
+* Discuss the roadmap
+* Menu, Content & URL finalization
+
+_If you have something you specifically want to discuss / do, please add here_
