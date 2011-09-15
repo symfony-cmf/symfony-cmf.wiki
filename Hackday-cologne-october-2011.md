@@ -1,4 +1,4 @@
-Following the [Symfony Day Cologne 2011](http://www.symfonyday.com/), we will have a hackday on the CMF in Cologne, Germany. [Interlutions](http://www.interlutions.de/kontakt.html) kindly provides room for the hackday. We will start at 10 a.m. and hack until they have to throw us out (or we decide to leave on our own accord).
+Following the [Symfony Day Cologne 2011](http://www.symfonyday.com/), we will have a hackday on the CMF in Cologne, Germany. [Interlutions](http://www.interlutions.de/kontakt.html) kindly provides room for the hackday. We will start on *Saturday October 22nd, at 10 a.m.* and hack until they have to throw us out (or we decide to leave on our own accord).
 
 ## Attendees
 
