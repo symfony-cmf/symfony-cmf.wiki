@@ -8,6 +8,7 @@ You can of course join spontaneously, but if you already know you can come, it w
   <tr><th>Who</th><th>Contact</th><th>Comment</th></tr>
   <tr><td>David Buchmann</td><td>david@liip.ch</td><td>-</td></tr>
   <tr><td>Henri Bergius</td><td>henri.bergius@nemein.com</td><td>Representing IKS and Midgard</td></tr>
+  <tr><td>Lukas Kahwe Smith</td><td>smith@pooteeweet.org</td><td>-</td></tr>
 </table>
 
 ## Agenda
