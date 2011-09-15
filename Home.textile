@@ -2,6 +2,8 @@ Welcome to the symfony-cmf wiki!
 
 For contact details check the "README":http://github.com/symfony-cmf/symfony-cmf/blob/master/README.mdown
 
+Join the [[Hackday Cologne October 2011]]
+
 h2. Mission Statement
 
 The Symfony CMF project makes it easier for **developers** to add **CMS functionality** to applications built with the **Symfony2 PHP** framework. Key development principles for the provided **set of bundles** are **scalability**, **usability**, **documentation** and **testing**.
