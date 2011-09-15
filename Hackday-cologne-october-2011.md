@@ -4,7 +4,7 @@ You can of course join spontaneously, but if you already know you can come, it w
 
 <table>
   <tr><th>Who</th><th>Contact</th><th>Comment</th></tr>
-  <tr><td>David Buchmann</td><td>david@liip.ch</td></tr>
+  <tr><td>David Buchmann</td><td>david@liip.ch</td><td>-</td></tr>
 </table>
 
 h2. Agenda
