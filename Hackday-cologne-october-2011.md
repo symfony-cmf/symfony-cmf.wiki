@@ -15,5 +15,6 @@ You can of course join spontaneously, but if you already know you can come, it w
 
 * Discuss the roadmap
 * Menu, Content & URL finalization
+* Begin work on media asset management
 
 _If you have something you specifically want to discuss / do, please add here_
