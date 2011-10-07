@@ -96,7 +96,7 @@ Build a blog bundle or make a good existing one work with the symfony cmf sandbo
 ### CMF topics without issues ###
 *Other important things that should be pushed forward*
 
-* Page assembly. Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide. Review 
+* [PageAssemblyBundle] Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide. Review 
 [SonataPageBundle](https://github.com/sonata-project/SonataPageBundle/) and see if we can integrate this or become compatible. (SonataPageBundle is a rudimentary CMS in one bundle)
 * Documentation: Provide a tutorial for the cmf. **Topic leaders push for tutorials for their topics. dbu tries to coordinate overall.**
 
