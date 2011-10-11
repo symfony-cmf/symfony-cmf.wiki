@@ -12,6 +12,7 @@ You can of course join spontaneously, but if you already know you can come, it w
   <tr><td>Christian Heinrich</td><td>christian.heinrich@livando.com</td><td>Will need introduction into the CMF :)</td>
   <tr><td>Uwe Jäger</td><td>uwej711@googlemail.com</td><td>-</td></tr>
   <tr><td>Pierre Minnieur</td><td>pm@pierre-minnieur.de</td><td></td></tr>
+  <tr><td>Piotr Pokora</td><td>piotr.pokora@nemein.com</td><td>Midgard developer</td></tr>
 </table>
 
 ## Agenda
