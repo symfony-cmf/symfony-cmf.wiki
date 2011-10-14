@@ -2,7 +2,7 @@
 
 Here is a first simple diagram to illustrate how JCR compares to RDBMS/NoSQL. You might notice that there is very little difference to the diagram below.
 
-[[https://github.com/symfony-cmf/symfony-cmf/blob/master/docs/JCRvsRDBMSvsNoSQL.png]]
+![PHPCRvsRDBMSvsNoSQL](https://github.com/symfony-cmf/symfony-cmf/blob/master/docs/JCRvsRDBMSvsNoSQL.png)
 
 # PHP content repository
 
