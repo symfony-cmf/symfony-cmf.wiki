@@ -11,10 +11,9 @@ Use Cases:
 
 Sidebar entries can both be totally static HTML and applications that generate some information. (automated "related pages", recent news, ...)
 
-To do this, the PageAssemblyBundle distinguishes "menu items" and "content items". A menu item has its public url and represents an entire web page, as per the [[NavigationBundle]]. Every page has a couple of *sections*. Each section can contain references to content items that should be rendered in that place.
+Every page has a number of *sections*. Each section can contain references to content items that should be rendered in that place.
 The template of the page type defines where (and if) to render the contents of each section.
 The backend knows which sections are available and allows to configure what content is assigned into which section.
-In PHPCR terms, we use node references to model the relationship because its potentially many-to-many.
 
 Note: In symonfy2, there is the concept of slots (for php templates), called block in Twig. They are intended to allow extension of templates. The cmf sections are a different concept.
 
@@ -36,20 +35,12 @@ Sections handler service that calls the right service based on configuration. If
 {% render "@PageAssembly.Sections.indexAction" with {'sectionname'} %}
 
 Backend:
-Content that is in 1:1 relation with a section could be transparently
-handled: Create when menu entry is created, edit inline.
+Content that is in 1:1 relation with a section could be transparently handled: Create when page is created, edit inline.
 
-Storage: Each section is a multivalue property with node references named
-section:<sectionname>.
-The repository could look like the following (but the section module won't
-assume anything, it just uses the repository)
+Storage of explicit mappings: Documents with fields section_<sectionname> that contain arrays of references.
+In PHPCR-ODM, it would be a multivalue @Reference annotation, in ORM a manyToMany relation. One document for global mapping, others for specific pages.
 
-    .../navigation/main/<navigation tree>
-                  /service/<service navigation tree>
-    .../content/sometype/<some distribution>/<contentnode>
-               /othertype/<some distribution>/<othercontent>
-
-The nodes in navigation tree are the ones containing references for the sections. All elements are stored somewhere in content.
+Question: Where does this fit in? Is this the actual pages, and the main content is just referenced? Or can we have a main content *and* inject the mapping information?
 
 "Roadmap"
 
