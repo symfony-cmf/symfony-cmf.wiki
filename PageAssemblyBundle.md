@@ -1,4 +1,4 @@
-Issue: Besides the main content of a page, you often need other content fragments like elements in a sidebar to show related information to that page or highlight the latest messages. Some of this information is on a per page basis, other elements should be shown on every page of the site or some selection of pages.
+Issue: Besides the main content of a page, you often need other content fragments like elements in a sidebar to show related information to that page or highlight the latest messages. Some of this information is on a per page basis, other elements should be shown on every page of the site or some selection of pages. This can be static content (aka a ODM/ORM Document/Entity) or dynamic (aka a controller action that needs to be called).
 
 Scope of this bundle: Only elements that are supposed to be changed by backend users are handled in the repository. Basic things like the navigation menu that are not supposed to be disabled should be handled with direct subrequests from the template. We do not want to recreate the drupal content/config mixup nightmare.
 
