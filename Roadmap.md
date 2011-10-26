@@ -74,7 +74,7 @@ More info at [[Routing and Menu]]
 Make sure the translation things work properly. 
 
 * Menu and URL handled in topic Menu and Routing
-* Translation of content: Review the current MultilangContentBundle
+* Translation of content: Review the current [[MultilangContentBundle]]
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=I18N)
 
