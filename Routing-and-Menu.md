@@ -14,4 +14,4 @@ Inside the PHPCR tree, we have 3 areas:
 
  * Menulinks: Menu entry can be a link to other entry in same or other menu, or other route, or external http url (=> rendered with target url in the template to avoid HTTP redirect)
 
- * When creating menu items, backend could check if this route is overwritten to some other controller and warn the user in that case. It might be still useful to allow to be allowed to edit sections on that page because then the app at that route can use the sections system too.
+ * When creating menu items, backend could check if this route is overwritten to some other controller and warn the user in that case. It might be still useful to allow creating such entries as then content can overwrite system routes - depends on the use case.
