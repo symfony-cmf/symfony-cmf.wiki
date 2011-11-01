@@ -46,7 +46,6 @@ Question: Where does this fit in? Is this the actual pages, and the main content
 
 Version 0: Simple
 
- * Basic services to do the menu
  * Only individual and global section config (you can still have by-template sections if you use different section names)
  * Config of sections is manual
 
@@ -54,13 +53,11 @@ Version +: Improved
 
  * Editing & creating content directly from the section configuration
  * ESI support
- * Menulinks: Menu entry can be a link to other entry in same or other menu, or other route, or external http url (=> rendered with target url in the template to avoid HTTP redirect)
 
 Version ++: User friendly and flexible
 
  * Service to decide available sections and allowed content for that section on this page
  * Read config out of templates or some metadata
- * When creating menu items, backend could check if this route is overwritten to some other controller and warn the user in that case. It might be still useful to allow to be allowed to edit sections on that page because then the app at that route can use the sections system too.
  * Nice editor that shows the sections on the template to assign content visually. Frontend edit support?
  * Maybe somebody from apostrophe can help here to get a cool system and also something apostrophe can then use for their symfony2 version?
  * Templates for assemblies to import in the navigation elements, to manage whole parts of the site.
