@@ -87,19 +87,20 @@ We think a method to get all available locales is not needed. You will configure
 
 The pros and cons that we thought about for PHPCR-ODM-level translations:
 pros:
- * easy to use
- * no additional bundle
- * explicit API (e.g. persistTranslation(), not $article->lang='de';
-persist($article))
- * easy to implement
- * efficient
- * nice feature for an ODM
+
+* easy to use
+* no additional bundle
+* explicit API (e.g. persistTranslation(), not $article->lang='de'; persist($article))
+* easy to implement
+* efficient
+* nice feature for an ODM
+
 cons:
- * monolithic
- * less compatible with other doctrine doc managers.  would make
-migration phpcr-odm => foo-oxm harder.
- * adds yet another way to translate something
- * may complicate implementation of OxM-agnostic Bundles/libs
+
+* monolithic
+* less compatible with other doctrine doc managers.  would make migration phpcr-odm => foo-oxm harder.
+* adds yet another way to translate something
+* may complicate implementation of OxM-agnostic Bundles/libs
 
 Most of the cons be could be overcome at some future time by
 implementing something that works with the currently-most-accepted way
