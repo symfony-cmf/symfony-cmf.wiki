@@ -17,6 +17,7 @@ Calling it manually after loading the model sounds not user friendly at all. Hav
 This bundle should be moved to doctrine-phpcr-odm directly, it is useful without the cmf and even without symfony2.
 
 We considered:
+
 1. Adding PHPCR-ODM support for the Gedmo [Translator extension](https://github.com/l3pp4rd/DoctrineExtensions/pull/176)
 1. Adding PHPCR-ODM support for the Gedmo [Translatable extension](https://github.com/l3pp4rd/DoctrineExtensions/blob/master/doc/translatable.md)
 1. Adding native translation support to [PHPCR-ODM](https://github.com/doctrine/phpcr-odm)
@@ -44,7 +45,7 @@ definitely be the most efficient.
 ### Annotations
 
 * Document level annotation attribute ``translator``: choose strategy child or attribute (or more strategies yet to come). Replaces @cmfTranslate\Multilang(strategy=)
-* Field level annotation ``@Locale``: store the locale of this document. Replaces @cmfTranslate\Language
+* Field level annotation ``@PHPCRODM\Locale``: store the locale of this document. Replaces @cmfTranslate\Language
 * Field level annotation attribute ``translated``: mark this field as translated. Replaces @cmfTranslate\Translated
 
 Open questions:
@@ -53,13 +54,24 @@ Open questions:
 
 ### API
 
-We will inject a language choose strategy into the odm that will decide on the default language (ie based on a configured order or based on current locale, ...)
+We will inject a language choose strategy class into the odm that will decide on the default language and provide a language fallback order (ie based on a configured order or based on current locale, ...)
 
+**added semantics**
+``DocumentManager::find()`` will use the injected strategy to load the document in the best language it can find along the language fallback order.<br/>
+``DocumentManager::persist()`` will use the locale from the @Locale annotation and if that is not present, it will use the default language from the strategy to decide on the locale for translated fields. (TODO: error on empty @locale field or use default?)
+
+**new methods**
+``DocumentManager::findTranslation(..., $locale, $fallback=true)`` loads the specified language. If fallback is not set to false, it will walk the language fallback according to the injected strategy until it finds a content. If there is no language in the fallback queue, a not found exception will be thrown as if the document did not exist at all. Note that this will be the same object as you got with a previous find/findTranslation call - we can't allow copies of objects to exist or it will confuse the hell out of phpcr-odm.<br/>
+``DocumentManager::persistTranslation(..., $locale)`` persists the document in the specified locale. It will throw an exception if the @Locale field is non-empty and different from $locale.
+``DocumentManager::translate($document, $locale)`` translates the supplied document into a different language. The @Locale field if present is updated with the supplied $locale. No language fallback is attempted.
+``DocumentManager::getLocalesFor($document)`` accepts either a document instance or an id (= path) string and returns a list of all locales that exist for the specified document.
+
+We think a method to get all available locales is not needed. You will configure this for your setup anyways. TODO: or should we maintain such a list and refuse persisting translations in locales not in that list? We think being open about what locales to store can be useful, especially in a system with potentially large number of languages.
 
 ### Illustration
     $article = new Article();
     $article->setTitle('New song');
-    $odm->persist($article); // persist default (configured) translation
+    $odm->persist($article); // persist with default (configured) locale
 
     $article->setTitle('Neues Lied');
     $odm->persistTranslation($article, 'de');
@@ -68,10 +80,6 @@ We will inject a language choose strategy into the odm that will decide on the d
     $article->setTitle('Nouvelle chanson');
     $odm->persistTranslation($article, 'fr');
     ...
-
-The translatable fields could be annotated like this:
-    @PHPCRODM\String(translatable=true)
-
 
 The pros and cons that we thought about for PHPCR-ODM-level translations:
 pros:
