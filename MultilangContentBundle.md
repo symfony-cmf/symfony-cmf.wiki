@@ -49,8 +49,9 @@ definitely be the most efficient.
 * Field level annotation attribute ``translated``: mark this field as translated. Replaces @cmfTranslate\Translated
 
 Open questions:
+
 * Do we need translated on other annotations like @Child?
-** As long as we just use find(), the child will be loaded in the correct language too. But if we did findTranslation, that translation request will be lost if we dont do something extra. If we do something, i think it should be implicit, not even needing the translated annotation.
+    * As long as we just use find(), the child will be loaded in the correct language too. But if we did findTranslation, that translation request will be lost if we dont do something extra. If we do something, i think it should be implicit, not even needing the translated annotation.
 
 ### API
 
