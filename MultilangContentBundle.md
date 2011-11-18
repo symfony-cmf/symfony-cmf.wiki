@@ -67,7 +67,7 @@ We will inject a language choose strategy class into the odm that will decide on
 ``DocumentManager::translate($document, $locale)`` translates the supplied document into a different language. The @Locale field if present is updated with the supplied $locale. No language fallback is attempted.<br/>
 ``DocumentManager::getLocalesFor($document)`` accepts either a document instance or an id (= path) string and returns a list of all locales that exist for the specified document.
 
-We think a method to get all available locales is not needed. You will configure this for your setup anyways. *TODO*: or should we maintain such a list and refuse persisting translations in locales not in that list? We think being open about what locales to store can be useful, especially in a system with potentially large number of languages.
+We think a method to get all available locales is not needed. You will configure this for your setup anyways. (We quickly thought about maintaining such a list and refuse persisting translations in locales not in that list. But we don't think this is the document managers responsibility.)
 
 *TODO*: maybe some helper would be nice that can update multiple translations of a document from a string. As in array('de' => 'Neues Lied', 'fr' => 'Nouvelle chanson'). This could help when implementing some admin backend.
 
