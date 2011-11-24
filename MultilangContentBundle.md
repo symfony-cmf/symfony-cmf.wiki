@@ -58,8 +58,14 @@ Open questions:
 We will inject a language choose strategy class into the odm that will decide on the default language and provide a language fallback order (ie based on a configured order or based on current locale, ...)
 
 **added semantics**<br/>
-``DocumentManager::find()`` will use the injected strategy to load the document in the best language it can find along the language fallback order.<br/>
-``DocumentManager::persist()`` will use the locale from the @Locale annotation and if that annotation is not present or the field is empty, it will use the default language from the strategy to decide on the locale for translated fields. If the annotation is there and the field empty, it will update the locale to the one it used.
+``DocumentManager::find()`` will use the injected strategy to load the document in the best language it can find along the language fallback order. Set @Locale if field is present.<br/>
+``DocumentManager::persist()`` has to determine the locale
+
+* if there is a non-empty @Locale annotation that fields value is used
+* if the document was previously loaded from the DocumentManager, the language it was loaded in is used
+* otherwise its a new document. the strategy is asked for the default language and that is used to store. if annotation is present (the value is empty, otherwise the first rule would have applied) the field is updated with the locale used.
+
+``DocumentManager::flush()`` needs to make sure translated fields are updated as well, same logic as in persist() applies.
 
 **new methods**<br/>
 ``DocumentManager::findTranslation(..., $locale, $fallback=true)`` loads the specified language. If fallback is not set to false, it will walk the language fallback according to the injected strategy until it finds a content. If there is no language in the fallback queue, a not found exception will be thrown as if the document did not exist at all. Note that this will be the same object as you got with a previous find/findTranslation call - we can't allow copies of objects to exist or it will confuse the hell out of phpcr-odm.<br/>
