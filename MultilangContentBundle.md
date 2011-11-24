@@ -48,8 +48,6 @@ definitely be the most efficient.
 * Field level annotation ``@PHPCRODM\Locale``: store the locale of this document. Replaces @cmfTranslate\Language
 * Field level annotation attribute ``translated``: mark this field as translated. Replaces @cmfTranslate\Translated
 
-Open questions:
-
 * Do we need translated on other annotations like @Child?
     * As long as we just use find(), the child will be loaded in the correct language too. But if we did findTranslation, that translation request will be lost if we dont do something extra. If we do something, i think it should be implicit, not even needing the translated annotation.
 
@@ -57,20 +55,22 @@ Open questions:
 
 We will inject a language choose strategy class into the odm that will decide on the default language and provide a language fallback order (ie based on a configured order or based on current locale, ...)
 
+Every translatable document **must** have a field with the @Locale annotation!
+
 **added semantics**<br/>
-``DocumentManager::find()`` will use the injected strategy to load the document in the best language it can find along the language fallback order. Set @Locale if field is present.<br/>
+``DocumentManager::find()`` will use the injected strategy to load the document in the best language it can find along the language fallback order. Set @Locale <strike>if field is present</strike>.<br/>
 ``DocumentManager::persist()`` has to determine the locale
 
 * if there is a non-empty @Locale annotation that fields value is used
-* if the document was previously loaded from the DocumentManager, the language it was loaded in is used
-* otherwise its a new document. the strategy is asked for the default language and that is used to store. if annotation is present (the value is empty, otherwise the first rule would have applied) the field is updated with the locale used.
+* (if the document was previously loaded from the DocumentManager, it has a non-empty @Locale field)
+* otherwise its a new document. the strategy is asked for the default language and that is used to store. <strike>if annotation is present </strike>(the value is empty, otherwise the first rule would have applied) the field is updated with the locale used.
 
 ``DocumentManager::flush()`` needs to make sure translated fields are updated as well, same logic as in persist() applies.
 
 **new methods**<br/>
 ``DocumentManager::findTranslation(..., $locale, $fallback=true)`` loads the specified language. If fallback is not set to false, it will walk the language fallback according to the injected strategy until it finds a content. If there is no language in the fallback queue, a not found exception will be thrown as if the document did not exist at all. Note that this will be the same object as you got with a previous find/findTranslation call - we can't allow copies of objects to exist or it will confuse the hell out of phpcr-odm.<br/>
-``DocumentManager::persistTranslation(..., $locale)`` persists the document in the specified locale. It will update the @Locale field if the annotation is used.<br/>
-``DocumentManager::translate($document, $locale)`` translates the supplied document into a different language. The @Locale field if present is updated with the supplied $locale. No language fallback is attempted.  Throws an exception if no translation exists for the given locale. <br/>
+``DocumentManager::persistTranslation(..., $locale)`` persists the document in the specified locale. It will update the @Locale field <strike>if the annotation is used</strike>.<br/>
+``DocumentManager::translate($document, $locale)`` translates the supplied document into a different language. The @Locale field <strike>if present</strike> is updated with the supplied $locale. No language fallback is attempted.  Throws an exception if no translation exists for the given locale. <br/>
 ``DocumentManager::getLocalesFor($document)`` accepts either a document instance or an id (= path) string and returns a list of all locales that exist for the specified document.
 
 We think a method to get all available locales is not needed. You will configure this for your setup anyways. (We quickly thought about maintaining such a list and refuse persisting translations in locales not in that list. But we don't think this is the document managers responsibility.)
