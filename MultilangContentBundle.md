@@ -111,3 +111,7 @@ cons:
 Most of the cons be could be overcome at some future time by
 implementing something that works with the currently-most-accepted way
 of doing translations in the Doctrine world.
+
+### Commits
+
+* 8eb12dcd23d796388d0508769e54b4c3252dd007 - This commit was reverted. It includes code to implement a language sensitive changeset in the Unit of work. It might be a starting point if someone wants later to implement changesets for translatable fields.
