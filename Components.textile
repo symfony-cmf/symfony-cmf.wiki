@@ -21,8 +21,8 @@ h2. Content Structure
 
 _Most of these are ideas at the moment, to be discussed and eventually implemented._
 
-* [[NavigationBundle]] (poc implemented)
-Build navigation trees from menu structures.
+* [[MenuBundle]]
+Build navigation menues.
 
 * [[PageTypeBundle]]
 Map different types to different controllers.
