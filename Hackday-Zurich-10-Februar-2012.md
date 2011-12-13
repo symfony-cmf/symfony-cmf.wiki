@@ -1,7 +1,10 @@
-To work on the [SonataAdminBundle](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/) (and other cmf things the participants want to do)
+A hackday to work on the [SonataAdminBundle](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/) (and other cmf things the participants want to do)
 
-## Location 
-[Liip](http://www.liip.ch/en/who/contact) in Zurich, Feldstrasse 133. 
+## Location and date 
+
+We are in the [Liip](http://www.liip.ch/en/who/contact) Office in Zurich, Feldstrasse 133. 
+
+The hackday is announced for 10th of february 2012, but we booked the meeting rooms for saturday 11th too, in case some people want to stay a bit more. Some people might also already arrive on thursday evening - lets just update this wiki page when people decide what they want :-)
 
 ## Attendees
 
