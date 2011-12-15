@@ -10,6 +10,10 @@ The hackday is announced for 10th of february 2012, but we booked the meeting ro
 
 You can of course join spontaneously, but if you already know you can come, it would be nice to know. Please subscribe here: https://rocketlab.liip.ch/event/phpcr_sonataadminbundle_hackday
 
+Or enter your name below:
+
+Uwe - uwej711 at googlemail.com
+
 ## Agenda
 
 * Short demo of the SonataDoctrinePhpcrAdminBundle (nacho?)
