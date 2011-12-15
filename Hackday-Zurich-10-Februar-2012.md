@@ -13,6 +13,7 @@ You can of course join spontaneously, but if you already know you can come, it w
 Or enter your name below:
 
 Uwe - uwej711 at googlemail.com
+Johannes - starkj at gmx.de
 
 ## Agenda
 
