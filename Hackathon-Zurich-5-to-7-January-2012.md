@@ -1,10 +1,10 @@
-The hackaton for create.js will happen in the Liip Zurich office from Thursday to Saturday during the first week of January.
+The hackathon for create.js will happen in the Liip Zurich office from Thursday to Saturday during the first week of January.
 
 ## Location and date 
 
 We are in the [Liip](http://www.liip.ch/en/who/contact) Office in Zurich, Feldstrasse 133. 
 
-The hackdaton happens from Thursday 5 to Saturday 7th in January 2012.
+The hackdathon happens from Thursday 5 to Saturday 7th in January 2012.
 
 
 ## Agenda
