@@ -6,6 +6,9 @@ We are in the [Liip](http://www.liip.ch/en/who/contact) Office in Zurich, Feldst
 
 The hackdathon happens from Thursday 5 to Saturday 7th in January 2012.
 
+## Sign up
+
+Please sign up at http://lanyrd.com/2012/createjs-hackathon/
 
 ## Agenda
 
