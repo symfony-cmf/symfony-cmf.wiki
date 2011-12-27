@@ -20,11 +20,11 @@ Largely done, minor performance related tweaks might be needed.
 
 * <strike>Adaptions for JACK-32</strike>
 * <strike>JACK-15: Finish basic read including API tests</strike>
-* JACK-16: Finish basic write including API tests (the important features are working, but the task is epic)
+* <strike>JACK-16: Finish basic write including API tests (the important features are working, but the task is epic)</strike>
 * <strike>JACK-33: Tutorial for how to use PHPCR</strike>
 * <strike>JACK-11: Implement the JCR-SQL2 interfaces for searching</strike>
 * <strike>JACK-13: Finish implementing Versioning (get single versions - getting all versions is implemented)</strike>
-* JACK-14: Implement security interfaces
+* JACK-14: Implement access control interfaces
 
 ### PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm
 
@@ -41,7 +41,7 @@ Core bundles go into the [symfony-cmf repository](https://github.com/symfony-cmf
 
 ### Administration ###
 **Lead: lsmith77**
-
+**State: In progress**
 Build an administration interface infrastructure. Core topics are
 
 * Tree view for editing the menu and for accessing content to edit.
@@ -51,6 +51,7 @@ Build an administration interface infrastructure. Core topics are
 
 ### Asset Management ###
 **Lead: lsmith77**
+**State: Todo**
 
 Integrate user managed asset management into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.)
 Both backend and frontend.
@@ -59,6 +60,7 @@ Both backend and frontend.
 
 ### Menu and routing ###
 **Lead: dbu**
+**State: Mostly done**
 
 * Menu is built with the KnpMenuBundle infrastructure
     * Menu entries can be just an URL, a route or a reference to a content
@@ -70,17 +72,19 @@ More info at [[Routing and Menu]]
 
 ### i18n ###
 **Lead: p16**
+**Status: In progress**
 
 Make sure the translation things work properly. 
 
 * Menu and URL handled in topic Menu and Routing
-* Translation of content: Review the current [[MultilangContentBundle]]
+* <strike>Translation of content: Review the current [[MultilangContentBundle]]</strike> (this was refactored into phpcr-odm itself. the refactoring is done)
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=I18N)
 
 
 ### Security ###
 **Lead: uwej711**
+**Status: Todo**
 
 Have some sort of authorization system to have content with limited access.
 
@@ -88,6 +92,7 @@ Have some sort of authorization system to have content with limited access.
 
 ### Standard Content ###
 **Lead: ???**
+**Status: Todo**
 
 Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds.
 
