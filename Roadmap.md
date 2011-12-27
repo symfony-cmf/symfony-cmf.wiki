@@ -41,7 +41,8 @@ Core bundles go into the [symfony-cmf repository](https://github.com/symfony-cmf
 
 ### Administration ###
 **Lead: lsmith77**
-**State: In progress**
+**Status: In progress**
+
 Build an administration interface infrastructure. Core topics are
 
 * Tree view for editing the menu and for accessing content to edit.
@@ -51,7 +52,7 @@ Build an administration interface infrastructure. Core topics are
 
 ### Asset Management ###
 **Lead: lsmith77**
-**State: Todo**
+**Status: Todo**
 
 Integrate user managed asset management into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.)
 Both backend and frontend.
@@ -60,7 +61,7 @@ Both backend and frontend.
 
 ### Menu and routing ###
 **Lead: dbu**
-**State: Mostly done**
+**Status: Mostly done**
 
 * Menu is built with the KnpMenuBundle infrastructure
     * Menu entries can be just an URL, a route or a reference to a content
