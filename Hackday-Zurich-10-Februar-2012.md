@@ -2,7 +2,7 @@ A hackday to work on the [SonataAdminBundle](https://github.com/sonata-project/S
 
 ## Location and date 
 
-We are in the [Liip](http://www.liip.ch/en/who/contact) Office in Zurich, Feldstrasse 133. 
+We are in the [Liip](http://www.liip.ch/en/who/contact) Office in Zurich, Feldstrasse 133. The hackday starts at 9:30 - if you want to come from further away, you might want to arrive on thursday evening. Or you just drop in later :-)
 
 The hackday is announced for 10th of february 2012, but we booked the meeting rooms for saturday 11th too, in case some people want to stay a bit more. Some people might also already arrive on thursday evening - lets just update this wiki page when people decide what they want :-)
 
