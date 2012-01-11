@@ -84,11 +84,17 @@ Build a blog bundle or make a good existing one work with the symfony cmf sandbo
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle)
 
+### Page Assembly ###
+**Lead: Alain Horner**
+**Status: Todo**
+
+[[PageAssemblyBundle]] with the idea of slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide. Review 
+[SonataPageBundle](https://github.com/sonata-project/SonataPageBundle/) and see if we can integrate this or become compatible. (SonataPageBundle is a rudimentary CMS in one bundle)
+
+
 ### CMF topics without issues ###
 *Other important things that should be pushed forward*
 
-* [[PageAssemblyBundle]] Slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide. Review 
-[SonataPageBundle](https://github.com/sonata-project/SonataPageBundle/) and see if we can integrate this or become compatible. (SonataPageBundle is a rudimentary CMS in one bundle)
 * Documentation: Provide a tutorial for the cmf. **Topic leaders push for tutorials for their topics. dbu tries to coordinate overall.**
 
 ### Jackalope-RDBMS
