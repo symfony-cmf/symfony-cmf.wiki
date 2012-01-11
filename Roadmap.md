@@ -5,34 +5,19 @@
 ### <strike>PHPCR API stabilization</strike>
 **Status:** Done
 
-Largely done, minor performance related tweaks might be needed.
-
-* https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt
-* http://java.net/jira/browse/JSR_333-28
+[JCR to PHPCR](https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt) | [Integration into official JCR standard](http://java.net/jira/browse/JSR_333-28)
 
 ### Jackalope-Jackrabbit
 **Lead: David Buchmann**, Daniel Barsotti  
 **Status:** Well usable, ongoing improvements
 
-* Implement the missing basic stuff against Java backend: Liip is working on it. Ready to be developped on.
-
-*Ticket numbers refer to https://jira.liip.ch/browse/JACK*
-
-* <strike>Adaptions for JACK-32</strike>
-* <strike>JACK-15: Finish basic read including API tests</strike>
-* <strike>JACK-16: Finish basic write including API tests (the important features are working, but the task is epic)</strike>
-* <strike>JACK-33: Tutorial for how to use PHPCR</strike>
-* <strike>JACK-11: Implement the JCR-SQL2 interfaces for searching</strike>
-* <strike>JACK-13: Finish implementing Versioning (get single versions - getting all versions is implemented)</strike>
-* JACK-14: Implement access control interfaces
+Implement the missing basic stuff against Java backend: Liip is working on it, but help welcome. [github](https://github.com/jackalope/jackalope)
 
 ### PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm
 
 **Status:** Usable, ongoing improvements
 
-Provide a glue library that maps cmf objects into the PHPCR. [[https://github.com/doctrine/phpcr-odm/]]
-
-The [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR) list things that should be done or are in progress.
+[github](https://github.com/doctrine/phpcr-odm/) | [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR)
 
 
 ## Phase 2: Implementing
@@ -69,7 +54,7 @@ Both backend and frontend.
 
 More info at [[Routing and Menu]]
 
-[Issues menu](https://github.com/symfony-cmf/symfony-cmf/issues?labels=menu), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
+[Missing breadcrum menu](https://github.com/KnpLabs/KnpMenu/issues/24), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
 
 ### i18n ###
 **Lead: p16**
@@ -107,7 +92,7 @@ Build a blog bundle or make a good existing one work with the symfony cmf sandbo
 * Documentation: Provide a tutorial for the cmf. **Topic leaders push for tutorials for their topics. dbu tries to coordinate overall.**
 
 ### Jackalope-RDBMS
-**Lead: Benjamin Eberlein**  
+**Lead: Missing**  
 **Status:** Experimental, basic read and write works.
 
 *Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
@@ -122,7 +107,7 @@ Build a blog bundle or make a good existing one work with the symfony cmf sandbo
 * Fix whatever remains in https://jira.liip.ch/browse/JACK and is relevant
 
 ## Phase 3: Feature freeze and cleanup
-Sometimes before release, we have to do a feature freeze and focus on making the things we have work properly. Make sure everything is tested and documented. Provide some tutorials for new users to grasp how to use the cmf.
+Some time before release, we have to do a feature freeze and focus on making the things we have work properly. Make sure everything is tested and documented. Provide some tutorials for new users to grasp how to use the cmf.
 
 ## Phase 4: Nice to haves
 
