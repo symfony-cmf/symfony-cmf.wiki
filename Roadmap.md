@@ -48,10 +48,6 @@ Both backend and frontend.
 **Lead: dbu**  
 **Status: Mostly done** [ChainRoutingBundle](https://github.com/symfony-cmf/ChainRoutingBundle)
 
-* Menu is built with the KnpMenuBundle infrastructure
-    * Menu entries can be just an URL, a route or a reference to a content
-* For content, URL is built as a tree in the repository with references to content (allows for multilang and to have different trees to the same content)
-
 More info at [[Routing and Menu]]
 
 [Missing breadcrum menu](https://github.com/KnpLabs/KnpMenu/issues/24), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
