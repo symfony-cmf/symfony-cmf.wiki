@@ -39,7 +39,8 @@ Build an administration interface infrastructure. Core topics are
 **Lead: ?**  
 **Status: POC exists**
 
-Use create.js as frontend editing tool. Note that the most recent things live in [sandbox fork](https://github.com/liip/cmf-sandbox/tree/iks) and [LiipVieBundle branch](https://github.com/liip/LiipVieBundle/tree/iks)
+* Use create.js as frontend editing tool. 
+* Note that the most recent things live in [sandbox fork](https://github.com/liip/cmf-sandbox/tree/iks) and [LiipVieBundle branch](https://github.com/liip/LiipVieBundle/tree/iks)
 
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=frontend-editing)
 
