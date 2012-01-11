@@ -46,7 +46,7 @@ Both backend and frontend.
 
 ### Menu and routing ###
 **Lead: dbu**  
-**Status: Mostly done**
+**Status: Mostly done** [ChainRoutingBundle](https://github.com/symfony-cmf/ChainRoutingBundle)
 
 * Menu is built with the KnpMenuBundle infrastructure
     * Menu entries can be just an URL, a route or a reference to a content
