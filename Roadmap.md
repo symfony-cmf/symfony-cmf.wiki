@@ -25,7 +25,7 @@ Implement the missing basic stuff against Java backend: Liip is working on it, b
 Core bundles go into the [symfony-cmf repository](https://github.com/symfony-cmf/symfony-cmf)
 
 ### Administration ###
-**Lead: lsmith77**
+**Lead: lsmith77**  
 **Status: In progress**
 
 Build an administration interface infrastructure. Core topics are
@@ -36,7 +36,7 @@ Build an administration interface infrastructure. Core topics are
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration)
 
 ### Asset Management ###
-**Lead: lsmith77**
+**Lead: lsmith77**  
 **Status: Todo**
 
 Integrate user managed asset management into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.)
@@ -45,7 +45,7 @@ Both backend and frontend.
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle)
 
 ### Menu and routing ###
-**Lead: dbu**
+**Lead: dbu**  
 **Status: Mostly done**
 
 * Menu is built with the KnpMenuBundle infrastructure
@@ -57,7 +57,7 @@ More info at [[Routing and Menu]]
 [Missing breadcrum menu](https://github.com/KnpLabs/KnpMenu/issues/24), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
 
 ### i18n ###
-**Lead: p16**
+**Lead: p16**  
 **Status: In progress**
 
 Make sure the translation things work properly. 
@@ -69,7 +69,7 @@ Make sure the translation things work properly.
 
 
 ### Security ###
-**Lead: uwej711**
+**Lead: uwej711**  
 **Status: Todo**
 
 Have some sort of authorization system to have content with limited access.
@@ -77,7 +77,7 @@ Have some sort of authorization system to have content with limited access.
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=security)
 
 ### Standard Content ###
-**Lead: ???**
+**Lead: ???**  
 **Status: Todo**
 
 Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds.
@@ -85,7 +85,7 @@ Build a blog bundle or make a good existing one work with the symfony cmf sandbo
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle)
 
 ### Page Assembly ###
-**Lead: Alain Horner**
+**Lead: Alain Horner**  
 **Status: Todo**
 
 [[PageAssemblyBundle]] with the idea of slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide. Review 
