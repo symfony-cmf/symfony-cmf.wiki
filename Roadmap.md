@@ -14,7 +14,7 @@
 Implement the missing basic stuff against Java backend: Liip is working on it, but help welcome. [github](https://github.com/jackalope/jackalope)
 
 ### PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm
-
+**Lead: Lukas Kahwe Smith**  
 **Status:** Usable, ongoing improvements
 
 [github](https://github.com/doctrine/phpcr-odm/) | [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR)
