@@ -8,13 +8,13 @@
 [JCR to PHPCR](https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt) | [Integration into official JCR standard](http://java.net/jira/browse/JSR_333-28)
 
 ### Jackalope-Jackrabbit
-**Lead: David Buchmann**, Daniel Barsotti  
+**Lead: dbu**, Daniel Barsotti  
 **Status:** Well usable, ongoing improvements
 
 Implement the missing basic stuff against Java backend: Liip is working on it, but help welcome. [github](https://github.com/jackalope/jackalope)
 
 ### PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm
-**Lead: Lukas Kahwe Smith**  
+**Lead: lsmith77**  
 **Status:** Usable, ongoing improvements
 
 [github](https://github.com/doctrine/phpcr-odm/) | [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR)
@@ -46,7 +46,7 @@ Build an administration interface infrastructure. Core topics are
 
 
 ### Asset Management ###
-**Lead: lsmith77**  
+**Lead: ?**  
 **Status: Todo**
 
 Integrate user managed asset management into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.)
@@ -63,7 +63,7 @@ More info at [[Routing and Menu]]
 [Missing breadcrum menu](https://github.com/KnpLabs/KnpMenu/issues/24), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
 
 ### i18n ###
-**Lead: p16**  
+**Lead: dub, briki**  
 **Status: In progress**
 
 Make sure the translation things work properly. 
@@ -83,7 +83,7 @@ Have some sort of authorization system to have content with limited access.
 [Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=security)
 
 ### Standard Content ###
-**Lead: ???**  
+**Lead: ?**  
 **Status: Todo**
 
 Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds.
@@ -104,11 +104,10 @@ Build a blog bundle or make a good existing one work with the symfony cmf sandbo
 * Documentation: Provide a tutorial for the cmf. **Topic leaders push for tutorials for their topics. dbu tries to coordinate overall.**
 
 ### Jackalope-RDBMS
-**Lead: Missing**  
+**Lead: ?**  
 **Status:** Experimental, basic read and write works.
 
 *Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
-* Search adapter - Provide default of Zend_Search_Lucene but allow for others such as a Solr.
 
 ### Jackalope-Jackrabbit
 **Lead: David Buchmann**
