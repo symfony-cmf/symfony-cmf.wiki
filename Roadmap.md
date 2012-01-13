@@ -63,7 +63,7 @@ More info at [[Routing and Menu]]
 [Missing breadcrum menu](https://github.com/KnpLabs/KnpMenu/issues/24), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
 
 ### i18n ###
-**Lead: dub, briki**  
+**Lead: dbu, briki**  
 **Status: In progress**
 
 Make sure the translation things work properly. 
