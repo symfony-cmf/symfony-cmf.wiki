@@ -5,7 +5,7 @@
 <table>
 <tr><th>Status</th><th>Lead</th><th>topic</th><th>Info</th><th>
 <tr><td>Done</td><td>dbu</td><td><strike>PHPCR API stabilization</strike></td><td>
-[JCR to PHPCR](https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt) | [Integration into official JCR standard](http://java.net/jira/browse/JSR_333-28)
+<a href="https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt">JCR to PHPCR</a> | [Integration into official JCR standard](http://java.net/jira/browse/JSR_333-28)
 </td></tr>
 <tr><td>Usable, ongoing improvements</td><td>dbu, Daniel Barsotti</td><td>Jackalope-Jackrabbit</td><td>Implement the missing basic stuff against Java backend: Liip is working on it, but help welcome. [github](https://github.com/jackalope/jackalope)</td></tr>
 <tr><td>Usable, ongoing improvements</td><td>lsmith77, dbu</td><td>PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm</td><td>[github](https://github.com/doctrine/phpcr-odm/) | [PHPCR ODM Issue Tracker](http://www.doctrine-project.org/jira/browse/PHPCR)</td></tr>
