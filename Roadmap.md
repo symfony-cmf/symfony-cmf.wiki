@@ -12,106 +12,30 @@
 
 ## Phase 2: Implementing
 
-Core bundles go into the [symfony-cmf repository](https://github.com/symfony-cmf/symfony-cmf)
 
-### Administration ###
-**Lead: lsmith77**  
-**Status: In progress**
-
-Build an administration interface infrastructure. Core topics are
-
-* Tree view for editing the menu and for accessing content to edit.
-* Integration of phpcr-odm with Sonata AdminBundle. #87
-
-[Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration)
-
-### Frontend Editing ###
-**Lead: ?**  
-**Status: POC exists**
-
-* Use create.js as frontend editing tool. 
-* Note that the most recent things live in [sandbox fork](https://github.com/liip/cmf-sandbox/tree/iks) and [LiipVieBundle branch](https://github.com/liip/LiipVieBundle/tree/iks)
-
-[Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=frontend-editing)
-
-
-### Asset Management ###
-**Lead: ?**  
-**Status: Todo**
-
-Integrate user managed asset management into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.)
-Both backend and frontend.
-
-[Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle)
-
-### Menu and routing ###
-**Lead: dbu**  
-**Status: Mostly done** [ChainRoutingBundle](https://github.com/symfony-cmf/ChainRoutingBundle)
-
-More info at [[Routing and Menu]]
-
-[Missing breadcrum menu](https://github.com/KnpLabs/KnpMenu/issues/24), [Issues routing](https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing)
-
-### i18n ###
-**Lead: dbu, briki**  
-**Status: In progress**
-
-Make sure the translation things work properly. 
-
-* Menu and URL handled in topic Menu and Routing
-* <strike>Translation of content: Review the current [[MultilangContentBundle]]</strike> (this was refactored into phpcr-odm itself. the refactoring is done)
-
-[Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=I18N)
-
-
-### Security ###
-**Lead: uwej711**  
-**Status: Todo**
-
-Have some sort of authorization system to have content with limited access.
-
-[Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=security)
-
-### Standard Content ###
-**Lead: ?**  
-**Status: Todo**
-
-Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds.
-
-[Issues](https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle)
-
-### Page Assembly ###
-**Lead: Alain Horner**  
-**Status: Todo**
-
-[[PageAssemblyBundle]] with the idea of slots in the templates, some aggregating controller with a generic plugin system, ...? We need a flexible yet simple way to handle building systems from the building blocks cmf will provide. Review 
-[SonataPageBundle](https://github.com/sonata-project/SonataPageBundle/) and see if we can integrate this or become compatible. (SonataPageBundle is a rudimentary CMS in one bundle)
-
-
-### CMF topics without issues ###
-*Other important things that should be pushed forward*
-
-* Documentation: Provide a tutorial for the cmf. **Topic leaders push for tutorials for their topics. dbu tries to coordinate overall.**
-
-### Jackalope-RDBMS
-**Lead: ?**  
-**Status:** Experimental, basic read and write works.
-
-*Implement a pure PHP Jackalope. This must be the RDBMS one, as having a MongoDB/CouchDB one would still mean depending on installing things that are not standard for cheap hosting.*
-
-### Jackalope-Jackrabbit
-**Lead: David Buchmann**
-
-* Complete PHPCR API tests
-* Hunt bugs
-* JACK-8: Performance optimizations (some already happened)
-* Fix whatever remains in https://jira.liip.ch/browse/JACK and is relevant
+<table>
+<tr><th>Prio</th><th>Topic</th><th>Status</th><th>Lead</th><th>Notes</th><th>
+<tr><td>MUST</td><td>Administration</td><td>In progress</td><td>lsmith77, nacmartin</td><td>Needing references and children and a tree view. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration">Issues</a></td></tr>
+<tr><td>MUST</td><td>Menu and routing</td><td>Mostly done</td><td>dbu</td><td><a href="https://github.com/symfony-cmf/ChainRoutingBundle">ChainRoutingBundle</a>, more info at <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Routing-and-Menu">Routing and Menu</a>. <a href="https://github.com/KnpLabs/KnpMenu/issues/24">Missing breadcrum menu</a>, <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing">Issues routing</a></td></tr>
+<tr><td>MUST</td><td>Jackalope-RDBMS</td><td>In progress</td><td>?</td><td>Finish doctrine-dbal transport for basic operations to remove requirement for Java backend</td></tr>
+<tr><td>MUST</td><td>Documentation</td><td>In progress</td><td>?</td><td>Provide a overall tutorial and reference documentation for the cmf components</td></tr>
+<tr><td>SHOULD</td><td>Page Assembly</td><td>Todo</td><td>Alain Horner</td>Need a flexible yet simple way to handle building sites from building blocks cmf components provide. See <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/PageAssemblyBundle">PageAssemblyBundle</a>.</td></tr>
+<tr><td>SHOULD</td><td>i18n</td><td>In progress</td><td>dbu, brki</td><td>MultilangContentBundle is refactored into phpcr-odm. Missing are routing things: <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=I18N">Issues</a></td></tr>
+<tr><td>SHOULD</td><td>Security</td><td>Todo</td><td>Lead: uwej711</td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>.</td></tr>
+<tr><td>COULD</td><td>Standard Content</td><td>Todo</td><td>?</td><td>Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle">Issues</a>.</td></tr>
+<tr><td>COULD</td><td>Frontend Editing</td><td>POC exists</td><td>?</td><td>Use create.js. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=frontend-editing">Issues</a>. Most recent POC lives in <a href="https://github.com/liip/cmf-sandbox/tree/iks">sandbox fork</a> and <a href="https://github.com/liip/LiipVieBundle/tree/iks">LiipVieBundle branch</a></td></tr>
+<tr><td>COULD</td><td>Asset Management</td><td>TODO</td><td>?</td><td>Integrate user managed assets into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.) Both backend and frontend. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle">Issues</a></td></tr>
+</table>
 
 ## Phase 3: Feature freeze and cleanup
 Some time before release, we have to do a feature freeze and focus on making the things we have work properly. Make sure everything is tested and documented. Provide some tutorials for new users to grasp how to use the cmf.
 
-## Phase 4: Nice to haves
+## Phase 4: Later
 
+* Jackalope-Jackrabbit
+    * Complete PHPCR API tests
+    * Hunt bugs
+    * Fix whatever remains in https://jira.liip.ch/browse/JACK and is relevant
 * Jackalope-MongoDB, [Jackalope-CouchDB](https://github.com/chirimoya/jackalope)
 * multidomain: same content in different looks. (the menu and navigation bundles are built with this in mind)
 * multi tenant: one instance with multiple separate sites. (the menu and navigation bundles are built with this in mind, needs checks on security and acl)
