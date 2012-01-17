@@ -9,7 +9,11 @@ Use Cases:
  * A sidebar entry that should be shown on pages determined by some program logic
  * All pages have the sidebar entry
 
+TODO: Review
+[SonataPageBundle](https://github.com/sonata-project/SonataPageBundle/) and see if we can integrate this or become compatible. (SonataPageBundle is a rudimentary CMS in one bundle)
 Sidebar entries can both be totally static HTML and applications that generate some information. (automated "related pages", recent news, ...)
+
+h2. Draft concept
 
 Every page has a number of *sections*. Each section can contain references to content items that should be rendered in that place.
 The template of the page type defines where (and if) to render the contents of each section.
