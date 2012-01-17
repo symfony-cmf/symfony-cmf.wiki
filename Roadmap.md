@@ -5,8 +5,8 @@
 <table>
 <tr><th>Topic</th><th>Status</th><th>Lead</th><th>Notes</th><th>
 <tr><td><strike>PHPCR API stabilization</strike></td><td>Done</td><td>dbu</td><td><a href="https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt">JCR to PHPCR</a> | <a href="http://java.net/jira/browse/JSR_333-28">Integration into official JCR standard</a></td></tr>
-<tr><td>Jackalope-Jackrabbit</td><td>Usable, ongoing improvements</td><td>dbu, Daniel Barsotti</td><td>Implement the missing basic stuff against Java backend: Liip is working on it, but help welcome. [github](https://github.com/jackalope/jackalope)</td></tr>
-<tr><td>PHPCR to Symfony CMF Mapper: doctrine-phpcr-odm</td><td>Usable, ongoing improvements</td><td>lsmith77, dbu</td><td><a href="https://github.com/doctrine/phpcr-odm/">github</a> | <a href="http://www.doctrine-project.org/jira/browse/PHPCR">PHPCR ODM Issue Tracker</a></td></tr>
+<tr><td>Jackalope-Jackrabbit</td><td>Usable, ongoing improvements</td><td>dbu, Daniel Barsotti</td><td>Implement against Java backend: Liip working on it, help welcome. <a href="https://github.com/jackalope/jackalope">github</a></td></tr>
+<tr><td>doctrine-phpcr-odm</td><td>Usable, ongoing improvements</td><td>lsmith77, dbu</td><td><a href="https://github.com/doctrine/phpcr-odm/">github</a> | <a href="http://www.doctrine-project.org/jira/browse/PHPCR">PHPCR ODM Issue Tracker</a></td></tr>
 </table>
 
 
