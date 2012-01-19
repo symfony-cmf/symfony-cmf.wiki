@@ -2,10 +2,16 @@ All documentation is managed in the repository https://github.com/symfony-cmf/sy
 
 Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website TODO
 
+
+# Format and guidelines
+
+* We use restructuredText and follow symfony doc standards: http://symfony.com/doc/2.0/contributing/documentation/format.html
+* Always remember users may want to combine the cmf bundles, but not necessarily.
+
 # Structure
 
 * Overview
-    * Reference presentations
+    * Reference presentations (not reST but html for slippy)
         * why_symfony_cmf
         * the_big_picture  
         * routing_and_menu
@@ -27,8 +33,3 @@ Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website T
             * DoctrinePHPCRBundle https://github.com/doctrine/DoctrinePHPCRBundle
             * PHPCRBrowserBundle
             * Sonata PHPCR AdminBundle https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/ (TODO: doc here or in sonata docs?)
-
-# Format and guidelines
-
-* We follow symfony doc standards: http://symfony.com/doc/2.0/contributing/documentation/format.html
-* Always remember users may want to combine the cmf bundles, but not necessarily.
