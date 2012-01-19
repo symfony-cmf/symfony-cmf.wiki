@@ -5,25 +5,30 @@ Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website T
 # Structure
 
 * Overview
-** Reference presentations
-*** why_symfony_cmf
-*** the_big_picture  
-*** routing_and_menu
-*** doctrine-phpcr-odm  
-*** ...
-** Tutorials
-*** Sandbox walk-through (start here!)
-*** Setting up the CMF bundles in your own project (@krizon)
-*** Multilanguage features
-*** ...
-** Reference
-*** ChainRouter and DoctrineRouter https://github.com/symfony-cmf/ChainRoutingBundle
-*** MenuBundle symfony-cmf
-*** ContentBundle symfony-cmf
-*** MultilangContentBundle symfony-cmf
-*** CoreBundle symfony-cmf
-*** PHPCR-ODM related
-**** External Link to http://www.doctrine-project.org/projects/phpcr_odm
-**** DoctrinePHPCRBundle https://github.com/doctrine/DoctrinePHPCRBundle
-**** PHPCRBrowserBundle
-**** Sonata PHPCR AdminBundle https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/ (TODO: doc here or in sonata docs?)
+    * Reference presentations
+        * why_symfony_cmf
+        * the_big_picture  
+        * routing_and_menu
+        * doctrine-phpcr-odm  
+        * ...
+    * Tutorials
+        * Sandbox walk-through (start here!)
+        * Setting up the CMF bundles in your own project (@krizon)
+        * Multilanguage features
+        * ...
+    * Reference
+        * ChainRouter and DoctrineRouter https://github.com/symfony-cmf/ChainRoutingBundle
+        * MenuBundle symfony-cmf
+        * ContentBundle symfony-cmf
+        * MultilangContentBundle symfony-cmf
+        * CoreBundle symfony-cmf
+        * PHPCR-ODM related
+            * External Link to http://www.doctrine-project.org/projects/phpcr_odm
+            * DoctrinePHPCRBundle https://github.com/doctrine/DoctrinePHPCRBundle
+            * PHPCRBrowserBundle
+            * Sonata PHPCR AdminBundle https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/ (TODO: doc here or in sonata docs?)
+
+# Format and guidelines
+
+* We follow symfony doc standards: http://symfony.com/doc/2.0/contributing/documentation/format.html
+* Always remember users may want to combine the cmf bundles, but not necessarily.
