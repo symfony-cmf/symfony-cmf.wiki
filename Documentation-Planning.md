@@ -7,6 +7,7 @@ Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website T
 
 * We use restructuredText and follow symfony doc standards: http://symfony.com/doc/2.0/contributing/documentation/format.html
 * Always remember users may want to combine the cmf bundles, but not necessarily.
+* We already have some fragementary doc in the respective README files. Try to extract the docs from there and improve them - and please send pull requests to remove documentation that was moved here. We do not want too much duplication!
 
 # Structure
 
