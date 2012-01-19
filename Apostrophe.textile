@@ -1,5 +1,7 @@
 "http://www.apostrophenow.com/":http://www.apostrophenow.com/
 
+Is going to use the cmf in their 2.0 rewrite: "symfony-cmf mailinglist post":http://groups.google.com/group/symfony-cmf-devs/browse_thread/thread/7251c74584b331d5
+
 h2. Pros
 * Symfony-based
 * Open source
