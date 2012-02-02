@@ -3,7 +3,7 @@
 ## Phase 1: Preparation
 
 <table>
-<tr><th>Topic</th><th>Status</th><th>Lead</th><th>Notes</th><th>
+<tr><th>Topic</th><th>Status</th><th>Lead</th><th>Notes</th></tr>
 <tr><td><strike>PHPCR API stabilization</strike></td><td>Done</td><td>dbu</td><td><a href="https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt">JCR to PHPCR</a> | <a href="http://java.net/jira/browse/JSR_333-28">Integration into official JCR standard</a></td></tr>
 <tr><td>Jackalope-Jackrabbit</td><td>Usable, ongoing improvements</td><td>dbu, Daniel Barsotti</td><td>Implement against Java backend: Liip working on it, help welcome. <a href="https://github.com/jackalope/jackalope">github</a></td></tr>
 <tr><td>doctrine-phpcr-odm</td><td>Usable, ongoing improvements</td><td>lsmith77, dbu</td><td><a href="https://github.com/doctrine/phpcr-odm/">github</a> | <a href="http://www.doctrine-project.org/jira/browse/PHPCR">PHPCR ODM Issue Tracker</a></td></tr>
@@ -14,12 +14,12 @@
 
 
 <table>
-<tr><th>Prio</th><th>Topic</th><th>Status</th><th>Lead</th><th>Notes</th><th>
+<tr><th>Prio</th><th>Topic</th><th>Status</th><th>Lead</th><th>Notes</th></tr>
 <tr><td>MUST</td><td>Administration</td><td>In progress</td><td> jakuza, nacmartin</td><td>Needing references and children and a tree view. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration">Issues</a></td></tr>
 <tr><td>MUST</td><td>Menu and routing</td><td>Mostly done</td><td>dbu</td><td><a href="https://github.com/symfony-cmf/ChainRoutingBundle">ChainRoutingBundle</a>, more info at <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Routing-and-Menu">Routing and Menu</a>. <a href="https://github.com/KnpLabs/KnpMenu/issues/24">Missing breadcrum menu</a>, <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=routing">Issues routing</a></td></tr>
 <tr><td>MUST</td><td>Jackalope-RDBMS</td><td>In progress</td><td>lsmith77, damz(?)</td><td>Finish doctrine-dbal transport for basic operations to remove requirement for Java backend</td></tr>
 <tr><td>MUST</td><td>Documentation</td><td>In progress</td><td>?</td><td>Provide a overall tutorial and reference documentation for the cmf components. <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Documentation-Planning">Planning</a></td></tr>
-<tr><td>SHOULD</td><td>Page Assembly</td><td>Todo</td><td>Alain Horner, rande(?)</td>Need a flexible yet simple way to handle building sites from building blocks cmf components provide. See <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/PageAssemblyBundle">PageAssemblyBundle</a>.</td></tr>
+<tr><td>SHOULD</td><td>Page Assembly</td><td>Todo</td><td>Alain Horner, rande(?)</td><td>Need a flexible yet simple way to handle building sites from building blocks cmf components provide. See <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/PageAssemblyBundle">PageAssemblyBundle</a>.</td></tr>
 <tr><td>SHOULD</td><td>i18n</td><td>DONE</td><td>dbu, brki</td><td>MultilangContentBundle is refactored into phpcr-odm. Routing is locale aware</td></tr>
 <tr><td>SHOULD</td><td>Security</td><td>Todo</td><td>uwej711</td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>.</td></tr>
 <tr><td>COULD</td><td>Standard Content</td><td>Todo</td><td>?</td><td>Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle">Issues</a>.</td></tr>
