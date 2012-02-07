@@ -20,7 +20,7 @@ Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website T
         * ...
     * Tutorials
         * Sandbox walk-through (start here!)
-        * Installing and configuring Doctrine PHPCR ODM
+        * Installing and configuring Doctrine PHPCR ODM Bundle (link to the phpcr-odm doc  http://www.doctrine-project.org/jira/browse/PHPCR-21)
         * Installing and configuring CMF (Including symfony-cmf and ChainRoutingBundle (excluding TreeBundle and Sonata stuff)) **@krizon**
         * Creating Pages with CMF (Describing how to save and show content using CoreBundle, ContentBundle, MenuBundle and ChainRoutingBundle)
         * Creating a backend CMS using CMF and SonataAdminBundle (Describing how to set up a simple CMS (like the sandbox) using the Sonata PHPCR AdminBundle and TreeBundle)
@@ -34,7 +34,7 @@ Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website T
         * MultilangContentBundle symfony-cmf
         * CoreBundle symfony-cmf
         * PHPCR-ODM related
-            * External Link to http://www.doctrine-project.org/projects/phpcr_odm
+            * External Link to http://www.doctrine-project.org/projects/phpcr_odm (see http://www.doctrine-project.org/jira/browse/PHPCR-21)
             * DoctrinePHPCRBundle https://github.com/doctrine/DoctrinePHPCRBundle
             * PHPCRBrowserBundle
             * Sonata PHPCR AdminBundle https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/ (TODO: doc here or in sonata docs?)
