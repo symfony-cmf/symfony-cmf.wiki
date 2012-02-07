@@ -18,6 +18,7 @@ Johannes - starkj at gmx.de
 
 ## Agenda
 
+* Discuss the roadmap
 * Short demo of the SonataDoctrinePhpcrAdminBundle (nacho?)
 * Discuss ideas for the admin bundle
 * Hack along
