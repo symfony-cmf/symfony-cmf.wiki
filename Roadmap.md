@@ -40,12 +40,12 @@ Some time before release, we have to do a feature freeze and focus on making the
 * Jackalope-Jackrabbit
     * Complete PHPCR API tests
     * Hunt bugs
-    * Fix whatever remains in https://jira.liip.ch/browse/JACK and is relevant
+    * Fix whatever remains in the issues
 * Jackalope-MongoDB, [Jackalope-CouchDB](https://github.com/chirimoya/jackalope)
 * multidomain: same content in different looks. (the menu and navigation bundles are built with this in mind)
 * multi tenant: one instance with multiple separate sites. (the menu and navigation bundles are built with this in mind, needs checks on security and acl)
 * linear workflow: draft, ready, published, archived...
-* linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit)
+* linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit and phpcr-odm supports it)
 * multiple output filter
 * deployment mechanism: for code and content
 * search client infrastructure
