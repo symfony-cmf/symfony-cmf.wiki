@@ -3,13 +3,37 @@ All documentation is managed in the repository https://github.com/symfony-cmf/sy
 Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website TODO
 
 
-# Format and guidelines
+## Format and guidelines
 
 * We use restructuredText and follow symfony doc standards: http://symfony.com/doc/2.0/contributing/documentation/format.html
 * Always remember users may want to combine the cmf bundles, but not necessarily.
 * We already have some fragementary doc in the respective README files. Try to extract the docs from there and improve them - and please send pull requests to remove documentation that was moved here. We do not want too much duplication!
+* Keep the targeted audience in mind
 
-# Structure
+## Audience
+### Developer with no knowledge of CMF
+* Wants to know if the CMF fits his project
+* Pros and cons
+* Key concepts
+* Birds-eye view of the project and components
+* Installation guide
+
+### Developer with some knowledge of CMF 
+* Birds-eye view of the project and components
+* Overview of the different components
+* Practical/implementation examples
+* Installation guide
+
+### Developer with a lot of knowledge of CMF
+* Practical/implementation examples
+* References for configuration etc
+
+### Developer who wants to use a specific bundle independently
+* Installation guide of a specific bundle
+* Practical/implementation examples
+* References for configuration etc
+
+## Structure
 
 * Overview
     * Reference presentations (not reST but html for slippy)
