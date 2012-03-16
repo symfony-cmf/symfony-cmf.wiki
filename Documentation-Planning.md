@@ -35,30 +35,42 @@ Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website T
 
 ## Structure
 
-* Overview
-    * Reference presentations (not reST but html for slippy)
-        * why_symfony_cmf
-        * the_big_picture  
-        * routing_and_menu
-        * doctrine-phpcr-odm  
-        * ...
-    * Tutorials
-        * Sandbox walk-through (start here!)
-        * Installing and configuring Doctrine PHPCR ODM Bundle (link to the phpcr-odm doc  http://www.doctrine-project.org/jira/browse/PHPCR-21)
-        * Installing and configuring CMF (Including symfony-cmf and ChainRoutingBundle (excluding TreeBundle and Sonata stuff)) **@krizon**
-        * Creating content with CMF (Describing how to save and show content using CoreBundle, ContentBundle, MenuBundle and ChainRoutingBundle) **@krizon**
-        * Creating a backend CMS using CMF and SonataAdminBundle (Describing how to set up a simple CMS (like the sandbox) using the Sonata PHPCR AdminBundle and TreeBundle)
-        * Using frontend editing with create.js (Describing how to enable frontend editing using create.js)
-        * Multilanguage features
-        * ...
-    * Reference
-        * ChainRouter and DoctrineRouter https://github.com/symfony-cmf/ChainRoutingBundle
-        * MenuBundle symfony-cmf
-        * ContentBundle symfony-cmf
-        * MultilangContentBundle symfony-cmf
-        * CoreBundle symfony-cmf
-        * PHPCR-ODM related
-            * External Link to http://www.doctrine-project.org/projects/phpcr_odm (see http://www.doctrine-project.org/jira/browse/PHPCR-21)
-            * DoctrinePHPCRBundle https://github.com/doctrine/DoctrinePHPCRBundle
-            * PHPCRBrowserBundle
-            * Sonata PHPCR AdminBundle https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/ (TODO: doc here or in sonata docs?)
+### Book
+Theory and practical overview to get things working. Assumes combined use of the bundles. Targets developers with some or no experience with CMF.
+<table>
+<tr><th>Topic</th><th>Content</th><th>Ticket</th></tr>
+<tr><td>Introduction</td><td>Documentation overview, directing user to their information.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Why does the world need this?</td><td>High level Why? Use information of the “Why Symfony2 CMF?” sheets.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>The big picture</td><td>High level Why? Use information of the “Why Symfony2 CMF?” sheets.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Installation/Configuration</td><td>Installation and (less as possible) configuration to get a CMF project running. Further configuration should be handled in the book or reference. Installation guide assumes an combined implementation (of the different CMF bundles).</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Routing</td><td>Describes the use of the routing with CMF.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Menu</td><td>Describes the use of the menu with CMF.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Content</td><td>Describes the use of content with CMF.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Blocks</td><td>Describes the use of blocks with CMF.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Multi language</td><td>Describes the multilingual features of CMF.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Building a CMS</td><td>Describes the steps necessary to build a CMS with CMF and Sonata.</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Frontend editing</td><td>Describing front end editing (with create.js).</td><td><a href="#">Ticket</a></td></tr>
+</table>
+
+### Reference
+In-depth information about the bundle. Includes (but not limited to) dependencies, independent installation, usage, examples, full configuration options. Targets developers with some or a lot of experience with CMF and developers how want to use the bundle independently. A reference could be split in multiple pages if needed. A reference should also assume standalone use of the bundle (if possible, as described in dependencies).
+<table>
+<tr><th>Topic</th><th>Content</th><th>Ticket</th></tr>
+<tr><td>BlockBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>ContentBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>CoreBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>MenuBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>MultilangContentBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>PHPCRBrowserBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>TreeBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>ChainRoutingBundle</td><td></td><td><a href="#">Ticket</a></td></tr>
+<tr><td>DoctrinePHPCRBundle</td><td>Link to https://github.com/doctrine/DoctrinePHPCRBundle/blob/master/README.md</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>SonataAdminBundle</td><td>Link to http://sonata-project.org/bundles/admin/master/doc/index.html</td><td><a href="#">Ticket</a></td></tr>
+<tr><td>Doctrine PHPCR-ODM</td><td>Link to doctrine documentation. (outcome of http://www.doctrine-project.org/jira/browse/PHPCR-21</td><td><a href="#">Ticket</a></td></tr>
+</table>
+
+### Sheets
+List of the current available relevant sheets.
+
+### Cookbook/tutorials
+In the future we could possible add a cookbook/tutorials section with specific implementation examples if needed.
