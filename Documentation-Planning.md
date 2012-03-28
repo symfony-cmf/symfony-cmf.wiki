@@ -41,7 +41,7 @@ Theory and practical overview to get things working. Assumes combined use of the
 <tr><th>Topic</th><th>Content</th><th>Ticket</th></tr>
 <tr><td>Introduction</td><td>Documentation overview, directing user to their information.</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/1">Ticket</a></td></tr>
 <tr><td>Why does the world need this?</td><td>High level Why? Use information of the “Why Symfony2 CMF?” sheets.</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/2">Ticket</a></td></tr>
-<tr><td>The big picture</td><td>High level Why? Use information of the “Why Symfony2 CMF?” sheets.</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/3">Ticket</a></td></tr>
+<tr><td>The big picture</td><td>High level how? Use information of the “The big picture” sheets.</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/3">Ticket</a></td></tr>
 <tr><td>Installation/Configuration</td><td>Installation and (less as possible) configuration to get a CMF project running. Further configuration should be handled in the book or reference. Installation guide assumes an combined implementation (of the different CMF bundles).</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/4">Ticket</a></td></tr>
 <tr><td>Routing</td><td>Describes the use of routing with CMF.</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/5">Ticket</a></td></tr>
 <tr><td>Menu</td><td>Describes the use of the menu with CMF.</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/6">Ticket</a></td></tr>
