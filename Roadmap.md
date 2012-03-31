@@ -41,7 +41,7 @@ Some time before release, we have to do a feature freeze and focus on making the
     * Complete PHPCR API tests
     * Hunt bugs
     * Fix whatever remains in the issues
-* Jackalope-MongoDB, [Jackalope-CouchDB](https://github.com/chirimoya/jackalope)
+* Jackalope-CouchDB, [Jackalope-MongoDB](https://github.com/chirimoya/jackalope)
 * multidomain: same content in different looks. (the menu and navigation bundles are built with this in mind)
 * multi tenant: one instance with multiple separate sites. (the menu and navigation bundles are built with this in mind, needs checks on security and acl)
 * linear workflow: draft, ready, published, archived...
