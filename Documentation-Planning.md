@@ -63,7 +63,7 @@ In-depth information about the bundle. Includes (but not limited to) dependencie
 <tr><td>MultilangContentBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/16">Ticket</a></td></tr>
 <tr><td>PHPCRBrowserBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/17">Ticket</a></td></tr>
 <tr><td>TreeBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/18">Ticket</a></td></tr>
-<tr><td>ChainRoutingBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/19">Ticket</a></td></tr>
+<tr><td>RoutingExtraBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/19">Ticket</a></td></tr>
 <tr><td>DoctrinePHPCRBundle</td><td>Link to https://github.com/doctrine/DoctrinePHPCRBundle/blob/master/README.md</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/20">Ticket</a></td></tr>
 <tr><td>SonataAdminBundle</td><td>Link to http://sonata-project.org/bundles/admin/master/doc/index.html</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/21">Ticket</a></td></tr>
 <tr><td>Doctrine PHPCR-ODM</td><td>Link to doctrine documentation. (outcome of http://www.doctrine-project.org/jira/browse/PHPCR-21</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/22">Ticket</a></td></tr>
