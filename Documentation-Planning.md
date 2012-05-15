@@ -2,6 +2,7 @@ All documentation is managed in the repository https://github.com/symfony-cmf/sy
 
 Compiled doc should go into https://github.com/symfony-cmf/symfony-cmf-website TODO
 
+Build doc: fabpot released the sphinx extension used for symfony itself: https://github.com/fabpot/sphinx-php
 
 ## Format and guidelines
 
