@@ -1,4 +1,4 @@
-[Current version of BlockBundle](https://github.com/symfony-cmf/BlockBundle/)
+[See repository of the BlockBundle](https://github.com/symfony-cmf/BlockBundle/)
 
 Issue: Besides the main content of a page, you often need other content fragments like elements in a sidebar to show related information to that page or highlight the latest messages. Some of this information is on a per page basis, other elements should be shown on every page of the site or some selection of pages. This can be static content (aka a ODM/ORM Document/Entity) or dynamic (aka a controller action that needs to be called).
 
