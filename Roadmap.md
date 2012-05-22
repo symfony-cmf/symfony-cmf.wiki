@@ -15,12 +15,7 @@
 
 <table>
 <tr><th>Prio</th><th>Topic</th><th>Status</th><th>Lead</th><th>Devs</th><th>Notes</th></tr>
-<tr><td>MUST</td><td>Administration</td><td>In progress</td><td>nacmartin</td><td>jakuza</td><td>Needing references and children and a tree view. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration">Issues symfony-cmf</a> and at sonata admin bundle: <a href="https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/17">parent/child relation #17</a>,
-<a href="https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/23">moving a document #23</a>,
-<a href="https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/24">select reference #24</a>,
-<a href="https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/25">add/edit referenced document inline #25</a>,
-<a href="https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/6">tree view #6</a>,
-<a href="https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/26">Multilanguage #26</a> </td></tr>
+<tr><td>MUST</td><td>Administration</td><td>In progress</td><td>nacmartin</td><td>jakuza</td><td>Needing references and children and a tree view: <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Admin-Interface">Admin Interface</a></td></tr>
 <tr><td>MUST</td><td>Menu and routing</td><td>Ready to use</td><td>dbu</td><td>uwej711</td><td><a href="https://github.com/symfony-cmf/RoutingExtraBundle">RoutingExtraBundle</a>, more info at <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Routing-and-Menu">Routing and Menu</a>. <a href="https://github.com/KnpLabs/KnpMenu/issues/24">Missing breadcrumb menu</a>, <a href="https://github.com/symfony-cmf/Routing/issues">Issues routing</a></td></tr>
 <tr><td>MUST</td><td>Jackalope-doctrine-dbal</td><td>In progress</td><td>adou600 (stage at liip)</td><td>lsmith77, dbu, damz(?)<td>Finish doctrine-dbal transport for basic operations to remove requirement for Java backend</td></tr>
 <tr><td>MUST</td><td>Documentation</td><td>In progress</td><td>krizon</td><td>dbu</td><td>Provide a overall tutorial and reference documentation for the cmf components. <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Documentation-Planning">Planning</a></td></tr>
