@@ -9,4 +9,6 @@ what is missing:
 * **references support**: [detect reference fields, #24](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/24) [support references inline, #25](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/25)
 * **multilang documents**: [#26](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/26)
 
+* **clean up sandbox admin**: [Issues symfony-cmf](https://github.com/symfony-cmf/symfony-cmf/issues?labels=Administration)
+
 [Sonata PHPCR Admin issue list](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues)
