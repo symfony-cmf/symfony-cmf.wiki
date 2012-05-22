@@ -6,32 +6,21 @@ h2. Content Repository
 JCR compatible interfaces, common functionality and unit tests.
 
 * *Content Repository Client* => Jackalope
-The standard client.
-
-* *Content Repository Transport - Jackalope Davex*
-Transport layer implementing the extended Webdav protocol Davex to talk with jackrabbit
-
-* *Content Repository Transport - Native PHP* => using Doctrine DBAL
-Transport layer that stores into standard relational databases with the help of the doctrine database abstraction
+The standard client with bindings for Jackrabbit (jackalope-jackrabbit) and doctrine dbal (jackalope-doctrine-dbal)
 
 * *Content Repository Backend* => doctrine phpcr-odm
-The standard backend, using PHP and Doctrine. Currently based on jackalope
+The standard backend based on Doctrine and PHPCR
 
 h2. Content Structure
 
-_Most of these are ideas at the moment, to be discussed and eventually implemented._
+* RoutingExtraBundle
+Routing based on editable data, map content to routers or templates.
 
-* [[MenuBundle]]
+* MenuBundle
 Build navigation menues.
 
-* [[PageTypeBundle]]
-Map different types to different controllers.
-
-* [[PageAssemblyBundle]]
+* [[BlockBundle]]
 Create pages for urls from different elements.
-
-* [[MultilangContentBundle]]
-Store multilanguage content in phpcr-odm.
 
 h2. Interface
 
@@ -49,10 +38,7 @@ Can Assetic do this as well??
 
 h2. Media
 
-* *Image transformation* (may exist already with "ImagineBundle":http://symfony2bundles.org/avalanche123/ImagineBundle)
-symfony 1.x examples:
-  "sfImageTransformPlugin":http://www.symfony-project.org/plugins/sfImageTransformPlugin
-  "sfImageTransformExtraPlugin":http://github.com/caefer/sfImageTransformExtraPlugin
+* *Image transformation* look into "LiipImagineBundle"
 
 h2. Misc
 
@@ -68,7 +54,3 @@ symfony 1.x examples:
 symfony 1.x examples:
   "sfEleAdminI18nPlugin":http://www.symfony-project.org/plugins/sfEleAdminI18nPlugin allows the strings to be allocated to categories and sub-categories for easy navigation in the editor.
   "mgI18nPlugin":http://www.symfony-project.org/plugins/mgI18nPlugin is a databased translation editor that finds strings on the current page and displays them in the web debug bar for editing.
-
-h2. Existing Bundles
-
-* *User management:* "DoctrineUserBundle":http://symfony2bundles.org/knplabs/DoctrineUserBundle
