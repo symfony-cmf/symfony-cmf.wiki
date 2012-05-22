@@ -40,8 +40,10 @@ Some time before release, we have to do a feature freeze and focus on making the
 * multidomain: same content in different looks. (the menu and navigation bundles are built with this in mind)
 * multi tenant: one instance with multiple separate sites. (the menu and navigation bundles are built with this in mind, needs checks on security and acl)
 * linear workflow: draft, ready, published, archived...
+  * page preview of drafts with access control
 * linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit and phpcr-odm supports it)
-* multiple output filter
+* multiple output filter (PDF, print view, RSS feeds, etc.)
 * deployment mechanism: for code and content
 * search client infrastructure
+* sitemap: widget that may be used by other widgets in order to place nodes into the sitemap at creation (f.e. article widget places the article in the right place in the nav structure at creation), manage sitemap via an overview
 * archive (cheap)
