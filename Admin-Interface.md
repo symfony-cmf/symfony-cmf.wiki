@@ -2,7 +2,8 @@ the default admin interface is based on the sonata suite. there is [SonataDoctri
 
 what is missing:
 
-* **have a widget to select documents**: there is currently a widget to select _phpcr_ nodes. we should provide one for documents: [Tree View, #6](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/6)
+* **odm tree**: work with the tree bundle to have a tree of odm documents that can be limited to just some subtree.
+* **have a widget to select documents**: there is currently a widget to select _phpcr_ nodes. we should provide one for documents: [#35](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/35)
 * **support moving documents by selecting different parent**: [#23](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/23)
 * **handle child documents**: [#17](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/17)
 * **references support**: [detect reference fields, #24](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/24) [support references inline, #25](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/25)
