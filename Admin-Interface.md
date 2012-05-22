@@ -8,3 +8,5 @@ what is missing:
 * **handle child documents**: [#17](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/17)
 * **references support**: [detect reference fields, #24](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/24) [support references inline, #25](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/25)
 * **multilang documents**: [#26](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues/26)
+
+[Sonata PHPCR Admin issue list](https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/issues)
