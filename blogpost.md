@@ -1,3 +1,7 @@
+_youtube is embeded after citation from freddy, but hidden by github - look at source code to see it_
+
+h1. Symfony Content Management Framework is getting ready
+
 At Symfony Live 2011 - Paris, we announced the plan to build a content management framework on top of Symfony2. Meanwhile, the Symfony2 CMF has reached a usable state. The mission statement of the CMF is:
 
 The Symfony CMF project makes it easier for **developers** to add **CMS functionality** to applications built with the **Symfony2 PHP** framework. Key development principles for the provided **set of bundles** are **scalability, usability, documentation** and **testing**.
