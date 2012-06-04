@@ -8,6 +8,8 @@ The Symfony CMF project makes it easier for **developers** to add **CMS function
 
 The goal of the CMF is not to build yet another CMS, but to provide building blocks for content management in custom applications as well as to build general purpose content management systems like apostrophe. There are CMF bundles for dynamic routing based on databases, dynamic menu structures and content handling. Editing can either be done in the frontend, i.e. using [http://createjs.org](createjs) or in the backend with the Sonata AdminBundle. The CMF recommends but does not depend on using the PHP content repository (PHPCR) as content oriented storage abstraction layer.
 
+A couple of presentations on the CMF components are available at [cmf.symfony.com](http://cmf.symfony.com).
+
 We started releasing 1.0.0-alpha versions of these bundles. It is possible to use and extend just some bundles as needed. For an easy start, there is also the [http://github.com/symfony-cmf/cmf-sandbox](cmf-sandbox) that demonstrates most of the features. The sandbox is also available online at [http://cmf.liip.ch/](cmf.liip.ch).
 
 
