@@ -10,7 +10,7 @@ The goal of the CMF is not to build yet another CMS, but to provide building blo
 
 A couple of presentations on the CMF components are available at [cmf.symfony.com](http://cmf.symfony.com).
 
-We started releasing 1.0.0-alpha versions of these bundles. It is possible to use and extend just some bundles as needed. For an easy start, there is also the [http://github.com/symfony-cmf/cmf-sandbox](cmf-sandbox) that demonstrates most of the features. The sandbox is also available online at [http://cmf.liip.ch/](cmf.liip.ch).
+We started releasing 1.0.0-alpha versions of these bundles. It is possible to use and extend just some bundles as needed. For an easy start, there is also the [http://github.com/symfony-cmf/cmf-sandbox](cmf-sandbox) that demonstrates most of the features. The sandbox is also available online at [http://cmf.liip.ch/](http://cmf.liip.ch).
 
 
 Frederic Haddad recorded a screencast about his real-world application recently done with the Symfony2 CMF. He says:
