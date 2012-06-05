@@ -4,18 +4,18 @@ _youtube is embeded after citation from freddy, but hidden by github - look at s
 
 At Symfony Live 2011 - Paris, we announced the plan to build a content management framework on top of Symfony2. Meanwhile, the Symfony2 CMF has reached a usable state.
 
-As a remember here the mission statement of the CMF:
+The mission statement of the CMF is:
 
 The Symfony CMF project makes it easier for **developers** to add **CMS functionality** to applications built with the **Symfony2 PHP** framework. Key development principles for the provided **set of bundles** are **scalability, usability, documentation** and **testing**.
 
-The goal of the CMF is not to build yet another CMS, but to provide building blocks for content management in custom applications as well as a foundation to build general purpose content management systems like the Apostrophe or Midgard CMS. There are CMF bundles for dynamic routing based on databases, dynamic menu structures and content handling. Editing can either be done in the frontend, i.e. using [http://createjs.org](createjs) or in the backend with the Sonata AdminBundle. The CMF recommends but does not depend on using the PHP content repository (PHPCR) as content oriented storage abstraction layer which provides a sort of NoSQL database that supports tree structures, references and even versioning natively. With PHPCR ODM there is even a layer on top of PHPCR that looks and feels like what Doctrione ORM offers with additional convenience features like native i18n support.
+The goal of the CMF is not to build yet another CMS, but to provide building blocks for content management in custom applications as well as a foundation to build general purpose content management systems like the Apostrophe or Midgard CMS. There are CMF bundles for dynamic routing based on databases, dynamic menu structures and content handling. Editing can either be done in the frontend, i.e. using [http://createjs.org](createjs) or in the backend with the Sonata AdminBundle. The CMF recommends but does not depend on using the PHP content repository (PHPCR) as content oriented storage abstraction layer. PHPCR provides a sort of NoSQL database that supports tree structures, references and even versioning natively. With Doctrine PHPCR ODM there is a layer on top of PHPCR that looks and feels like what Doctrione ORM offers with additional convenience features like native i18n support.
 
 We have prepared several presentations on the CMF and its components which are available at [cmf.symfony.com](http://cmf.symfony.com).
 
-We just started releasing 1.0.0-alpha versions of these bundles. Again It is possible to use and extend just some bundles: just pick what you need. For an easy start, there is also the [http://github.com/symfony-cmf/cmf-sandbox](cmf-sandbox) that demonstrates most of the features. The sandbox is also available online at [http://cmf.liip.ch/](http://cmf.liip.ch).
+We just started releasing 1.0.0-alpha versions of these bundles. Remember that it is possible to use and extend just some bundles: Pick what you need. For an easy start, there is also the [http://github.com/symfony-cmf/cmf-sandbox](cmf-sandbox) that demonstrates most of the features. The sandbox is also available online at [http://cmf.liip.ch/](http://cmf.liip.ch).
 
 
-To illustrate just how for along we are and how empowering our core architecture is we have asked Frederic Haddad to write down how his experience has been going from zero previous experience with the CMF to building a modern blog within a short time. He also recorded a screencast about his real-world application recently done with the Symfony2 CMF:
+To illustrate how far along we are and how empowering our core architecture is, we have asked Frederic Haddad to write down how his experience has been going from zero previous experience with the CMF to building a modern blog within a short time. He also recorded a screencast about his real-world application:
 
 - - -
 
