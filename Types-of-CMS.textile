@@ -61,7 +61,7 @@ h4. Sitecore
 
 http://www.sitecore.net/
 
-Currently a very Web Content Management System in the Medium Enterprise. Featured as a category leader in Gartner's CMS Magic Square - rapidly growing.
+Currently a very popular Web Content Management System in the Medium Enterprise. Featured as a category leader in Gartner's CMS Magic Square - rapidly growing.
 
 h4. SDL Tridon
 
@@ -98,7 +98,7 @@ h4. Sitecore
 
 http://www.sitecore.net/
 
-Currently a very Web Content Management System in the Medium Enterprise. Featured as a category leader in Gartner's CMS Magic Square - rapidly growing.
+Currently a very popular Web Content Management System in the Medium Enterprise. Featured as a category leader in Gartner's CMS Magic Square - rapidly growing.
 
 h4. SDL Tridon
 
