@@ -61,7 +61,7 @@ h4. Sitecore
 
 http://www.sitecore.net/
 
-Currently dominating the Web Content Management Systems space in the Enterprise. Featured as a leader in Gartner's CMS Magic Square. Growing rapidly and should be seen as the benchmark / key competitor.
+Currently a very Web Content Management System in the Medium Enterprise. Featured as a category leader in Gartner's CMS Magic Square - rapidly growing.
 
 h4. SDL Tridon
 
@@ -98,7 +98,7 @@ h4. Sitecore
 
 http://www.sitecore.net/
 
-Currently dominating the Web Content Management Systems space in the Enterprise. Featured as a leader in Gartner's CMS Magic Square. Growing rapidly and should be seen as the benchmark / key competitor.
+Currently a very Web Content Management System in the Medium Enterprise. Featured as a category leader in Gartner's CMS Magic Square - rapidly growing.
 
 h4. SDL Tridon
 
