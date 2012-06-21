@@ -57,6 +57,18 @@ h4. Microsoft Sharepoint
 
 http://sharepoint.microsoft.com
 
+h4. Sitecore
+
+http://www.sitecore.net/
+
+Currently dominating the Web Content Management Systems space in the Enterprise. Featured as a leader in Gartner's CMS Magic Square. Growing rapidly and should be seen as the benchmark / key competitor.
+
+h4. SDL Tridon
+
+http://www.sdl.com/products/tridion/
+
+Big brother of Sitecore, truely enterprise Web Content Management system. Used as a preferred solution by the likes of Accenture, Cap Gemini, Hewlett Packard etc. Licence / Pricing starts at $80,000
+
 h4. Alfresco
 
 http://www.alfresco.com
