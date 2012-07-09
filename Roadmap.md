@@ -25,7 +25,7 @@
 <tr><td>COULD</td><td>Standard Content</td><td>TODO</td><td>?</td><td></td><td>Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle">Issues</a>.</td></tr>
 <tr><td>COULD</td><td>Frontend Editing</td><td>POC exists</td><td>?</td><td></td><td>Use create.js. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=frontend-editing">Issues</a>. Most recent POC lives in <a href="https://github.com/liip/cmf-sandbox/tree/iks">sandbox fork</a> and <a href="https://github.com/liip/LiipVieBundle/tree/iks">LiipVieBundle branch</a></td></tr>
 <tr><td>COULD</td><td>Security</td><td>TODO</td><td>uwej711</td><td></td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>. <strong>If not in 1.0: users will just need to use normal s2 access control things</strong></td></tr>
-<tr><td>COULD</td><td>Search</td><td>In progress</td><td>lsmith</td><td></td><td>Finish up <a href="https://github.com/symfony-cmf/symfony-cmf/SearchBundle">SearchBundle</a> and integrate into the sandbox.</td></tr>
+<tr><td>COULD</td><td>Search</td><td>In progress</td><td>lsmith</td><td></td><td>Finish up <a href="https://github.com/symfony-cmf/SearchBundle">SearchBundle</a> and integrate into the sandbox.</td></tr>
 </table>
 
 ## Phase 3: Feature freeze and cleanup
