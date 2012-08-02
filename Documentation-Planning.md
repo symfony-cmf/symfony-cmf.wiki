@@ -62,7 +62,7 @@ In-depth information about the bundle. Includes (but not limited to) dependencie
 <tr><td>CoreBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/14">Ticket</a></td></tr>
 <tr><td>MenuBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/15">Ticket</a></td></tr>
 <tr><td>MultilangContentBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/16">Ticket</a></td></tr>
-<tr><td>PHPCRBrowserBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/17">Ticket</a></td></tr>
+<tr><td>TreeBrowserBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/17">Ticket</a></td></tr>
 <tr><td>TreeBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/18">Ticket</a></td></tr>
 <tr><td>RoutingExtraBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/19">Ticket</a></td></tr>
 <tr><td>DoctrinePHPCRBundle</td><td>Link to https://github.com/doctrine/DoctrinePHPCRBundle/blob/master/README.md</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/20">Ticket</a></td></tr>
