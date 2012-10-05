@@ -1,0 +1,49 @@
+There are currently two ways of having a "phpmyadmin" like tool for your PHPCR repositories stored in Jackrabbit.
+
+* [PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser)
+* [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/)
+
+The first one is the most easy one to setup. It will enable you to view your reposotory trees, and to delete selected nodes. The second one is a bit more complex to setup, but will give you all the admin power you need, like: 
+
+* Drag and dropping of nodes with subnodes
+* Removing nodes
+* Editing properties
+* Searching
+
+This manual will focus on setting up the second one, as the first one is already described within the README.md of that repository. The second one is based on a modified version of jackrabbitexplorer which works well on PHPCR repositories. Background details can be found [here](http://blog.netvlies.nl/techniek-code/phpcr-repository-admin)
+
+## Prerequisites for setting up
+
+### Tomcat
+Jackrabbit explorer is built as a war file which must be run in a java-enabled-webapp-server, like tomcat, jboss, etc. This manual focusses on tomcat6.
+
+I won't go into detail how to setup tomcat6, I assume you know how to this, and there are many manuals which will explain how to do so.
+
+### Jackrabbit
+(Consider moving jackrabbit into tomcat6 as well, this way you will save memory because you just need one java-enabled-webapp-server. Also other servers like Solr can be installed within tomcat)
+
+You will need a running jackrabbit server. It doesnt matter if it runs under tomcat6 or as standalone server. Jackrabbit explorer will run on both.
+
+## Setting it up
+
+* Download the [modified war file](http://blog.netvlies.nl/wp-content/uploads/2012/10/jackrabbitexplorer.war) and copy it to your webapps directory (e.g. /var/lib/tomcat6/webapps on CentOS)
+* (only needed when you are using standalone jackrabbit server) Setup JCR lib in tomcat 6. Download JCR specification ([http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec](http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec)) and move jcr-2.0.jar to tomcat6 lib directory (/usr/share/tomcat6/lib on CentOS/Ubuntu)
+* Restart tomcat6
+
+## Connecting
+
+If all went well, you can find the app by navigating to your tomcat webserver e.g. http://localhost:8081/jackrabbitexplorer
+
+Here you need to fill in your connection params to your jackrabbit server. I have only tested the RMI connection. Some examples:
+
+When running jackrabbit as WAR (tomcat is on 8081)
+
+* RMI URL: http://localhost:8081/jackrabbit/rmi
+
+
+When running jackrabbit standalone on 8080
+
+* RMI URL: http://localhost:8080/rmi
+
+## Screenshots and background details
+[http://blog.netvlies.nl/techniek-code/phpcr-repository-admin](http://blog.netvlies.nl/techniek-code/phpcr-repository-admin)
