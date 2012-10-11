@@ -68,7 +68,7 @@ In-depth information about the bundle. Includes (but not limited to) dependencie
 <tr><td>SearchBundle</td><td></td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/29">Ticket</a></td></tr>
 <tr><td>DoctrinePHPCRBundle</td><td>Link to https://github.com/doctrine/DoctrinePHPCRBundle/blob/master/README.md</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/20">Ticket</a></td></tr>
 <tr><td>SonataAdminBundle</td><td>Link to http://sonata-project.org/bundles/admin/master/doc/index.html</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/21">Ticket</a></td></tr>
-<tr><td>Doctrine PHPCR-ODM</td><td>Link to doctrine documentation. (outcome of http://www.doctrine-project.org/jira/browse/PHPCR-21</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/22">Ticket</a></td></tr>
+<tr><td>Doctrine PHPCR-ODM</td><td>Link to doctrine documentation http://docs.doctrine-project.org/projects/doctrine-phpcr-odm/en/latest/index.html</td><td><a href="https://github.com/symfony-cmf/symfony-cmf-docs/issues/22">Ticket</a></td></tr>
 </table>
 
 ### Sheets
