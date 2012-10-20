@@ -53,7 +53,6 @@ Some time before release, we have to do a feature freeze and focus on making the
 * linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit and phpcr-odm supports it)
 * <strike>multiple output filter (PDF, print view, RSS feeds, etc.)</strike> (added support for _format)
 * deployment mechanism: for code and content
-* search client infrastructure
 * <strike>sitemap: widget that may be used by other widgets in order to place nodes into the sitemap at creation (f.e. article widget places the article in the right place in the nav structure at creation), manage sitemap via an overview</strike> (already possible with the MenuBundle)
 * archive (cheap)
 * integrate SonataCacheBundle
