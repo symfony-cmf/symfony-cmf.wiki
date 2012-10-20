@@ -1,5 +1,7 @@
 #Roadmap
 
+The goal is to have a stable release ready for Symfony2.2, scheduled for February 2013. This would require going to beta before the end of 2012, ideally moving to RC phase in December or January.
+
 ## Phase 1: Preparation
 
 <table>
@@ -46,7 +48,7 @@ Some time before release, we have to do a feature freeze and focus on making the
 * Jackalope-CouchDB, [Jackalope-MongoDB](https://github.com/chirimoya/jackalope)
 * multi domain: same content in different looks. (the menu and navigation bundles are built with this in mind)
 * multi tenant: one instance with multiple separate sites. (phpcr workspaces should make this fairly easy, the menu and navigation bundles are built with this in mind, needs checks on security and acl)
-* linear workflow: draft, ready, published, archived...
+* linear workflow: draft, ready, published, archived... (we have a basic publish workflow solution in CoreBundle)
   * page preview of drafts with access control
 * linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit and phpcr-odm supports it)
 * <strike>multiple output filter (PDF, print view, RSS feeds, etc.)</strike> (added support for _format)
