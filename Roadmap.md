@@ -18,12 +18,12 @@
 <tr><td>MUST</td><td>Administration</td><td>In progress</td><td>nacmartin</td><td>jakuza</td><td>Needing references and children and a tree view: <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Admin-Interface">Admin Interface</a></td></tr>
 <tr><td>MUST</td><td>Frontend Editing</td><td>Almost there</td><td>?</td><td></td><td>Use create.js. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=frontend-editing">Issues</a>. Most recent POC lives in <a href="https://github.com/liip/cmf-sandbox/tree/iks">sandbox fork</a> and <a href="https://github.com/liip/LiipVieBundle/tree/iks">LiipVieBundle branch</a></td></tr>
 <tr><td>MUST</td><td>Menu and routing</td><td>Ready to use</td><td>dbu</td><td>uwej711</td><td><a href="https://github.com/symfony-cmf/RoutingExtraBundle">RoutingExtraBundle</a>, more info at <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Routing-and-Menu">Routing and Menu</a>. <a href="https://github.com/KnpLabs/KnpMenu/issues/24">Missing breadcrumb menu</a>, <a href="https://github.com/symfony-cmf/Routing/issues">Issues routing</a></td></tr>
-<tr><td>MUST</td><td>Jackalope-doctrine-dbal</td><td>Ready to use</td><td>adou600 (stage at liip)</td><td>lsmith77, dbu, petesiss<td>Works but needs performance optimizations</td></tr>
-<tr><td>MUST</td><td>Documentation</td><td>In progress</td><td>krizon</td><td>dbu</td><td>Provide a overall tutorial and reference documentation for the cmf components. <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Documentation-Planning">Planning</a></td></tr>
-<tr><td>MUST</td><td>Blocks</td><td>In progress</td><td>elhornair</td><td>uwej711, rande</td><td>Need a flexible yet simple way to handle building sites from building blocks cmf components provide. See <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/BlockBundle">BlockBundle</a>, <a href="https://github.com/symfony-cmf/BlockBundle/issues">BlockBundle issues</td></tr>
+<tr><td>MUST</td><td>Jackalope-doctrine-dbal</td><td>Ready to use</td><td>adou600 (stage at liip)</td><td>lsmith77, dbu, petesiss<td>Works, performance is also acceptable, on going performance optimizations and feature additions</td></tr>
+<tr><td>MUST</td><td>Documentation</td><td>In progress</td><td>krizon</td><td>dbu</td><td>Provide a overall tutorial and reference documentation for the cmf components. <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Documentation-Planning">Planning</a>, current state see http://symfony-cmf.readthedocs.org/en/latest/index.html</td></tr>
+<tr><td>MUST</td><td>Blocks</td><td>Ready to use</td><td>elhornair</td><td>uwej711, rande</td><td>Based on SonataBlockBundle. See <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/BlockBundle">BlockBundle</a>, <a href="https://github.com/symfony-cmf/BlockBundle/issues">BlockBundle issues</td></tr>
 <tr><td>DONE</td><td>i18n</td><td>DONE</td><td>brki</td><td>dbu</td><td>MultilangContentBundle is refactored into phpcr-odm. Routing is locale aware</td></tr>
 <tr><td>SHOULD</td><td>Asset Management</td><td>TODO</td><td>rande(?)</td><td></td><td>Integrate user managed assets into the cmf. (For developper managed assets, AsseticBundle is good and we don't need to do anything specific there.) Both backend and frontend. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle">Issues</a></td></tr>
-<tr><td>COULD</td><td>Standard Content</td><td>TODO</td><td>?</td><td></td><td>Build a blog bundle or make a good existing one work with the symfony cmf sandbox. Including comments and RSS feeds. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=BlogBundle">Issues</a>.</td></tr>
+<tr><td>COULD</td><td>Standard Content</td><td>DONE</td><td>?</td><td></td><td>See https://github.com/symfony-cmf/symfony-cmf-website</td></tr>
 <tr><td>COULD</td><td>Security</td><td>TODO</td><td>uwej711</td><td></td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>. <strong>For 1.0 we provide minimal role based security</strong></td></tr>
 <tr><td>COULD</td><td>Search</td><td>DONE</td><td>lsmith</td><td></td><td><a href="https://github.com/symfony-cmf/SearchBundle">SearchBundle</a> integrated into the sandbox.</td></tr>
 </table>
@@ -38,13 +38,13 @@ Some time before release, we have to do a feature freeze and focus on making the
     * Hunt bugs
     * Fix whatever remains in the issues
 * Jackalope-CouchDB, [Jackalope-MongoDB](https://github.com/chirimoya/jackalope)
-* multidomain: same content in different looks. (the menu and navigation bundles are built with this in mind)
-* multi tenant: one instance with multiple separate sites. (the menu and navigation bundles are built with this in mind, needs checks on security and acl)
+* multi domain: same content in different looks. (the menu and navigation bundles are built with this in mind)
+* multi tenant: one instance with multiple separate sites. (phpcr workspaces should make this fairly easy, the menu and navigation bundles are built with this in mind, needs checks on security and acl)
 * linear workflow: draft, ready, published, archived...
   * page preview of drafts with access control
 * linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit and phpcr-odm supports it)
-* multiple output filter (PDF, print view, RSS feeds, etc.)
+* <strike>multiple output filter (PDF, print view, RSS feeds, etc.)</strike> (added support for _format)
 * deployment mechanism: for code and content
 * search client infrastructure
-* sitemap: widget that may be used by other widgets in order to place nodes into the sitemap at creation (f.e. article widget places the article in the right place in the nav structure at creation), manage sitemap via an overview
+* <strike>sitemap: widget that may be used by other widgets in order to place nodes into the sitemap at creation (f.e. article widget places the article in the right place in the nav structure at creation), manage sitemap via an overview</strike> (already possible with the MenuBundle)
 * archive (cheap)
