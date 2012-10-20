@@ -46,6 +46,7 @@ Some time before release, we have to do a feature freeze and focus on making the
     * Hunt bugs
     * Fix whatever remains in the issues
 * Jackalope-CouchDB, [Jackalope-MongoDB](https://github.com/chirimoya/jackalope)
+* generic PHPCR UI app
 * multi domain: same content in different looks. (the menu and navigation bundles are built with this in mind)
 * multi tenant: one instance with multiple separate sites. (phpcr workspaces should make this fairly easy, the menu and navigation bundles are built with this in mind, needs checks on security and acl)
 * linear workflow: draft, ready, published, archived... (we have a basic publish workflow solution in CoreBundle)
