@@ -24,11 +24,11 @@ The goal is to have a stable release ready for Symfony2.2, scheduled for Februar
 <tr><td>MUST</td><td>Documentation</td><td>In progress</td><td>krizon</td><td>dbu</td><td>Provide a overall tutorial and reference documentation for the cmf components. <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Documentation-Planning">Planning</a>, <a href="http://symfony-cmf.readthedocs.org/en/latest/index.html">current state<a/></td></tr>
 <tr><td>MUST</td><td>Blocks</td><td>Ready to use</td><td>elhornair</td><td>uwej711, rande</td><td>Based on SonataBlockBundle. See <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/BlockBundle">BlockBundle</a>, <a href="https://github.com/symfony-cmf/BlockBundle/issues">BlockBundle issues</td></tr>
 <tr><td>MUST</td><td><strike>i18n</strike></td><td>DONE</td><td>brki</td><td>dbu</td><td>MultilangContentBundle is refactored into phpcr-odm. Routing is locale aware</td></tr>
+<tr><td>MUST</td><td>XML Import/Export</td><td>In progress</td><td>dbu</td><td></td><td>Commands to export/import are in place, but round-trip dump/reimport fails.</td></tr>
 <tr><td>SHOULD</td><td>Asset Management</td><td>TODO</td><td>rande(?)</td><td></td><td>Integrate user managed assets into the cmf. We have basic image upload in CreateBundle, look into SonataMediaBundle. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle">Issues</a></td></tr>
 <tr><td>COULD</td><td><strike>Blog example (incl. RSS)</strike></td><td>DONE</td><td>lsmith77</td><td></td><td>See <a href="https://github.com/symfony-cmf/symfony-cmf-website">symfony CMF website code</a></td></tr>
 <tr><td>COULD</td><td>Security</td><td>TODO</td><td>uwej711</td><td></td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>. <strong>For 1.0 we provide minimal role based security</strong></td></tr>
 <tr><td>COULD</td><td><strike>Search</strike></td><td>DONE</td><td>lsmith77</td><td></td><td><a href="https://github.com/symfony-cmf/SearchBundle">SearchBundle</a> integrated into the sandbox.</td></tr>
-<tr><td>MUST</td><td>XML Import/Export</td><td>In progress</td><td>dbu</td><td></td><td>Commands to export/import are in place, but round-trip dump/reimport fails.</td></tr>
 </table>
 
 ## Phase 3: Feature freeze and cleanup
