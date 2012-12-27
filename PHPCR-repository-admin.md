@@ -12,6 +12,8 @@ The first one is the most easy one to setup. It will enable you to view your rep
 
 This manual will focus on setting up the second one, as the first one is already described within the README.md of that repository. The second one is based on a modified version of jackrabbitexplorer which works well on PHPCR repositories. Background details can be found [here](http://blog.netvlies.nl/techniek-code/phpcr-repository-admin)
 
+Currently Jackrabbitexplorer doesnt support viewing weak references (properties are left out). Due to a bug in jackrabbit see https://issues.apache.org/jira/browse/JCR-3260 . As soon as this bug is fixed in a new stable release, a new jackrabbitexporer will be published.
+
 ## Prerequisites for setting up
 
 ### Tomcat
