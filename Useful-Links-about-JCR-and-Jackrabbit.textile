@@ -15,6 +15,7 @@ A set of "*Jackalope API Tests*":http://github.com/jackalope/jackalope-api-tests
 *Content Modeling*
 
 "David's Model: A guide for content modeling":http://wiki.apache.org/jackrabbit/DavidsModel
+"Creating and using tags in your content":http://modeshape.wordpress.com/2013/01/14/creating-and-using-tags-in-your-content/
 
 *JCR and RDBMS/NoSQL*
 
