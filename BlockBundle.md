@@ -1,6 +1,6 @@
 [See repository of the BlockBundle](https://github.com/symfony-cmf/BlockBundle/)
 
-h1. block configuration
+## . block configuration
 
 we have several open PR on how to make the blocks more flexible to not need unnecessary duplication. https://github.com/symfony-cmf/BlockBundle/pull/29, https://github.com/sonata-project/SonataBlockBundle/issues/43, https://github.com/symfony-cmf/BlockBundle/issues/13
 
@@ -31,7 +31,7 @@ Use Cases:
  * A sidebar entry that should be shown on pages determined by some program logic
  * All pages have the sidebar entry
 
-h2. Draft concept
+## Draft concept
 
 Every page has a number of *sections*. Each section can contain references to content items that should be rendered in that place.
 The template of the page type defines where (and if) to render the contents of each section.
