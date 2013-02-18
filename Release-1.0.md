@@ -47,3 +47,7 @@ Have a stable release of phpcr-odm
 * document level configuration inherit http://www.doctrine-project.org/jira/browse/PHPCR-77
 * locale fallback configuration http://www.doctrine-project.org/jira/browse/PHPCR-88
 * version+referrers bug http://www.doctrine-project.org/jira/browse/PHPCR-81
+
+# End of April
+
+Tag stable releases of all CMF bundles that are advanced enough. I guess with whatever feature sets they have at the time. We should focus on making existing things work over adding new things for the month of April.
