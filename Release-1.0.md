@@ -38,4 +38,12 @@ Have a stable release of phpcr-odm
 
 ## PHPCR-ODM
 
-* Lots of open PR https://github.com/doctrine/phpcr-odm/pulls
+* Locale propagation: https://github.com/doctrine/phpcr-odm/pull/237
+* Cascade referrers: https://github.com/doctrine/phpcr-odm/pull/234
+* Proxy generation if doctrine 2.4 is published? https://github.com/doctrine/phpcr-odm/pull/214 - would make us incompatible with Doctrine Commons 2.3. is there a solution to merge this and still allow to use this along with doctrine orm 2.3?
+* Duplicate original data tracking? https://github.com/doctrine/phpcr-odm/pull/118
+* Any query builder issues?
+* initialize collections: http://www.doctrine-project.org/jira/browse/PHPCR-61
+* document level configuration inherit http://www.doctrine-project.org/jira/browse/PHPCR-77
+* locale fallback configuration http://www.doctrine-project.org/jira/browse/PHPCR-88
+* version+referrers bug http://www.doctrine-project.org/jira/browse/PHPCR-81
