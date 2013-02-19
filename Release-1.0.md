@@ -24,7 +24,7 @@ Have beta releases of jackalope.
 ## Jackalope-Jackrabbit
 
 * Cleanup on query optimizations https://github.com/jackalope/jackalope/issues/114
-* Otherwise no critical issues that can be solved. If somebody can investigate https://github.com/jackalope/jackalope-jackrabbit/issues/19 and explain/fix/close it would be cool though.
+* Otherwise no critical issues that can be solved before jackrabbit oak is out. If somebody can investigate https://github.com/jackalope/jackalope-jackrabbit/issues/19 and explain/fix/close it would be cool though.
 
 ## Jackalope-Doctrine-Dbal
 
