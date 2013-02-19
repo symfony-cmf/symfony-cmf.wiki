@@ -5,11 +5,13 @@ Have at least BETA versions of the repositories around PHPCR.
 ## PHPCR
 * cleanup PropertyType::convertType https://github.com/phpcr/phpcr/issues/33
 * decide on open minor issues: https://github.com/phpcr/phpcr/issues
+* Regenerate doc at http://phpcr.github.com/
 
 ## PHPCR-Utils
 
 * CND Parser https://github.com/phpcr/phpcr-utils/pull/31
 * SQL2 parser cleanups https://github.com/phpcr/phpcr-utils/issues
+* Regenerate doc at http://phpcr.github.com/
 
 # Mid of March
 
@@ -20,6 +22,7 @@ Have beta releases of jackalope.
 
 * CND integration https://github.com/jackalope/jackalope/issues/138
 * Cleanup path handling https://github.com/jackalope/jackalope/issues/90
+* http://jackalope.github.com/ Explain jackalope-jackrabbit vs jackalope doctrine dbal, fix download link, link https://github.com/jackalope/jackalope/blob/master/doc/architecture.md, link setup instructions (README files of jackalope-jackrabbit/doctrine-dbal)
 
 ## Jackalope-Jackrabbit
 
