@@ -50,6 +50,7 @@ Have a stable release of phpcr-odm
 * document level configuration inherit http://www.doctrine-project.org/jira/browse/PHPCR-77
 * locale fallback configuration http://www.doctrine-project.org/jira/browse/PHPCR-88
 * version+referrers bug http://www.doctrine-project.org/jira/browse/PHPCR-81
+* Improve the documentation at http://docs.doctrine-project.org/projects/doctrine-phpcr-odm/en/latest/index.html
 
 # End of April
 
