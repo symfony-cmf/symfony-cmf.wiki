@@ -9,11 +9,9 @@ Have at least BETA versions of the repositories around PHPCR.
 
 ## PHPCR-Utils
 
-[Milestone 1.0](https://github.com/phpcr/phpcr-utils/issues?milestone=1)
+[Milestone 1.0](https://github.com/phpcr/phpcr-utils/issues?milestone=1), big tasks are [CND Parser](https://github.com/phpcr/phpcr-utils/pull/31) and [SQL2 parser cleanups](https://github.com/phpcr/phpcr-utils/issues)
 
 Plus:
-* CND Parser https://github.com/phpcr/phpcr-utils/pull/31
-* SQL2 parser cleanups https://github.com/phpcr/phpcr-utils/issues
 * Regenerate doc at http://phpcr.github.com/
 
 # Mid of March
