@@ -1,19 +1,8 @@
 #Roadmap
 
-The goal is to have a stable release ready for Symfony2.2, scheduled for February 2013. This would require going to beta before the end of 2012, ideally moving to RC phase in December or January.
+[[Release 1.0]] is a plan to get PHPCR stable by end of february, Jackalope and PHPCR-ODM in March, followed by stable releases of the CMF bundles.
 
-## Phase 1: Preparation
-
-<table>
-<tr><th>Topic</th><th>Status</th><th>Lead</th><th>Notes</th></tr>
-<tr><td><strike>PHPCR API stabilization</strike></td><td>Done</td><td>dbu</td><td><a href="https://github.com/phpcr/phpcr/blob/master/doc/JCR_TO_PHPCR.txt">JCR to PHPCR</a> | <a href="http://java.net/jira/browse/JSR_333-28">Integration into official JCR standard</a></td></tr>
-<tr><td>Jackalope-Jackrabbit</td><td>Usable, ongoing improvements</td><td>dbu, Daniel Barsotti</td><td>Implement against Java backend: Liip working on it, help welcome. <a href="https://github.com/jackalope/jackalope">github</a></td></tr>
-<tr><td>doctrine-phpcr-odm</td><td>Usable, ongoing improvements</td><td>lsmith77, dbu</td><td><a href="https://github.com/doctrine/phpcr-odm/">github</a> | <a href="http://www.doctrine-project.org/jira/browse/PHPCR">PHPCR ODM Issue Tracker</a></td></tr>
-</table>
-
-
-## Phase 2: Implementing
-
+## CMF Bundles
 
 <table>
 <tr><th>Prio</th><th>Topic</th><th>Status</th><th>Lead</th><th>Devs</th><th>Notes</th></tr>
@@ -23,9 +12,8 @@ The goal is to have a stable release ready for Symfony2.2, scheduled for Februar
 <tr><td>MUST</td><td>Documentation</td><td>Ready to use</td><td>krizon</td><td>dbu</td><td>Documentation for all pieces is in place, but neither complete nor particularly accessible for beginners.</td></tr>
 <tr><td>MUST</td><td>Blocks</td><td>Ready to use</td><td>elhornair</td><td>uwej711, rande</td><td>Should be added to the Symfony2 CMF SE.</td></tr>
 <tr><td>MUST</td><td>Administration</td><td>Ready to use</td><td>nacmartin</td><td>jakuza</td><td>Needing references and children and a tree view: <a href="https://github.com/symfony-cmf/symfony-cmf/wiki/Admin-Interface">Admin Interface</a></td></tr>
-<tr><td>MUST</td><td>Jackalope-doctrine-dbal</td><td>Ready to use</td><td>lsmith77</td><td>lsmith77, dbu, petesiss<td>Works, performance is also acceptable, on going performance optimizations and feature additions</td></tr>
 <tr><td>MUST</td><td><strike>i18n</strike></td><td>DONE</td><td>brki</td><td>dbu</td><td>MultilangContentBundle is refactored into phpcr-odm. Routing is locale aware</td></tr>
-<tr><td>SHOULD</td><td>Asset Management</td><td>TODO</td><td>rande(?)</td><td></td><td>Integrate user managed assets into the cmf. We have basic image upload in CreateBundle, look into SonataMediaBundle. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle">Issues</a></td></tr>
+<tr><td>SHOULD</td><td>Asset Management</td><td>TODO</td><td>rande(?)</td><td></td><td>WIP: <a href="https://github.com/symfony-cmf/cmf-sandbox/pull/159">CMF Sandbox SonataMediaBundle integration</a>, <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle">Issues</a></td></tr>
 <tr><td>COULD</td><td><strike>Blog example (incl. RSS)</strike></td><td>DONE</td><td>lsmith77</td><td></td><td>See <a href="https://github.com/symfony-cmf/symfony-cmf-website">symfony CMF website code</a></td></tr>
 <tr><td>COULD</td><td>Security</td><td>TODO</td><td>uwej711</td><td></td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>. <strong>For 1.0 we provide minimal role based security</strong></td></tr>
 <tr><td>COULD</td><td><strike>Search</strike></td><td>DONE</td><td>lsmith77</td><td></td><td><a href="https://github.com/symfony-cmf/SearchBundle">SearchBundle</a> integrated into the sandbox.</td></tr>
