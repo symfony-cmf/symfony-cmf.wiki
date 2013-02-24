@@ -9,6 +9,8 @@ Have at least BETA versions of the repositories around PHPCR.
 
 ## PHPCR-Utils
 
+[Milestone 1.0](https://github.com/phpcr/phpcr-utils/issues?milestone=1)
+
 * CND Parser https://github.com/phpcr/phpcr-utils/pull/31
 * SQL2 parser cleanups https://github.com/phpcr/phpcr-utils/issues
 * Regenerate doc at http://phpcr.github.com/
@@ -20,8 +22,8 @@ Have beta releases of jackalope.
 
 ## Jackalope
 
-* CND integration https://github.com/jackalope/jackalope/issues/138
-* Cleanup path handling https://github.com/jackalope/jackalope/issues/90
+[Milestone 1.0](https://github.com/jackalope/jackalope/issues?milestone=1)
+
 * http://jackalope.github.com/ Explain jackalope-jackrabbit vs jackalope doctrine dbal, fix download link, link https://github.com/jackalope/jackalope/blob/master/doc/architecture.md, link setup instructions (README files of jackalope-jackrabbit/doctrine-dbal)
 
 ## Jackalope-Jackrabbit
@@ -31,8 +33,8 @@ Have beta releases of jackalope.
 
 ## Jackalope-Doctrine-Dbal
 
-* Query Bugs: https://github.com/jackalope/jackalope-doctrine-dbal/issues/89, https://github.com/jackalope/jackalope-doctrine-dbal/issues/88
-* Investigate and if necessary fix https://github.com/jackalope/jackalope-doctrine-dbal/issues/70
+[Milestone 1.0](https://github.com/jackalope/jackalope-doctrine-dbal/issues?milestone=1)
+
 * Fetch depth could be nice, but it can be added without any BC break later. https://github.com/jackalope/jackalope-doctrine-dbal/issues/52
 
 # Mid of April
@@ -41,11 +43,10 @@ Have a release candidate of phpcr-odm
 
 ## PHPCR-ODM
 
-* Locale propagation: https://github.com/doctrine/phpcr-odm/pull/237
-* Cascade referrers: https://github.com/doctrine/phpcr-odm/pull/234
+[Open Pull Requests](https://github.com/doctrine/phpcr-odm/pulls) - we should try to merge as much as we can.
+
 * Proxy generation if doctrine 2.4 is published? https://github.com/doctrine/phpcr-odm/pull/214 - would make us incompatible with Doctrine Commons 2.3. is there a solution to merge this and still allow to use this along with doctrine orm 2.3? can orm 2.3 be compatible with commons 2.4?
 * Event argument classes http://www.doctrine-project.org/jira/browse/PHPCR-96
-* Duplicate original data tracking? https://github.com/doctrine/phpcr-odm/pull/118
 * Query builder ambigous exceptions http://www.doctrine-project.org/jira/browse/PHPCR-91
 * initialize collections: http://www.doctrine-project.org/jira/browse/PHPCR-61
 * document level configuration inherit http://www.doctrine-project.org/jira/browse/PHPCR-77
