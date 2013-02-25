@@ -1,6 +1,6 @@
 #Roadmap
 
-[[Release 1.0]] is a plan to get PHPCR stable by end of february, Jackalope and PHPCR-ODM in March, followed by stable releases of the CMF bundles.
+**[[Release 1.0]] is a plan to get PHPCR stable by end of february, Jackalope and PHPCR-ODM in March, followed by stable releases of the CMF bundles. See [[Release 1.0]]**
 
 ## CMF Bundles
 
