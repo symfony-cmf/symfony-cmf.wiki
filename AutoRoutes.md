@@ -138,6 +138,87 @@ This is the method that @dbu has suggested in the pull request. I think that I u
 
 So the idea here is that there that for each document persisted an AutoRouteManager will iterate over all registered "handlers" and ask each if they "support" the document being persisted.
 
+An example handlers which determine the slug based on a given method name for the given object.
+
+````php
+
+// 1. Interface handler
+
+class MethodNameHandler implements AutoRoute..Handler
+{
+    public function __construct(SlugifierInterface $slugifier)
+    {
+        $this->slugifier = $slugifier;
+    }
+
+    public function supports($object)
+    {
+        if ($object instanceof SluggableByMethodNameInterface) {
+            return true;
+        }
+    }
+
+    public function getSlug(SluggableByMethodNameInterface $object)
+    {
+        $methodName = $object->getSluggableMethodName();
+        return $this->slugifier->slugify->$methodName();
+    }
+}
+
+// 2. or using the DI configuration
+
+// symfony_cmf_routing_extra_bundle
+//     auto_route:
+//         handlers:
+//             method_name_handler_by_class:
+//                 Symfony\Cmf\Bundle\BlogBundle\Document\Post: 
+//                     method_name: getTitle
+
+class MethodNameHandler implements AutoRoute..Handler
+{
+    public function __construct(SlugifierInterface $slugifier, $config)
+    {
+        $this->slugifier = $slugifier;
+        $this->config = $config;
+    }
+
+    public function supports($object)
+    {
+        if (isset($this->config[get_class($object)])) {
+            return true;
+    }
+
+    public function getSlug($object)
+    {
+        $config = $this->config[get_class($object)];
+        $methodName = $config['method_name'];
+        return $this->slugifier->slugify->$methodName();
+    }
+}
+
+// 3. or using the factory method
+
+class FactoryHandler implements AutoRoute...Handler
+{
+    public function supports($object)
+    {
+        if ($object instanceof AutoRouteFactoryStrategyInterface) {
+            return true;
+        }
+       
+        return false;
+    }
+ 
+    public function getSlug($object)
+    {
+        list($strategyAlias, $options) = $object->getAutoRouteStrategy();
+        $strategyClass = // .. get strategy class from alias map
+        $strategy = new $strategyClass($object, $options);
+        return $strategy->getSlug();
+    }
+}
+````
+
 Handlers can determine if they support a given document by, for example, checking to see if it has a certain interface or if it has metadata associated with it either via Annotations (mapping) or DI configuration, or indeed, whatever.
 
 If the handler supports the given object it will return the slug to the handler.
