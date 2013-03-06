@@ -71,7 +71,7 @@ I like this method too, however, I don't like it if it doesn't work in the same 
 
 Personally I think that if we use annotations for AutoRoute we should allow the use of Annotations also for `RoutingExtraBundle` in general (e.g. for the dynamic router class mappings) as described below in "Annotations for all". But, I think initially we can **forget all about annotations** and simply do it the "traditional" way with the possiblity of adding annotations at a later date, for everything.
 
-### Annotations for all
+#### Annotations for all
 
 At some later date I think this would be cool...
 
@@ -89,7 +89,7 @@ At some later date I think this would be cool...
 class Post
 ````
 
-Values mapped in the "traditional" (DI config) way would override values here.
+Values mapped in the "traditional" (DI config) way would override values here. This would be **in addition** to the base functionality.
 
 ## Slugging
 
