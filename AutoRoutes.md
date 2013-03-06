@@ -1,5 +1,7 @@
 # AutoRoutes and Annotations
 
+This is a page for discussing the direction of https://github.com/symfony-cmf/RoutingExtraBundle/pull/69
+
 ## Some history
 
 When I started writing the `AutoRoute` functionality I wanted to make the integration as seamless as possible by copying the precedent of the dynamic routing stuff. @dbu then suggested that we integrate the work of @sjopet, which uses annotations for mapping. Or something like that, I can't remember :)
@@ -93,33 +95,9 @@ Values mapped in the "traditional" (DI config) way would override values here. T
 
 ## Slugging
 
-I think we are in accord that we should be talking about "slug builders". A "slug builder" is a class that accepts and object and some configuration and returns a `slugified-object-title` for use in routing.
-
-I think also think that any of the methods below will use the newly merged `symfony-cmf/CoreBundle:Slugifier/SlugifierInterface` to do the actual work of converting a string into a slugified string, but this is optional as it would be injected as a service.
+I think we have the same ideas here and the two "methods" below are actually complementary, with the second being able to encompass the first.
 
 Note that "Slugger" is just the best name I can come up with right now. The term "Slugifier" should only refer to instances of "SlugifierInterface" which is only concerned with the slugification of simple strings whereas here we are concerned with the slugification of **objects**.
-
-### The enhancer method
-
-This is @dbu s space :) I'm not too familiar with the pattern he is proposing, but I think it is based on the pattern used for the existing RouteEnhancer design, which I think a "filter" pattern no?
-
-````yaml
-
-# how is this configured?
-
-````
-
-````php
-class ObjectSlugger implements SluggerInterface
-{
-    public function supports($object, $params)
-    {
-    } 
-
-    public function slugThatObject($object, $params)
-    {
-    }
-}
 
 ### The factory method
 
@@ -153,3 +131,40 @@ class MethodSlugger extends SluggerInterface
 I like this method because it is explicit, and without knowing exactly how the "Enhancer Method" configuration works, it also keeps the configuration in one place.
 
 One disadvantage is that this implementation does not allow "chaining" of multiple sluggers.
+
+### The filter method
+
+This is the method that @dbu has suggested in the pull request. I think that I understand what he is talking about, so will try and explain what I understand with my own terminology, but @dbu can feel free to change or replace this section :)
+
+So the idea here is that there that for each document persisted an AutoRouteManager will iterate over all registered "handlers" and ask each if they "support" the document being persisted.
+
+Handlers can determine if they support a given document by, for example, checking to see if it has a certain interface or if it has metadata associated with it either via Annotations (mapping) or DI configuration, or indeed, whatever.
+
+If the handler supports the given object it will return the slug to the handler.
+
+ * This is actually a level above the "Factory method" and could encompass it.
+ * It would allow users to override the filter used for a given object, but they would need to specify a priority.
+
+ * How would chaining work?
+
+### Existing path resolution
+
+The route handlers will provide the slug, but what if a node at the propsed path already exists?
+
+After we have assertained the slug from the handler the AutoRouteManager will check to see if a node with the proposed path exists, if it does it should invoke a class that can provide an **alternative** path. For example by adding an incrementing number to the slug, or by prepending the current date, or whatever. e.g. something like the following in the AutoRouteManager where the "Resolver" class is defined firstly by the DI configuration and secondly by the previous **handler** invocation.
+
+````php
+  $slug = 'foo-bar';
+  $basePath = '/this/is/an/example/'; // that already exists in the database
+
+  $existingPathResolverStrategy = new NumberResolver;
+  while (true) {
+    $path = $basePath.$slug;
+    if (false === $this->pathExists($path)) {
+      break;
+    }
+    $slug = $existingPathResolverStrategy->findAlternative($slug);
+  }
+
+  $dm->persist($document);
+````
