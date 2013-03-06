@@ -6,6 +6,11 @@ When I started writing the `AutoRoute` functionality I wanted to make the integr
 
 As far as I know this is the first time annotations would be used within the CMF, so it seemed odd to do this just for the AutoRoute functionality, however, I thought if we could implement Annotations (or more generally Mapping) for the existing routing stuff, then I would feel less bad about creating annotations/mapping for one feature.
 
+## Notes
+
+For simplicity I will assume that AutoRoutes are integrated into `RoutingExtraBundle` but we can also create a new bundle for this functionality. 
+
+Also when I refer to Annotations I mean "Mapping" and you can replace "Annotation" with XML, YAML, PHP mapping etc.
 
 ## Configuration
 
@@ -29,7 +34,46 @@ symfony_cmf_routing_extra:
                base_path: /foo/bar # overwrite symfony_cmf_routing_extra>route_basepath
 ````
 
-So this method 
+So we configure the auto route functionality in exactly the same way as we configure the dynamic router. I like this method because it fits in exactly and should be uncontroversial.
 
+### The annotation way
 
-````yaml
+This is an example from the current unit test document for the AutoRoute PR on RoutingExtraBundle.
+
+````php
+/**
+ * @PHPCR\Document(
+ *      referenceable=true
+ * )
+ *
+ * @CMFRouting\AutoRoute(
+ *     basePath="/test/routing",
+ * )
+ */
+class Post
+{
+    /**
+     * @PHPCR\Id()
+     */
+    public $path;
+
+    /**
+     * @PHPCR\Referrers(filter="routeContent")
+     */
+    public $routes;
+
+    /**
+     * @PHPCR\String()
+     */
+    public $title;
+}
+````
+
+So this does the same thing as the previous YAML configuration, except:
+
+ * Configuration is FIXED to the class, i.e. it can only be changed by extending the class. I like this because it means you can design things so that they will "just work".
+ * When using annotations (as opposed to YAML/XML) for mapping, it is simply VERY QUICK :)
+
+### Which to use?
+
+Personally I think that if we use annotations for AutoRoute we should
