@@ -232,7 +232,16 @@ If the handler supports the given object it will return the slug to the handler.
 
 I don't think that the two methods are equal, the second method could indeed encompass the first, but then the first would define lots of strategies. Strategies at the level of the "factory method" are more or less equal to "Handlers" at the level of the "handler method".
 
-Hmm ...
+The problem with the handler method is that, in the case of having lots of handlers, to have feature parity with the factory method we must, for example, define an interface for each "strategy".
+
+````php
+interface AutoRouteSluggableByMethodNameInterface
+interface AutoRouteSluggableByPropertiesInterface
+interface AutoRouteSluggableByFooBarInterface
+interface AutoRouteSluggableFromMetadataUsingFactory
+````
+
+If given a choice I would use the "factory method".
 
 ## Existing path resolution
 
