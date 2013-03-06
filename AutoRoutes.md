@@ -10,11 +10,15 @@ As far as I know this is the first time annotations would be used within the CMF
 
 Another interesting thing that has surfaced is the question of "how to generate the slugs?". I think there are three ideas on how to do this, and I think that we are almost in accord on which to use, but the architecture is still an open question.
 
+dbu: i think we should not call this thing slug but "route path". (its the phpcr-odm id of the route). we just most likely use a slugifier at some point to transform a title into a url-safe string.
+
 The aim of this page is to help decide which way we should go forward in terms of mapping, and what to offer some propositions for the slug generation architecture.
 
 ## Notes
 
-For simplicity I will assume that AutoRoutes are integrated into `RoutingExtraBundle` but we can also create a new bundle for this functionality. 
+For simplicity I will assume that AutoRoutes are integrated into `RoutingExtraBundle` but we can also create a new bundle for this functionality.
+dbu says: Regarding the location of the code, we should keep RoutingExtraBundle as simple as possible as its used in quite a few projects by now. Bigger optional things should go into other bundles. We could create a SymfonyCmfAnnotationRoutingBundle or maybe we come up with other ideas what to annotate than the routing and call it SymfonyCmfAnnotationsBundle.
+
 
 Also when I refer to Annotations I mean "Mapping" and you can replace "Annotation" with XML, YAML, PHP mapping etc.
 
@@ -93,11 +97,15 @@ class Post
 
 Values mapped in the "traditional" (DI config) way would override values here. This would be **in addition** to the base functionality.
 
-## Slugging
+David says: I agree that annotations make sense for project specific code that is not intended to be shared and customized. The implementation of the annotations should not store the data in the database, but use RouteEnhancer services that read the metadata of the documents found in the route parameters, so that a metadata change is picked up immediately. And as the current PR already does, using a Metadata library that makes it easy to have XML and YML mappings too.
+
+## Slugging (dbu: determine the path for the route)
 
 I think we have the same ideas here and the two "methods" below might actually be complementary, with the second being able to encompass the first. 
 
 Note that "Slugger" is just the best name I can come up with right now. The term "Slugifier" should only refer to instances of "SlugifierInterface" which is only concerned with the slugification of simple strings whereas here we are concerned with the slugification of **objects**.
+
+dbu says: i think they should not just build a slug, but the full path. imagine i have content and add a child content. probably i would want the path to the path of the parent content + the slug for this document. or a news entry could have a url like year/month/day/<slug>. but this depends on what type of content it is and all. having a RoutePathStrategyInterface would allow handling all kinds of scenarios. having yet another step for that elsewhere would make things really complicated imo.
 
 ### The factory method
 
@@ -132,9 +140,11 @@ I like this method because it is explicit and simple.
 
 One disadvantage is that this implementation does not allow "chaining" of multiple sluggers/filters/transformers.
 
+dbu says: well we do have multiple document to route-path transformers here. they are just explicitly mapped by class (we should use instanceof when handling this, to also allow interfaces and base classes)
+
 ### The handler method
 
-This is the method that @dbu has suggested in the pull request. I think that I understand what he is talking about, so will try and explain what I understand with my own terminology, but @dbu can feel free to change or replace this section :)
+This is the method that @dbu has suggested in the pull request. I think that I understand what he is talking about, so will try and explain what I understand with my own terminology, but @dbu can feel free to change or replace this section :) - dbu says: thanks, i agree. cleaned up the examples a bit to make them more straightforward.
 
 So the idea here is that there that for each document persisted an AutoRouteManager will iterate over all registered "handlers" and ask each if they "support" the document being persisted.
 
@@ -153,15 +163,14 @@ class MethodNameHandler implements AutoRoute..Handler
 
     public function supports($object)
     {
-        if ($object instanceof SluggableByMethodNameInterface) {
+        if ($object instanceof SluggableInterface) {
             return true;
         }
     }
 
-    public function getSlug(SluggableByMethodNameInterface $object)
+    public function getSlug(SluggableInterface $object)
     {
-        $methodName = $object->getSluggableMethodName();
-        return $this->slugifier->slugify->$methodName();
+        return $this->slugifier->slugify($object->getSluggableName());
     }
 }
 
@@ -184,19 +193,22 @@ class MethodNameHandler implements AutoRoute..Handler
 
     public function supports($object)
     {
+        // dbu: maybe this should instead cycle the map and check with instanceof to handle doctrine proxies or extending classes (that will still have the method of the base class)
         if (isset($this->config[get_class($object)])) {
             return true;
+        }
     }
 
     public function getSlug($object)
     {
         $config = $this->config[get_class($object)];
         $methodName = $config['method_name'];
-        return $this->slugifier->slugify->$methodName();
+        return $this->slugifier->slugify($object->$methodName());
     }
 }
 
 // 3. or wrapping the factory method
+// dbu: i don't really understand this one, it seems a more complicated variant of 1
 
 class FactoryHandler implements AutoRoute...Handler
 {
@@ -226,7 +238,8 @@ If the handler supports the given object it will return the slug to the handler.
 
  * This is actually a level above the "Factory method" and could encompass it.
  * It would allow users to override the filter used for a given object, but they would need to specify a priority.
- * @dbu How would chaining work?
+ * @dbu How would chaining work? => see for example how the ChainRouter uses its chained routers to generate a route: https://github.com/symfony-cmf/Routing/blob/master/ChainRouter.php#L197
+
 
 ### Which to use?
 
@@ -243,6 +256,9 @@ interface AutoRouteSluggableFromMetadataUsingFactory
 
 If given a choice I would use the "factory method", in my opinion it is equal in flexibility to the "handler method" if the user is willing to define their own strategies.
 
+dbu: the main drawback of the factory method is that a bundle can not automatically "just work" by providing the handlers as services. you need a central configuration that lists all (base)classes or interfaces that should be handled. which was what you wanted to avoid when you had the metadata mapping scenario. but apart from that it is indeed simpler.
+anything forcing interfaces on the documents is a no-go imo. allowing interfaces is ok, but things should work with third party documents that can not be made to have such an interface.
+
 ## Existing path resolution
 
 The route handlers will provide the slug, but what if a node at the propsed path already exists?
@@ -254,6 +270,7 @@ After we have assertained the slug from the handler the AutoRouteManager will ch
   $basePath = '/this/is/an/example/'; // that already exists in the database
 
   $existingPathResolverStrategy = new NumberResolver;
+  // wonder if we would need something here to avoid endless loops - but then that would be a broken strategy.
   while (true) {
     $path = $basePath.$slug;
     if (false === $this->pathExists($path)) {
