@@ -132,7 +132,7 @@ I like this method because it is explicit, and without knowing exactly how the "
 
 One disadvantage is that this implementation does not allow "chaining" of multiple sluggers.
 
-### The filter method
+### The handler method
 
 This is the method that @dbu has suggested in the pull request. I think that I understand what he is talking about, so will try and explain what I understand with my own terminology, but @dbu can feel free to change or replace this section :)
 
@@ -196,7 +196,7 @@ class MethodNameHandler implements AutoRoute..Handler
     }
 }
 
-// 3. or using the factory method
+// 3. or wrapping the factory method
 
 class FactoryHandler implements AutoRoute...Handler
 {
@@ -213,6 +213,7 @@ class FactoryHandler implements AutoRoute...Handler
     {
         list($strategyAlias, $options) = $object->getAutoRouteStrategy();
         $strategyClass = // .. get strategy class from alias map
+                         // pretend that this strategy is the "methodName" strategy
         $strategy = new $strategyClass($object, $options);
         return $strategy->getSlug();
     }
@@ -225,10 +226,15 @@ If the handler supports the given object it will return the slug to the handler.
 
  * This is actually a level above the "Factory method" and could encompass it.
  * It would allow users to override the filter used for a given object, but they would need to specify a priority.
+ * @dbu How would chaining work?
 
- * How would chaining work?
+### Which to use?
 
-### Existing path resolution
+I don't think that the two methods are equal, the second method could indeed encompass the first, but then the first would define lots of strategies. Strategies at the level of the "factory method" are more or less equal to "Handlers" at the level of the "handler method".
+
+Hmm ...
+
+## Existing path resolution
 
 The route handlers will provide the slug, but what if a node at the propsed path already exists?
 
