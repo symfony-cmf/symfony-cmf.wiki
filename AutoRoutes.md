@@ -8,7 +8,7 @@ When I started writing the `AutoRoute` functionality I wanted to make the integr
 
 As far as I know this is the first time annotations would be used within the CMF, so it seemed odd to do this just for the AutoRoute functionality, however, I thought if we could implement Annotations (or more generally Mapping) for the existing routing stuff, then I would feel less bad about creating annotations/mapping for one feature.
 
-Another interesting thing thing that has surfaced is the question of "how to generate the slugs?". I think there are three ideas on how to do this, and I think that we are almost in accord on which to use, but the architecture is still an open question.
+Another interesting thing that has surfaced is the question of "how to generate the slugs?". I think there are three ideas on how to do this, and I think that we are almost in accord on which to use, but the architecture is still an open question.
 
 The aim of this page is to help decide which way we should go forward in terms of mapping, and what to offer some propositions for the slug generation architecture.
 
@@ -95,7 +95,7 @@ Values mapped in the "traditional" (DI config) way would override values here. T
 
 ## Slugging
 
-I think we have the same ideas here and the two "methods" below are actually complementary, with the second being able to encompass the first.
+I think we have the same ideas here and the two "methods" below might actually be complementary, with the second being able to encompass the first. 
 
 Note that "Slugger" is just the best name I can come up with right now. The term "Slugifier" should only refer to instances of "SlugifierInterface" which is only concerned with the slugification of simple strings whereas here we are concerned with the slugification of **objects**.
 
@@ -128,9 +128,9 @@ class MethodSlugger extends SluggerInterface
 }
 ````
 
-I like this method because it is explicit, and without knowing exactly how the "Enhancer Method" configuration works, it also keeps the configuration in one place.
+I like this method because it is explicit and simple.
 
-One disadvantage is that this implementation does not allow "chaining" of multiple sluggers.
+One disadvantage is that this implementation does not allow "chaining" of multiple sluggers/filters/transformers.
 
 ### The handler method
 
@@ -138,7 +138,7 @@ This is the method that @dbu has suggested in the pull request. I think that I u
 
 So the idea here is that there that for each document persisted an AutoRouteManager will iterate over all registered "handlers" and ask each if they "support" the document being persisted.
 
-An example handlers which determine the slug based on a given method name for the given object.
+Below are some example handlers which determine the slug based on a given method name for the given object:
 
 ````php
 
@@ -241,7 +241,7 @@ interface AutoRouteSluggableByFooBarInterface
 interface AutoRouteSluggableFromMetadataUsingFactory
 ````
 
-If given a choice I would use the "factory method".
+If given a choice I would use the "factory method", in my opinion it is equal in flexibility to the "handler method" if the user is willing to define their own strategies.
 
 ## Existing path resolution
 
