@@ -16,7 +16,7 @@ For simplicity I will assume that AutoRoutes are integrated into `RoutingExtraBu
 
 Also when I refer to Annotations I mean "Mapping" and you can replace "Annotation" with XML, YAML, PHP mapping etc.
 
-## Configuration
+## Auto Route Configuration
 
 ### The "traditional" way
 
