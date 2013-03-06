@@ -20,6 +20,8 @@ Also when I refer to Annotations I mean "Mapping" and you can replace "Annotatio
 
 ### The "traditional" way
 
+The dynamic router maps controlls to classes (or classes to controllers) in the DI configuration (e.g. `config.yml`). I propose here that we add `auto_route` as another node under the root node:
+
 ````yaml
 symfony_cmf_routing_extra:
     route_basepath: /cms/routes
@@ -38,7 +40,7 @@ symfony_cmf_routing_extra:
                base_path: /foo/bar # overwrite symfony_cmf_routing_extra>route_basepath
 ````
 
-So we configure the auto route functionality in exactly the same way as we configure the dynamic router. I like this method because it fits in exactly and should be uncontroversial.
+So we configure the auto route functionality in exactly the same way as we configure the dynamic router. I like this method because it follows the rule of least suprise.
 
 ### The annotation way
 
@@ -55,29 +57,36 @@ This is an example from the current unit test document for the AutoRoute PR on R
  * )
  */
 class Post
-{
-    /**
-     * @PHPCR\Id()
-     */
-    public $path;
-
-    /**
-     * @PHPCR\Referrers(filter="routeContent")
-     */
-    public $routes;
-
-    /**
-     * @PHPCR\String()
-     */
-    public $title;
-}
 ````
 
-So this does the same thing as the previous YAML configuration, except:
+So this does the same thing as the previous YAML `config.yml` configuration, except:
 
  * Configuration is FIXED to the class, i.e. it can only be changed by extending the class. I like this because it means you can design things so that they will "just work".
  * When using annotations (as opposed to YAML/XML) for mapping, it is simply VERY QUICK :)
 
+I like this method too, however, I don't like it if it doesn't work in the same way as the existing stuff.
+
+
 ### Which to use?
 
-Personally I think that if we use annotations for AutoRoute we should
+Personally I think that if we use annotations for AutoRoute we should allow the use of Annotations also for `RoutingExtraBundle` in general as described below in "Annotations for all". But, I think initially we can **forget all about annotations** and simply do it the "traditional" way with the possiblity of adding annotations at a later date, for everything.
+
+### Annotations for all
+
+At some later date I think this would be cool...
+
+````php
+/**
+ * @PHPCR\Document(
+ *      referenceable=true
+ * )
+ *
+ * @CMFRouting\AutoRoute(
+ *     basePath="/test/routing",
+ * @CMFRouting\Controller("symfony_cmf_blog.blog_controller:viewPostAction")
+ * @CMFRouting\Template("ThisTemplate.html.twig")
+ */
+class Post
+````
+
+Values mapped in the "traditional" (DI config) way would override values here.
