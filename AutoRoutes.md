@@ -64,12 +64,12 @@ So this does the same thing as the previous YAML `config.yml` configuration, exc
  * Configuration is FIXED to the class, i.e. it can only be changed by extending the class. I like this because it means you can design things so that they will "just work".
  * When using annotations (as opposed to YAML/XML) for mapping, it is simply VERY QUICK :)
 
-I like this method too, however, I don't like it if it doesn't work in the same way as the existing stuff.
+I like this method too, however, I don't like it if it doesn't work in the same way as the existing stuff. This is what currently happens in the AutoRoute PR.
 
 
 ### Which to use?
 
-Personally I think that if we use annotations for AutoRoute we should allow the use of Annotations also for `RoutingExtraBundle` in general as described below in "Annotations for all". But, I think initially we can **forget all about annotations** and simply do it the "traditional" way with the possiblity of adding annotations at a later date, for everything.
+Personally I think that if we use annotations for AutoRoute we should allow the use of Annotations also for `RoutingExtraBundle` in general (e.g. for the dynamic router class mappings) as described below in "Annotations for all". But, I think initially we can **forget all about annotations** and simply do it the "traditional" way with the possiblity of adding annotations at a later date, for everything.
 
 ### Annotations for all
 
@@ -90,3 +90,66 @@ class Post
 ````
 
 Values mapped in the "traditional" (DI config) way would override values here.
+
+## Slugging
+
+I think we are in accord that we should be talking about "slug builders". A "slug builder" is a class that accepts and object and some configuration and returns a `slugified-object-title` for use in routing.
+
+I think also think that any of the methods below will use the newly merged `symfony-cmf/CoreBundle:Slugifier/SlugifierInterface` to do the actual work of converting a string into a slugified string, but this is optional as it would be injected as a service.
+
+Note that "Slugger" is just the best name I can come up with right now. The term "Slugifier" should only refer to instances of "SlugifierInterface" which is only concerned with the slugification of simple strings whereas here we are concerned with the slugification of **objects**.
+
+### The enhancer method
+
+This is @dbu s space :) I'm not too familiar with the pattern he is proposing, but I think it is based on the pattern used for the existing RouteEnhancer design, which I think a "filter" pattern no?
+
+````yaml
+
+# how is this configured?
+
+````
+
+````php
+class ObjectSlugger implements SluggerInterface
+{
+    public function supports($object, $params)
+    {
+    } 
+
+    public function slugThatObject($object, $params)
+    {
+    }
+}
+
+### The factory method
+
+I propose a factory design. The user specifies which "strategy" they would like to use in the mapping and they can also pass options to the strategy class.
+
+````yaml
+symfony_cmf_routing_extra_bundle:
+    auto_route:
+        ...
+        auto_routes_by_class:
+            Symfony\Cmf\Bundle\BlogBundle\Document\Post: 
+                slugger: method_slugger
+                options:
+                    method: getTitle
+````
+
+So here `method_slugger` is an alias for a DIC service:
+
+````php
+class MethodSlugger extends SluggerInterface
+{
+     public function slugThatObject($object, $options)
+     {
+        $method = $options['method'];
+        // .. generate a slugified string
+        return $profit;
+     }
+}
+````
+
+I like this method because it is explicit, and without knowing exactly how the "Enhancer Method" configuration works, it also keeps the configuration in one place.
+
+One disadvantage is that this implementation does not allow "chaining" of multiple sluggers.
