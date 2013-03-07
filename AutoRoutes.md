@@ -259,6 +259,8 @@ If given a choice I would use the "factory method", in my opinion it is equal in
 dbu: the main drawback of the factory method is that a bundle can not automatically "just work" by providing the handlers as services. you need a central configuration that lists all (base)classes or interfaces that should be handled. which was what you wanted to avoid when you had the metadata mapping scenario. but apart from that it is indeed simpler.
 anything forcing interfaces on the documents is a no-go imo. allowing interfaces is ok, but things should work with third party documents that can not be made to have such an interface.
 
+dan: well, you are correct, the bundle wouldn't "just work" because of the central configuration - **but** - nor does the existing dynamic router stuff. Here I have intentionally reused the same configuration method as the dynamic router, as that is following "The Rule of Least Suprise" and it fits more neatly into the paradigm of the `RoutingExtraBundle`. Also it doesn't need an interface (not sure if you are implying that it would). With regards to making things "just work" I would see this as a future **addition** which would make everything "mappable/annotationable" like you say, maybe as an "AnnotationBundle" (or ... why not make `RoutingExtraBundle` into `RoutingBundle` and then `RoutingExtraBundle` could have all the annotation stuff, the auto routing, and well, just "Extra" stuff really, after all "RoutingBundle" doesn't exist, does it?)
+
 ## Existing path resolution
 
 The route handlers will provide the slug, but what if a node at the propsed path already exists?
