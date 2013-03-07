@@ -99,6 +99,8 @@ Values mapped in the "traditional" (DI config) way would override values here. T
 
 David says: I agree that annotations make sense for project specific code that is not intended to be shared and customized. The implementation of the annotations should not store the data in the database, but use RouteEnhancer services that read the metadata of the documents found in the route parameters, so that a metadata change is picked up immediately. And as the current PR already does, using a Metadata library that makes it easy to have XML and YML mappings too.
 
+Dan says: Re. not storing stuff in the DB - absolutely, that makes perfect sense.
+ 
 ## Slugging (dbu: determine the path for the route)
 
 I think we have the same ideas here and the two "methods" below might actually be complementary, with the second being able to encompass the first. 
@@ -106,6 +108,8 @@ I think we have the same ideas here and the two "methods" below might actually b
 Note that "Slugger" is just the best name I can come up with right now. The term "Slugifier" should only refer to instances of "SlugifierInterface" which is only concerned with the slugification of simple strings whereas here we are concerned with the slugification of **objects**.
 
 dbu says: i think they should not just build a slug, but the full path. imagine i have content and add a child content. probably i would want the path to the path of the parent content + the slug for this document. or a news entry could have a url like year/month/day/<slug>. but this depends on what type of content it is and all. having a RoutePathStrategyInterface would allow handling all kinds of scenarios. having yet another step for that elsewhere would make things really complicated imo.
+
+dan says: Yeah, that sounds good :) So f.e. you could have a route path strategy that which enables the content object to provide parent routes (e.g. function getParentRoutes() { return $this->blog->getRoutes() }) or something similar.
 
 ### The factory method
 
