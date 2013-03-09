@@ -121,11 +121,11 @@ symfony_cmf_routing_extra_bundle:
         ...
         auto_routes_by_class:
             Symfony\Cmf\Bundle\BlogBundle\Document\Post: 
-                path_strategy: 
-                    name: object_method
+                suffix_strategy: 
+                    name: from_object_method
                     options:
                         method: getTitle
-                parent_strategy:
+                prefix_strategy:
                     name: specified
                     options:
                         path: /home/daniel/foobar
