@@ -121,9 +121,16 @@ symfony_cmf_routing_extra_bundle:
         ...
         auto_routes_by_class:
             Symfony\Cmf\Bundle\BlogBundle\Document\Post: 
-                slugger: method_slugger
-                options:
-                    method: getTitle
+                path_strategy: 
+                    name: object_method
+                    options:
+                        method: getTitle
+                parent_strategy:
+                    name: specified
+                    options:
+                        path: /home/daniel/foobar
+                        auto_create: true
+                     
 ````
 
 So here `method_slugger` is an alias for a DIC service:
