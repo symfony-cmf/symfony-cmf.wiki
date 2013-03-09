@@ -294,3 +294,38 @@ After we have assertained the slug from the handler the AutoRouteManager will ch
 
   $dm->persist($document);
 ````
+
+## More
+
+### Factory chain method
+
+````yaml
+symfony_cmf_routing_auto_route:
+    auto_routes:
+
+        # e.g. /cms/auto-route/blog/my-blogs-title
+        Symfony\Cmf\Bundle\RoutingAutoRouteBundle\Tests\Functional\app\Document\Blog:
+            - finder: specified
+              options:
+                  path: /cms/auto-route/blog
+
+            - builder: slugify_object_method
+                  method: getTitle
+                      slugger: symfony_cmf_routing_auto_route.default_slugger
+
+        # e.g. /cms/auto-route/blog/my-blogs-title/2013-04-09/my-post-title
+        Symfony\Cmf\Bundle\RoutingAutoRouteBundle\Tests\Functional\app\Document\Post:
+            - finder: from_object_method, 
+              options: 
+                  from_method: getBlogRoute
+
+            - builder: date
+              options:
+                  format: yyyy-mm-dd
+                  from_method: getPublishedAt
+
+            - builder: slugify_object_method
+                  options:
+                      from_method: getTitle
+                      slugger: symfony_cmf_routing_auto_route.default_slugger
+````
