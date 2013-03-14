@@ -1,4 +1,4 @@
-# End of February
+# End of March
 
 Have at least BETA versions of the repositories around PHPCR.
 
@@ -9,12 +9,12 @@ Have at least BETA versions of the repositories around PHPCR.
 
 ## PHPCR-Utils
 
-[Milestone 1.0](https://github.com/phpcr/phpcr-utils/issues?milestone=1), big tasks are [CND Parser](https://github.com/phpcr/phpcr-utils/pull/31) and [SQL2 parser cleanups](https://github.com/phpcr/phpcr-utils/issues)
+[Milestone 1.0](https://github.com/phpcr/phpcr-utils/issues?milestone=1), big tasks are [CND Parser](https://github.com/phpcr/phpcr-utils/pull/31) and [fixing operator precedence in the SQL2 parser](https://github.com/phpcr/phpcr-utils/issues/12)
 
 Plus:
 * Regenerate doc at http://phpcr.github.com/
 
-# Mid of March
+# Mid of April
 
 Have a release candidate version of phpcr-utils. PHPCR can not be stable until JCR 2.1 is released, which might be a while yet.
 Have beta releases of jackalope.
@@ -38,7 +38,7 @@ Plus:
 Plus:
 * Fetch depth could be nice, but it can be added without any BC break later. https://github.com/jackalope/jackalope-doctrine-dbal/issues/52
 
-# Mid of April
+# Mid of May
 
 Have a release candidate of phpcr-odm
 
@@ -56,6 +56,6 @@ Plus:
 * version+referrers bug http://www.doctrine-project.org/jira/browse/PHPCR-81
 * Improve the documentation at http://docs.doctrine-project.org/projects/doctrine-phpcr-odm/en/latest/index.html
 
-# End of April
+# End of May
 
 Tag stable releases of all CMF bundles that are advanced enough. I guess with whatever feature sets they have at the time. We should focus on making existing things work over adding new things for the month of April.
