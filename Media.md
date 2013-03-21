@@ -21,6 +21,9 @@ It can also provide adapters for:
 
 Use interfaces to define functionality and allow handlers to process the functionality depending on the interfaces, also rendering can use the interfaces (example: display a thumbnail or a placeholder in an admin list).
 
+We should either refactor parts out of SonataMediaBundle or at the very least make sure to name methods the same as it does, wherever we do the same things:
+https://github.com/sonata-project/SonataMediaBundle/tree/master/Model
+
 Fields with the * are required to have a non-empty content, others may be empty strings resp. null.
 
 ### Interfaces
