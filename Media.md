@@ -21,15 +21,17 @@ It can also provide adapters for:
 
 Use interfaces to define functionality and allow handlers to process the functionality depending on the interfaces, also rendering can use the interfaces (example: display a thumbnail or a placeholder in an admin list).
 
+Fields with the * are required to have a non-empty content, others may be empty strings resp. null.
+
 ### Interfaces
 
 The base is a MediaInterface, it contains:
-* id (or uuid): (required) to identify the media
-* name: used as internal reference for the user, can be the filename
+* id* (or uuid): (required) to identify the media
+* name*: used as internal reference for the user, can be the filename
 * description or legend or caption
 * getImage: an image could just do the same as when requesting binary content, but the embedded video would provide their preview then
 * hasImage: see if there is an image
-* metadata: additional information stored in an array
+* metadata: additional information stored in a hashmap (key-value array)
 * copyright
 * author
 * created
