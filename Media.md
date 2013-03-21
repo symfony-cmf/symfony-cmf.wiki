@@ -37,32 +37,25 @@ The base is a MediaInterface, it contains:
 * created
 * updated
 
-BinaryInterface
-* binary content
-
-FileSystemInterface
-* path
-
 FileInterface
 * size
 * mime type
 * extension
 
-ImageInterface
-* width (optional)
-* height (optional)
+BinaryInterface extends FileInterface
+* binaryContent a php stream of media data
 
-We don't track that at the moment and we don't always need it. It will need additional effort when handling file upload. On the other hand, always determining it when we want to display it would be a performance killer.
+FileSystemInterface extends FileInterface
+* path a filesystem path to the media data file
+
+ImageInterface extends FileInterface (impl must extend either binary or filesystem i.)
+* width 0 for unknown
+* height 0 for unknown
 
 PlayableInterface
 * duration
 
-PublishWorkflowInterface
-* enabled
-
-This interface exists already in the corebundle. Implementing it makes sense.
-
-...
+* NOTE: model classes *may* implement PublishWorkflowInterface from core. The default models provided in this bundle *must* implement it.
 
 ### Base class(es)
 
