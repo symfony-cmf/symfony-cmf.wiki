@@ -4,7 +4,7 @@ This is a page for discussing a new SymfonyCmfMediaBundle, see https://groups.go
 
 ## Functional
 
-**Goal:** storing and editing (=uploading) any media (images, binary documents 
+**Goal:** storing and editing (=uploading and/or metadata) any media (images, binary documents 
 like pdf, embedded movies, uploaded movies, mp3s, whatever) and provide a generic base of common
 interfaces and models that allow the user to build media management solutions for a CMS.
 
