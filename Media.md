@@ -84,3 +84,4 @@ The difference between embedded content and a path should be managed. The Binary
 ## Questions (& Answers)
 
 * What will getImage return? And how will media implementing the FileSystemInterface and BinaryInterface convert to the output?
+* Should `MediaInterface::getImage` be `MediaInterface::getThumbnail`? (dantleech)
