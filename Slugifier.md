@@ -2,7 +2,16 @@ Slugifier implementations
 =========================
 
  * **cocur/slugify**: https://github.com/cocur/slugify/blob/master/src/Cocur/Slugify/Slugify.php
+   * Signature: `public function slugify($string, $separator = '-')`
+   * Always returns a string
+   * No special handling of special strings
+   * Doesn't throw Exceptions
  * **bergie/midgardmvh_helper_urlize**: https://github.com/bergie/midgardmvc_helper_urlize
+   * Signature: `public static function string($string, $replacer = '_')`
+   * On empty string returns "n-a"
+   * No exceptions
  * **gedmo/doctrine-extensions**: https://github.com/l3pp4rd/DoctrineExtensions/blob/master/lib/Gedmo/Sluggable/Util/Urlizer.php
+   * Signature: `public static function urlize($text, $separator = '-')`
+   * Always returns a string, no special handling of empty strings
  * **aferrandini/urlizer**: https://github.com/aferrandini/urlizer
  * **kervinbrun/slug.php**: https://github.com/kevinlebrun/slug.php/blob/master/lib/Slug/Slugifier.php
