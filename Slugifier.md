@@ -16,3 +16,6 @@ Slugifier implementations
  * **aferrandini/urlizer**: https://github.com/aferrandini/urlizer
    * Same code as doctrine-extensions.
  * **kervinbrun/slug.php**: https://github.com/kevinlebrun/slug.php/blob/master/lib/Slug/Slugifier.php
+   * Signature: `public function slugify($string)`
+   * No special handling of empty strings
+   * Always returns a string.
