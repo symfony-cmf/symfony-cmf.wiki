@@ -14,4 +14,5 @@ Slugifier implementations
    * Signature: `public static function urlize($text, $separator = '-')`
    * Always returns a string, no special handling of empty strings
  * **aferrandini/urlizer**: https://github.com/aferrandini/urlizer
+   * Same code as doctrine-extensions.
  * **kervinbrun/slug.php**: https://github.com/kevinlebrun/slug.php/blob/master/lib/Slug/Slugifier.php
