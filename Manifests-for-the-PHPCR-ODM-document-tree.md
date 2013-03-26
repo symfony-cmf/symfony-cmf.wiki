@@ -9,31 +9,27 @@ So some of the things this should achieve:
 
  - Enable automatic creation of child documents.
     - When we perist a "site", any concrete element which declares it as a parent should be created.
-    - These documents can be templated in the configuration.
+     - These documents can be templated in the configuration.
     - The initial documents would be trigerred by the persistance of the root document "/" (if possible)
 
  - Enable automatic creation of arbitary related documents.
     - When we persist an "article" a corresponding "route" should be created
-        - Multiple documents can be created and they can reference each other. So we can create chains
-          of documents (e.g. a complicated URL schema).
+        - Multiple documents can be created and they can reference each other. So we can create chains of documents (e.g. a complicated URL schema).
         - i.e. this could replace RoutingAutoBundle.
     - When we persist a "site" we automatically create a user document.
 
  - Enable automatic positioning of documents.
     - Save a document and its parent can be set automatically.
 
- - Enable the entire PHPCR document tree to be syncronized with the current configuration via
-   a command.
+ - Enable the entire PHPCR document tree to be syncronized with the current configuration via a command.
 
  - Allow prototype documents to "extend" existing documents.
-   - By "extend" I mean copy the properties of. So we could declare that an Article should automatically
-     be placed in "Site B" (when it is created) which is a clone of the article defined in "Site A".
+   - By "extend" I mean copy the properties of. So we could declare that an Article should automatically be placed in "Site B" (when it is created) which is a clone of the article defined in "Site A".
 
 I would also like this to:
 
  - Allow these "manifests" to be created within the database itself, for example:
-    - Users / admins could for example create a site template, which could subsequently be used in a signup 
-      process to create the actual site.
+    - Users / admins could for example create a site template, which could subsequently be used in a signup process to create the actual site.
     - Users could then update the manifest and push the changes out to all or specified sites.
     - Such manitifests could be exported / imported / shared.
 
@@ -158,12 +154,18 @@ So this would create a structure like:
 
     /
       /sites (concrete)
-          /site.com (abstract)
-              /articles (concrete)
-                  /article-1 (concrete)
+          /site-x.com (abstract)
+              /blogs (concrete)
+                  /blog-x (abstract)
+                      /posts (concrete)
+                          /post-x (abstract)
               /routes (concrete)
                   /blog-title (automatic from Blog)
                       /2012-12-12/ (automatic from Post)
-                          /article-1-title (automatic from Post)
-                          /article-2-title (automatic from Post)
+                          /post-x-title (automatic from Post)
               /medias (concrete)
+
+So when a "site" is persisted it will assume the role of "site-x.com", the concrete children will be created
+automatically, when a blog is persisted it will assume the role of "blog-x" etc.
+
+Also the automatic documents will be created or updated in accordance with their targets.
