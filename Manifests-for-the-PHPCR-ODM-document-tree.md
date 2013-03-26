@@ -40,9 +40,7 @@ I would also like this to:
 Example manifest
 ----------------
 
-This is just ideas - at the moment it is inconsistent and wrong, but the important thing to note is that
-this is a list of "entities" which perform different actions and reference one another. Its just to form
-a general idea of how this could work.
+This is just ideas - at the moment it is inconsistent and it doesn't work. But I think you can appreciate the general idea.
 
     ##############
     # Base folders
@@ -155,3 +153,17 @@ a general idea of how this could work.
         name:
             provider: method
             name: getTitle
+
+So this would create a structure like:
+
+    /
+      /sites (concrete)
+          /site.com (abstract)
+              /articles (concrete)
+                  /article-1 (concrete)
+              /routes (concrete)
+                  /blog-title (automatic from Blog)
+                      /2012-12-12/ (automatic from Post)
+                          /article-1-title (automatic from Post)
+                          /article-2-title (automatic from Post)
+              /medias (concrete)
