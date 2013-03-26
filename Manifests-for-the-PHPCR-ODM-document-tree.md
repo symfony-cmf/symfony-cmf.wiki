@@ -1,6 +1,3 @@
-Manifests for the PHPCR-ODM document tree
-=========================================
-
 The basic idea is to find out if we can apply something like the concept of puppet manifests to
 the PHPCR-ODM document tree.
 
