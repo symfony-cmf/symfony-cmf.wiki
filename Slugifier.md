@@ -19,3 +19,8 @@ Slugifier implementations
    * Signature: `public function slugify($string)`
    * No special handling of empty strings
    * Always returns a string.
+ * **jbroadway/urlify**: https://github.com/jbroadway/urlify
+   * Signature: `public static function filter($text, $length = 60, $language = "")`
+   * Always returns a string
+   * No special handling of empty strings
+   * No exceptions
