@@ -24,3 +24,8 @@ Slugifier implementations
    * Always returns a string
    * No special handling of empty strings
    * No exceptions
+ * **fpn/tag-bundle**: https://github.com/FabienPennequin/FPNTagBundle/tree/master/Util
+   * Signature: `public function slugify($name)`
+   * Always returns a string
+   * No special handling of empty strings
+   * No exceptions
