@@ -5,14 +5,14 @@ Have at least BETA versions of the repositories around PHPCR.
 ## PHPCR
 * cleanup PropertyType::convertType https://github.com/phpcr/phpcr/issues/33
 * decide on open minor issues: https://github.com/phpcr/phpcr/issues
-* Regenerate doc at http://phpcr.github.com/
+* (/) DONE: Regenerate doc at http://phpcr.github.com/
 
 ## PHPCR-Utils
 
-[Milestone 1.0](https://github.com/phpcr/phpcr-utils/issues?milestone=1), big tasks are [CND Parser](https://github.com/phpcr/phpcr-utils/pull/31) and [fixing operator precedence in the SQL2 parser](https://github.com/phpcr/phpcr-utils/issues/12)
+[Milestone 1.0](https://github.com/phpcr/phpcr-utils/issues?milestone=1), big tasks are [CND Parser](https://github.com/phpcr/phpcr-utils/pull/31) (/) DONE and [fixing operator precedence in the SQL2 parser](https://github.com/phpcr/phpcr-utils/issues/12) (X) TODO
 
 Plus:
-* Regenerate doc at http://phpcr.github.com/
+* (/) DONE: Regenerate doc at http://phpcr.github.com/
 
 # Mid of April
 
