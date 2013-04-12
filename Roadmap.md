@@ -25,14 +25,13 @@ Some time before release, we have to do a feature freeze and focus on making the
 ## Phase 4: Later (nice to haves)
 
 * Jackalope
-  * integrate Jackalope with Solr/ElasticSearch
-  * metadata/node cache
+  * [indexing into ES/Solr](https://github.com/jackalope/jackalope-doctrine-dbal/issues/14)
+  * move Doctrine DBAL metadata/node cache to Jackalope (potentially add a query cache)
 * Jackalope-Doctrine-DBAL
-  * basic full text search (just LIKE '%foo%' or custom inverted index)
+  * <strike>basic full text search (just LIKE '%foo%' or custom inverted index)</strike>
+  * versioning
 * Jackalope-Jackrabbit
     * Complete PHPCR API tests
-    * Hunt bugs
-    * Fix whatever remains in the issues
 * Jackalope-CouchDB, [Jackalope-MongoDB](https://github.com/chirimoya/jackalope)
 * generic PHPCR UI app
 * multi domain: same content in different looks. (the menu and navigation bundles are built with this in mind)
