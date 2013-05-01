@@ -4,6 +4,26 @@
 
 ## CMF Bundles
 
+### Bundles for 1.0
+
+* **FC**: Considered to be **feature complete**
+* **BE**: All bugs and enhancements constidered to be fixed and done
+* **UT**: Unit tests considered complete - each class has its own unit test
+* **IT**: Integration (functional) test(s) considered complete - the bundle has a web-test-case test application. That does at least simple assertions on all integrations (e.g. test sonata admin, test doctrine event listeners).
+* **DC**: Docs considered complete.
+
+| Bundle          | FC | BE | IT | FT | DC | Owner        | Reviewed by
+|-----------------|----|----|----|----|----|--------------|-------------
+| RoutingBundle   |    |    |    |    |    | @dbu         |
+| MenuBundle      |    |    |    |    |    | *free*       |
+| BlockBundle     |    |    |    |    |    | *free*       |
+| MediaBundle     |    |    |    |    |    | *free*       |
+| MediaBundle     |    |    |    |    |    | *free*       |
+| CoreBundle      |    |    |    |    |    | *free*       |
+| SimpleCmsBundle |    |    |    |    |    | *free*       |
+
+### Abstract goals
+
 <table>
 <tr><th>Prio</th><th>Topic</th><th>Status</th><th>Lead</th><th>Devs</th><th>Notes</th></tr>
 <tr><td>MUST</td><td>Frontend Editing</td><td>Ready to use</td><td>dbu, adou600</td><td></td><td>Main issue now us adding "collection" support to enable creating new content. There is a <a href="https://github.com/symfony-cmf/symfony-cmf-website/pull/9">PR open</a> to add this into the CMF website.</td></tr>
