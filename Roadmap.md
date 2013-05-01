@@ -8,19 +8,20 @@
 
 * **FC**: Considered to be **feature complete**
 * **BE**: All bugs and enhancements constidered to be fixed and done
+* **RF**: Refactoring complete
 * **UT**: Unit tests considered complete - each class has its own unit test
 * **IT**: Integration (functional) test(s) considered complete - the bundle has a web-test-case test application. That does at least simple assertions on all integrations (e.g. test sonata admin, test doctrine event listeners).
 * **DC**: Docs considered complete.
 
-| Bundle          | FC | BE | IT | FT | DC | Owner        | Reviewed by
-|-----------------|----|----|----|----|----|--------------|-------------
-| RoutingBundle   |    |    |    |    |    | @dbu         |
-| MenuBundle      |    |    |    |    |    | *free*       |
-| BlockBundle     |    |    |    |    |    | *free*       |
-| MediaBundle     |    |    |    |    |    | *free*       |
-| MediaBundle     |    |    |    |    |    | *free*       |
-| CoreBundle      |    |    |    |    |    | *free*       |
-| SimpleCmsBundle |    |    |    |    |    | *free*       |
+| Bundle          | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
+|-----------------|----|----|----|----|----|----|--------------|-------------
+| RoutingBundle   |    |    |    |    |    |    | @dbu         |
+| MenuBundle      |    |    |    |    |    |    | *free*       |
+| BlockBundle     |    |    |    |    |    |    | *free*       |
+| MediaBundle     |    |    |    |    |    |    | *free*       |
+| MediaBundle     |    |    |    |    |    |    | *free*       |
+| CoreBundle      |    |    |    |    |    |    | *free*       |
+| SimpleCmsBundle |    |    |    |    |    |    | *free*       |
 
 ### Abstract goals
 
