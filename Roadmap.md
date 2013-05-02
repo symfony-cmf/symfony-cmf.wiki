@@ -19,8 +19,8 @@
 | MenuBundle      |    |    |    |    |    |    | *free*       |
 | BlockBundle     |    |    |    |    |    |    | *free*       |
 | MediaBundle     |    |    |    |    |    |    | *free*       |
-| MediaBundle     |    |    |    |    |    |    | *free*       |
-| CoreBundle      |    |    |    |    |    |    | *free*       |
+| ContentBundle   |    |    |    |    |    |    | *free*       |
+| CoreBundle      |    |    |    |    |    |    | @lsmith77    |
 | SimpleCmsBundle |    |    |    |    |    |    | *free*       |
 
 ### Abstract goals
