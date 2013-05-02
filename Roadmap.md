@@ -7,7 +7,7 @@
 ### Bundles for 1.0
 
 * **FC**: Considered to be **feature complete**
-* **BE**: All bugs and enhancements constidered to be fixed and done
+* **BE**: All relevant bugs and enhancements considered to be fixed and done
 * **RF**: Refactoring complete
 * **UT**: Unit tests considered complete - each class has its own unit test
 * **IT**: Integration (functional) test(s) considered complete - the bundle has a web-test-case test application. That does at least simple assertions on all integrations (e.g. test sonata admin, test doctrine event listeners).
