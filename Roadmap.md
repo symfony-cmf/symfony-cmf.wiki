@@ -16,7 +16,7 @@
 | Bundle          | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |-----------------|----|----|----|----|----|----|--------------|-------------
 | RoutingBundle   | x  |    |    |    |    |    | @dbu         |
-| MenuBundle      |    |    |    |    |    |    | *free*       |
+| MenuBundle      |    |    |    |    |    |    | @dantleech   |
 | BlockBundle     |    |    |    |    |    |    | *free*       |
 | MediaBundle     |    |    |    |    |    |    | *free*       |
 | ContentBundle   |    |    |    |    |    |    | *free*       |
