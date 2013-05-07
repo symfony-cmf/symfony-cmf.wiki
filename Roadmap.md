@@ -17,7 +17,7 @@
 |-----------------|----|----|----|----|----|----|--------------|-------------
 | RoutingBundle   | x  |    |    |    |    |    | @dbu         |
 | MenuBundle      |    |    |    |    |    |    | @dantleech   |
-| BlockBundle     |    |    |    |    |    |    | *free*       |
+| BlockBundle     |    |    |    |    |    |    | @rmsint      |
 | MediaBundle     |    |    |    |    |    |    | *free*       |
 | ContentBundle   |    |    |    |    |    |    | *free*       |
 | CoreBundle      |    |    |    |    |    |    | @lsmith77    |
