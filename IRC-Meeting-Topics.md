@@ -5,3 +5,5 @@ irc meeting to be held weekly at ?? in #symfony-cmf on irc.freenode.org
 * bundle metadata (dtl)
 * what features must be included in the BlockBundle to be feature complete
 * how do we coordinate the BC break fest that is about to ensue (Document to Model namespace, phpcr-odm mapping cleanup, ...) (dbu)
+* testing (dtl)
+* menu bundle features (dtl)
