@@ -34,7 +34,7 @@ phpcr/jackalope/phpcr-odm ideally earlier
 * this is for post 1.0 and can probably be added without BC breaks
 
 *varia*
-* config symfony_cmf to cmf rename, who will do that, and when? https://github.com/symfony-cmf/symfony-cmf/issues/157
+* *dantleech* will do the config symfony_cmf to cmf rename soon https://github.com/symfony-cmf/symfony-cmf/issues/157
 
 suggestion:
 lets write the summary of what we did beforehand and just paste it in? or we could write "A week of Symfony CMF" as preparation for the meeting.
