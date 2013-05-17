@@ -1,24 +1,24 @@
 Dan 
 ---
 
-worked on removing symfony_cmf_ prefix from  bundles
-Refactored PublishWorkFlowChecker to remove request
-Submitted PR to reveal 
+* worked on removing symfony_cmf_ prefix from  bundles
+* Refactored PublishWorkFlowChecker to remove request
+* Submitted PR to reveal problem in RoutingBundle
 
 Fazy
 ----
 
-Preparing presentation for Brighton PHP on Monday
-Has implemented ROutingBundle into his project
-Wants to try and imporve the RoutingBundle docs
-Working on Workspace cloning issues, will publish
-docs when issues completed
+* Preparing presentation for Brighton PHP on Monday
+* Has implemented ROutingBundle into his project
+* Wants to try and imporve the RoutingBundle docs
+* Working on Workspace cloning issues, will publish
+  docs when issues completed
 
 Lsmith
 ------
 
-Worked on cmf_next/prev: https://github.com/symfony-cmf/CoreBundle/pull/32
-Should create a ticket for ensuring order of child nodes in DoctrinePhpcrBundle
+* Worked on cmf_next/prev: https://github.com/symfony-cmf/CoreBundle/pull/32
+* Should create a ticket for ensuring order of child nodes in DoctrinePhpcrBundle
 
 nikolaPetkanski
 ---------------
