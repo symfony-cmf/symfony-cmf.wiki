@@ -9,8 +9,8 @@ Fazy
 ----
 
 * Preparing presentation for Brighton PHP on Monday
-* Has implemented ROutingBundle into his project
-* Wants to try and imporve the RoutingBundle docs
+* Has implemented RoutingBundle into his project
+* Wants to try and improve the RoutingBundle docs
 * Working on Workspace cloning issues, will publish
   docs when issues completed
 
