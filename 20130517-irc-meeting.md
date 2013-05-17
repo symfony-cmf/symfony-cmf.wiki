@@ -1,3 +1,10 @@
+IRC transcription:
+
+    http://irclog.codelabs.nl/transcript/symfony-cmf/2013-05-17
+
+People
+======
+
 Dan 
 ---
 
