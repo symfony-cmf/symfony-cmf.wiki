@@ -27,10 +27,10 @@ Willem-Jan:
 * still needs to check if the new join tests pass with Jackrabbit https://github.com/phpcr/phpcr-api-tests/pull/102
 
 General:
-* symfony_cmf prefix removal (dantleech)
-* composer install issue with cmf-sandbox (sjopet)
-* hallo.js vs X and image upload (lsmith)
-* ODM QueryBuilder join support (and i18n) (Willem-Jan)
-* next round of release tagging (lsmith)
-* block settings feature question (rmsint)
-* eko/feedbundle zend dependencies (sjopet) -> move the dependency from require to suggest for now (sjopet)
+* symfony_cmf prefix removal (dantleech) -> we will merge ASAP once we have the 2.2.3 tag for BlockBundle
+* next round of release tagging (lsmith) -> dbu will do new tags on monday/tuesday
+* composer install issue with cmf-sandbox and assetic (sjopet) -> dbu tested it with a fresh install and it seems to be ok
+* hallo.js vs X and image upload (lsmith) -> tinymce was noted as another option, requirements are integration with create.js/SonataAdminBundle, simple text editing, image upload, discuss further on the list
+* ODM QueryBuilder join support (and i18n) (Willem-Jan) -> some initial ideas https://github.com/doctrine/phpcr-odm/pull/285/files, "->leftJoin($qb->src()->nodeType('foo'), $qb->joinCon()->children());" vs. "->joinChildren($qb->..., 'left')" vs. "->joinChildrenLeft()", no __call() use, try to follow ORM, dantleech and Willem-Jan will continue with the topic and create a WIP 
+* block settings feature question (rmsint) -> do nothing for now
+* eko/feedbundle zend dependencies (sjopet) -> its already only an optional, ie. suggest, dependency, however drupal guys are looking to reduce the feed dependencies, lsmith noticed that currently it also needs zend-servicemanager https://github.com/eko/FeedBundle/issues/20
