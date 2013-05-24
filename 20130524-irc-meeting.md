@@ -28,6 +28,7 @@ Willem-Jan:
 
 General:
 * symfony_cmf prefix removal (dantleech)
+* composer install issue with cmf-sandbox (sjopet)
 * hallo.js vs X and image upload (lsmith)
 * ODM QueryBuilder join support (and i18n) (Willem-Jan)
 * next round of release tagging (lsmith)
