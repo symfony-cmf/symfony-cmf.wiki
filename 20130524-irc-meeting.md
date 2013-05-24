@@ -1,0 +1,1 @@
+* symfony_cmf prefix removal (dtl)
