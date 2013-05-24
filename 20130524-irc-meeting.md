@@ -26,6 +26,11 @@ Willem-Jan:
 * JOIN PR for Jackalope Doctrine DBAL was merged
 * still needs to check if the new join tests pass with Jackrabbit https://github.com/phpcr/phpcr-api-tests/pull/102
 
+fazy:
+* Currently trying to get RoutingBundle to play nicely with multiple workspaces and preview/publish workflow (https://github.com/symfony-cmf/RoutingBundle/pull/97  is merged but there are follow-up comments, and I'm working on a second PR)
+* After that I'll revisit the similar changes I've made in BlockBundle, which should result in another PR along the same lines.
+* Also as per https://java.net/jira/browse/JSR_333-70?page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel&focusedCommentId=364378#action_364378 regarding the problem with node->update cascading the update operation to ALL children there is viable fix in the JCR 2.1 draft, although there are still questions about the current Jackrabbit behavior
+
 General:
 * symfony_cmf prefix removal (dantleech) -> we will merge ASAP once we have the 2.2.3 tag for BlockBundle
 * next round of release tagging (lsmith) -> dbu will do new tags on monday/tuesday
