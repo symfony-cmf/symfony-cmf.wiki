@@ -33,4 +33,4 @@ General:
 * ODM QueryBuilder join support (and i18n) (Willem-Jan)
 * next round of release tagging (lsmith)
 * block settings feature question (rmsint)
-* eko/feedbundle zend dependencies (sjopet)
+* eko/feedbundle zend dependencies (sjopet) -> move the dependency from require to suggest for now (sjopet)
