@@ -11,7 +11,7 @@
 * **RF**: Refactoring complete
 * **UT**: Unit tests considered complete - each class has its own unit test
 * **IT**: Integration (functional) test(s) considered complete - the bundle has a web-test-case test application. That does at least simple assertions on all integrations (e.g. test sonata admin, test doctrine event listeners).
-* **DC**: Docs considered complete.
+* **DC**: Docs considered complete (both introduction and bundle doc).
 
 | Bundle          | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |-----------------|----|----|----|----|----|----|--------------|-------------
@@ -22,6 +22,8 @@
 | ContentBundle   |    |    |    |    |    |    | *free*       |
 | CoreBundle      |    |    |    |    |    |    | @lsmith77    |
 | SimpleCmsBundle |    |    |    |    |    |    | *free*       |
+| Sandbox         |    |    |    |    |    |    | *free*       |
+| Standard Edition|    |    |    |    |    |    | *free*       |
 
 ### Abstract goals
 
