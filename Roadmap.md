@@ -14,7 +14,7 @@
 * **DC**: Docs considered complete (both introduction and bundle doc).
 
 | Applications    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
-|- ---------------|----|----|----|----|----|----|--------------|-------------
+|-----------------|----|----|----|----|----|----|--------------|-------------
 | Sandbox         |    |    |    |    |    |    | *free*       |
 | Standard Edition|    |    |    |    |    |    | *free*       |
 
@@ -32,6 +32,7 @@
 | DoctrinePHPCRBundle       |    |    |    |    |    |    | @dbu?        |
 
 Bundles that do not necessarily have to have a stable release:
+
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
 | CreateBundle              |    |    |    |    |    |    | @dbu?        |
