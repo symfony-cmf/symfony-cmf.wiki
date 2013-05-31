@@ -13,17 +13,30 @@
 * **IT**: Integration (functional) test(s) considered complete - the bundle has a web-test-case test application. That does at least simple assertions on all integrations (e.g. test sonata admin, test doctrine event listeners).
 * **DC**: Docs considered complete (both introduction and bundle doc).
 
-| Bundle          | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
-|-----------------|----|----|----|----|----|----|--------------|-------------
-| RoutingBundle   | x  |    |    |    |    |    | @dbu         |
-| MenuBundle      |    |    |    |    |    |    | @dantleech   |
-| BlockBundle     |    |    |    |    |    |    | @rmsint      |
-| MediaBundle     |    |    |    |    |    |    | *free*       |
-| ContentBundle   |    |    |    |    |    |    | *free*       |
-| CoreBundle      |    |    |    |    |    |    | @lsmith77    |
-| SimpleCmsBundle |    |    |    |    |    |    | *free*       |
+| Applications    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 | Sandbox         |    |    |    |    |    |    | *free*       |
 | Standard Edition|    |    |    |    |    |    | *free*       |
+
+| Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
+|---------------------------|----|----|----|----|----|----|--------------|-------------
+| RoutingBundle             | x  |    |    |    |    |    | @dbu         |
+| MenuBundle                |    |    |    |    |    |    | @dantleech   |
+| BlockBundle               |    |    |    |    |    |    | @rmsint      |
+| MediaBundle               |    |    |    |    |    |    | *free*       |
+| ContentBundle             |    |    |    |    |    |    | *free*       |
+| CoreBundle                |    |    |    |    |    |    | @lsmith77    |
+| SimpleCmsBundle           |    |    |    |    |    |    | @lsmith77    |
+| SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet?     |
+| TreeBrowserBundle         |    |    |    |    |    |    | *free*       |
+| DoctrinePHPCRBundle       |    |    |    |    |    |    | @dbu?        |
+
+Bundles that do not necessarily have to have a stable release:
+| Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
+|---------------------------|----|----|----|----|----|----|--------------|-------------
+| CreateBundle              |    |    |    |    |    |    | @dbu?        |
+| SearchBundle              |    |    |    |    |    |    | @lsmith77    |
+| RoutingAutoBundle         |    |    |    |    |    |    | @dantleech?  |
+| BlogBundle                |    |    |    |    |    |    | @dantleech?  |
 
 ### Abstract goals
 
