@@ -2,9 +2,9 @@
 
 **[[Content Repository Release 1.0]] is a plan to get PHPCR, Jackalope and PHPCR-ODM stable by end of May, a pre-condition for a stable releases of the CMF bundles.**
 
-## CMF Bundles
+## CMF Applications/Bundles
 
-### Bundles for 1.0
+### Applications/Bundles for 1.0
 
 * **FC**: Considered to be **feature complete**
 * **BE**: All relevant bugs and enhancements considered to be fixed and done
@@ -14,6 +14,7 @@
 * **DC**: Docs considered complete (both introduction and bundle doc).
 
 | Applications    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
+|- ---------------|----|----|----|----|----|----|--------------|-------------
 | Sandbox         |    |    |    |    |    |    | *free*       |
 | Standard Edition|    |    |    |    |    |    | *free*       |
 
