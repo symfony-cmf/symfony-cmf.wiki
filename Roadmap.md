@@ -16,7 +16,7 @@
 | Applications    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |-----------------|----|----|----|----|----|----|--------------|-------------
 | Sandbox         |    |    |    |    |    |    | *free*       |
-| Standard Edition|    |    |    |    |    |    | *free*       |
+| Standard Edition|    |    |    |    |    |    | @lsmith77    |
 
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
