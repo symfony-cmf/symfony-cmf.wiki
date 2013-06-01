@@ -18,6 +18,10 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-05-31
 * is in a training and not here
 * tagged releases of all cmf bundles and phpcr-odm
 * preparation work to move RoutingBundle Document to Model classes to simplify ORM support.
+* created a cmf_request_aware tag and compiler pass in CoreBundle https://github.com/symfony-cmf/CoreBundle/pull/37
+* current menu item voters got merged (forward compatbile with knp menu 2.0) https://github.com/symfony-cmf/MenuBundle/pull/49
+* http://cmf.davidbu.ch now can filter by milestone (next is fix elasticsearch issues then we can hide not matching projects and filter for things changed in the last 7 days)
+* i did not sync the PHPCR changes yet, but there definitely are some things to do. https://github.com/phpcr/phpcr/issues/65
 
 ### fazy:
 * helping new team member at Powwownow get up to speed with the CMF-related project
