@@ -16,6 +16,8 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-05-31
 
 ### dbu:
 * is in a training and not here
+* tagged releases of all cmf bundles and phpcr-odm
+* preparation work to move RoutingBundle Document to Model classes to simplify ORM support.
 
 ### fazy:
 * helping new team member at Powwownow get up to speed with the CMF-related project
