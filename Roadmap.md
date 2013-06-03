@@ -27,7 +27,7 @@
 | ContentBundle             |    |    |    |    |    |    | *free*       |
 | CoreBundle                |    |    |    |    |    |    | @lsmith77    |
 | SimpleCmsBundle           |    |    |    |    |    |    | @lsmith77    |
-| SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet?     |
+| SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet     |
 | TreeBrowserBundle         |    |    |    |    |    |    | *free*       |
 | DoctrinePHPCRBundle       |    |    |    |    |    |    | @dbu?        |
 
