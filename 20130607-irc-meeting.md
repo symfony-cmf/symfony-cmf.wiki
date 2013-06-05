@@ -1,6 +1,6 @@
 IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-06-07
 
 # Agenda:
-* review open PRs https://github.com/organizations/symfony-cmf/dashboard/pulls
+* review open PRs http://cmf.davidbu.ch
 
 # Notes:
