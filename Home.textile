@@ -10,6 +10,10 @@ h2. Roadmap
 
 We started building a [[Roadmap]] for version 1.0.
 
+h2. IRC Meetings
+
+[[IRC-Meeting-notes]]
+
 h2. Architecture
 
 The Symfony CMF is a content management framework on top of "Symfony2 PHP framework":http://symfony.com/.
