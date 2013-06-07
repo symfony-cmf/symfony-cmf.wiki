@@ -12,5 +12,7 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-06-07
   * Decoupling from Sonata Admin
   * Show all by default
   * Removal of FOSJsRouting - replace with explcitly declared edit routes
+* Sonata MediaBundle PHPCR implementation (dtl)
+  * Does this work? https://github.com/sonata-project/SonataMediaBundle/pull/343
 
 # Notes:
