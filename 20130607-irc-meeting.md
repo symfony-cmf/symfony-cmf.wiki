@@ -14,5 +14,7 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-06-07
   * Removal of FOSJsRouting - replace with explcitly declared edit routes
 * Sonata MediaBundle PHPCR implementation (dtl)
   * Does this work? https://github.com/sonata-project/SonataMediaBundle/pull/343
+* (dbu) use Model namespace in BlockBundle? but do XML mappings for sure.
+* (dbu) use sandbox as testbed for all bundles?
 
 # Notes:
