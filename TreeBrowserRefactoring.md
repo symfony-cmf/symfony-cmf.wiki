@@ -86,4 +86,16 @@ returned over AJAX.
 }
 ````
 
+For this to work we will need to have some sort of registry mapping class types to routes, e.g.
+
+````
+cmf_core:
+   route_mapping:
+       Foo/Post:
+           edit: blog_post_edit_route
+           view: blog_post_view_route
+````
+
+Or something similar. The **SonataAdminBundle** bundle would automatically update these mappings, so no configuration would be required by the user.
+
 
