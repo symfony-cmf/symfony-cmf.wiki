@@ -23,12 +23,12 @@
 | RoutingBundle             | x  |    |    |    |    |    | @dbu         |
 | MenuBundle                |    |    |    |    |    |    | @dantleech   |
 | BlockBundle               |    |    |    |    |    |    | @rmsint      |
-| MediaBundle               |    |    |    |    |    |    | *free*       |
+| MediaBundle               |    |    |    |    |    |    | @rmsint?     |
 | ContentBundle             |    |    |    |    |    |    | *free*       |
 | CoreBundle                |    |    |    |    |    |    | @lsmith77    |
 | SimpleCmsBundle           |    |    |    |    |    |    | @lsmith77    |
-| SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet     |
-| TreeBrowserBundle         |    |    |    |    |    |    | *free*       |
+| SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet      |
+| TreeBrowserBundle         |    |    |    |    |    |    | @dantleech?  |
 | DoctrinePHPCRBundle       |    |    |    |    |    |    | @dbu?        |
 
 Bundles that do not necessarily have to have a stable release:
