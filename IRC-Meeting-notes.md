@@ -1,3 +1,5 @@
+# Weekly IRC Meeting
+
 All meeting notes:
 
 * [[20130513-irc-meeting]]
@@ -5,13 +7,32 @@ All meeting notes:
 * [[20130524-irc-meeting]]
 * [[20130531-irc-meeting]]
 * [[20130607-irc-meeting]]
+* [[20130614-irc-meeting]]
 
-# Format
+* [[IRC-Meeting-Template]] - Template for notes
 
-irc meeting to be held every friday at 9 am GMT (means continental europe 10:00) in #symfony-cmf on irc.freenode.org
+## Format
 
-* decide on chair to lead discussion and protocolant
-* scrum "daily" of important things that happened this week
-* go over the notes from last meeting to see if things happened, discuss problems
-* discuss each topic of the topic list
-* retro
+IRC meeting to be held every friday at 9 am GMT (means continental
+europe 10:00) in #symfony-cmf on irc.freenode.org.
+
+An email/invitation should be sent out to the ML the day before with
+the existing agenda points.
+
+* The chair person should be rotated each week based on the rota below.
+* The previous chair should take notes
+* Scrum "daily" of important things that happened this week
+* Go over the notes from last meeting to see if things happened, discuss problems
+* Discuss each topic of the topic list
+* Retro
+
+## Chair Rota
+
+The following people have previously or have shown an interest in
+chairing the meetings, we should rotate alphabetically each week.
+
+- @dantleech
+- @dbu
+- @fazy
+- @lsmith
+- @sjopet
