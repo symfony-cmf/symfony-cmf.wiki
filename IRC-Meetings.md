@@ -1,16 +1,5 @@
 # Weekly IRC Meeting
 
-All meeting notes:
-
-* [[20130513-irc-meeting]]
-* [[20130517-irc-meeting]]
-* [[20130524-irc-meeting]]
-* [[20130531-irc-meeting]]
-* [[20130607-irc-meeting]]
-* [[20130614-irc-meeting]]
-
-* [[IRC-Meeting-Template]] - Template for notes
-
 ## Format
 
 IRC meeting to be held every friday at 9 am GMT (means continental
@@ -36,3 +25,18 @@ chairing the meetings, we should rotate alphabetically each week.
 - @fazy
 - @lsmith
 - @sjopet
+
+## Meeting notes
+
+
+
+## IRC Meeting Notes
+
+* [[IRC-Meeting-Template]] - Template for notes
+
+* [[20130513-irc-meeting]]
+* [[20130517-irc-meeting]]
+* [[20130524-irc-meeting]]
+* [[20130531-irc-meeting]]
+* [[20130607-irc-meeting]]
+* [[20130614-irc-meeting]]
