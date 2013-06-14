@@ -11,6 +11,7 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-06-14
     - Criteria should include CHANGELOG update
   - Unit / tests to be mandatory?
   - Should a doc PR be required before merging?
+- Open issues: did we decrease them compared to last week?
 
 # Notes:
 
