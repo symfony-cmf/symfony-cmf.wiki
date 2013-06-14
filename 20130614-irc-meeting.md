@@ -22,7 +22,6 @@ Excused: dantleech, lsmith
 
 ## Round up
 
-
 * dbu
     * Finished PHPCR / Jackalope cleanups
     * Reviewed Menu XML mapping PR
@@ -42,4 +41,24 @@ Excused: dantleech, lsmith
 
 ## Discussion
 
+* Updated IRC meeting doc
+  * Chair based on rota => already in place
+  * Send email/invitation day before meeting to ML => dbu will do this
+  * Template for meeting notes => lets keep each meeting notes in same structure. template is at [IRC Meeting Template]
+  * btw, no irc meeting next friday as its the RL meeting in zurich
+
+
+* PR format
+    * lets point to the (core symfony format)[http://symfony.com/doc/current/contributing/code/patches.html], it has extensive guidelines how to work with git and github. write this in (cmf docs)[https://github.com/symfony-cmf/symfony-cmf-docs/tree/master/contributing] => dbu
+    * tests must not be broken, please add tests for new features. but for a small tweak/fix of untested component, its too much asking to write the test.
+    * cleanup the README of all cmf bundles => fazy proposes standard README
+
+* Open issues: symfony-cmf went from 33 to 30 PR, that is at least the right direction
+
 ## Other topics
+
+* CMF Hackday
+    * Start a topic page what we want to discuss => fazy
+    * Swiss plug adapters? => dbu checks and sends to ML
+    * fazy and sjopet will stay in zurich on saturday. probably go to see a bit of the city...
+* CMF Logo: dantleech, any updates from fabien? would be awesome to have it for the hackday
