@@ -34,7 +34,7 @@ cmf_foo:
 
 For other configuration, see:
 
-`app/console config:dump-reference cmf_foo`
+`php app/console config:dump-reference cmf_foo`
 
 
 ## Next steps
