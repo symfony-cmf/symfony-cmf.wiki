@@ -38,6 +38,9 @@ Excused: dantleech, lsmith
     * has another internal project kicking off, hopefully with cmf components in it
     * got CMF RoutingBundle integrated into my app with preview/publish workflow
     * created https://github.com/symfony-cmf/RoutingBundle/issues/111 and will look into it again
+* rmsint
+   * worked on https://github.com/symfony-cmf/MediaBundle/pull/5 - needs more work and input. I noted several questions in the code (mainly the gaufrette adapter) on how to solve things. Will work on moving Image documents and SonataMedia integration this weekend.
+   * fixed last week mentioned SonataMedia bug with dantleech: https://github.com/sonata-project/SonataMediaBundle/pull/351.
 
 ## Discussion
 
