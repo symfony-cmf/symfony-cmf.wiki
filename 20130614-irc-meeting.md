@@ -44,7 +44,7 @@ Excused: dantleech, lsmith
 * Updated IRC meeting doc
   * Chair based on rota => already in place
   * Send email/invitation day before meeting to ML => dbu will do this
-  * Template for meeting notes => lets keep each meeting notes in same structure. template is at [IRC Meeting Template]
+  * Template for meeting notes => lets keep each meeting notes in same structure. template is at [[IRC Meeting Template]]
   * btw, no irc meeting next friday as its the RL meeting in zurich
 
 
