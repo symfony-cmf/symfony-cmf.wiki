@@ -49,7 +49,7 @@ Excused: dantleech, lsmith
 
 
 * PR format
-    * lets point to the (core symfony format)[http://symfony.com/doc/current/contributing/code/patches.html], it has extensive guidelines how to work with git and github. write this in (cmf docs)[https://github.com/symfony-cmf/symfony-cmf-docs/tree/master/contributing] => dbu
+    * lets point to the [core symfony format](http://symfony.com/doc/current/contributing/code/patches.html), it has extensive guidelines how to work with git and github. write this in [cmf docs](https://github.com/symfony-cmf/symfony-cmf-docs/tree/master/contributing) => dbu
     * tests must not be broken, please add tests for new features. but for a small tweak/fix of untested component, its too much asking to write the test.
     * cleanup the README of all cmf bundles => fazy proposes standard README
 
