@@ -1,3 +1,4 @@
+Meeting to take place at the Liip office in Zurich.
 
 # Agenda:
 
