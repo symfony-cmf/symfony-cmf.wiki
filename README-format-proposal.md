@@ -42,8 +42,8 @@ For other configuration, see:
 See the following documentation:
 
 * [FooBundle documentation](http://symfony.com/doc/master/cmf/bundles/foo/index.html) - reference for this bundle
-* [All Symfony CMF documentation](http://symfony.com/doc/master/cmf/index.html) - complete reference
-* [Symfony CMF](http://cmf.symfony.com/) - introduction, demo, support and community links
+* [All Symfony CMF documentation](http://symfony.com/doc/master/cmf/index.html) - complete Symfony CMF reference
+* [Symfony CMF Website](http://cmf.symfony.com/) - introduction, live demo, support and community links
 
 
 ## Contributing
