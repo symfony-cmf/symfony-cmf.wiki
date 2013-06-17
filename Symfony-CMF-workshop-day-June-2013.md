@@ -10,6 +10,8 @@ http://www.liip.ch/en/who/contact
 Please sign up here:
 http://www.doodle.com/wd4qmmy92bi4thym
 
+We will have a couple of EU to Swiss Power Plug adapters around.
+
 ## Accommodation
 
 There will likely be some possibility for people to stay for free with Liipers. Alternatively jere is a list of Hotel options (I think the two last ones are the most affordable options):
@@ -36,5 +38,3 @@ With shared bathroom in hall
 ### Zum guten Glück
 http://www.zumgutenglueck.ch/kontakt.php
 With shared bathroom in hall, free wifi
-
-## Topics/Agenda
