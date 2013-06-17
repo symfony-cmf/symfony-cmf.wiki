@@ -10,7 +10,7 @@ http://www.liip.ch/en/who/contact
 Please sign up here:
 http://www.doodle.com/wd4qmmy92bi4thym
 
-We will have a couple of EU to Swiss Power Plug adapters around.
+We will have a couple of EU to Swiss power plug adapters around.
 
 ## Accommodation
 
