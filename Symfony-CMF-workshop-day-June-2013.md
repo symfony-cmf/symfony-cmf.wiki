@@ -1,3 +1,7 @@
+## Topics
+
+[[20130621 hackday meeting]]
+
 ## Location
 
 We are meeting for a full day on June 21st at the Zurich Liip offices:
