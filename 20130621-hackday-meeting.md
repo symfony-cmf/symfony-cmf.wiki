@@ -6,6 +6,7 @@ Meeting to take place at the Liip office in Zurich. Practial infos: [[Symfony CM
 * Versioning and cascade issues (fazy)
 * Mixed Admin Lists in Sonata: https://github.com/sonata-project/SonataAdminBundle/pull/1396 (sjopet)
 * Release plan (dbu)
+* Real life projects (uwej711 & sveriger)
 
 # Notes:
 
