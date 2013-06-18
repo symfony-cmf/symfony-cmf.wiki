@@ -6,6 +6,8 @@ We have a dinner reservation for 14 people at 19:00 http://www.restaurantvolksha
 * Preview/publish workflow based on workspaces - update and issues (fazy)
 * Versioning and cascade issues (fazy)
 * Mixed Admin Lists in Sonata: https://github.com/sonata-project/SonataAdminBundle/pull/1396 (sjopet)
+* performance / hosting (sjopet)
+* Menu structure and crumbs path (sjopet)
 * Release plan (for 1.0, 1.1 and future) (dbu)
 * Real life projects (uwej711 & sveriger)
 
