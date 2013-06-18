@@ -1,4 +1,5 @@
 Meeting to take place at the Liip office in Zurich starting 9:00. Practial infos: [[Symfony CMF workshop day June 2013]]
+We have a dinner reservation for 14 people at 19:00 http://www.restaurantvolkshaus.ch
 
 # Agenda:
 
