@@ -1,4 +1,4 @@
-Meeting to take place at the Liip office in Zurich. Practial infos: [[Symfony CMF workshop day June 2013]]
+Meeting to take place at the Liip office in Zurich starting 9:00. Practial infos: [[Symfony CMF workshop day June 2013]]
 
 # Agenda:
 
