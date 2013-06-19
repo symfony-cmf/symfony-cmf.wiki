@@ -11,6 +11,10 @@ We have a dinner reservation for 14 people at 19:00 http://www.restaurantvolksha
 * Release plan (for 1.0, 1.1 and future) (dbu)
 * Real life projects (uwej711 & sveriger)
 
+* Standardizing and expanding metadata mapping (dtl)
+* CMF Blog? (dtl)
+* Eventual development of a community CMF-CMS?
+
 # Notes:
 
 In attendance: 
