@@ -6,6 +6,8 @@
 
 ### Applications/Bundles for 1.0
 
+For outstanding issues, see the 1.0 milestones in the github project, for an overview the [dashboard](http://cmf.davidbu.ch/?q=&facets[Milestones][]=1.0&facets[Milestones][]=1.1).
+
 * **FC**: Considered to be **feature complete**
 * **BE**: All relevant bugs and enhancements considered to be fixed and done
 * **RF**: Refactoring complete
