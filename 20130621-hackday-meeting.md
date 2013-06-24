@@ -21,10 +21,8 @@ We have a dinner reservation for 14 people at 19:00 http://www.restaurantvolksha
 
 In attendance: 
 
-* -
+* sjopet, rmsint, willem-jan, fazy, rande, dbu, lsmith, uwe, sven, dantleech, Thomas Schedler, Fabian Kiss.
 
-## Round up
+Summary: http://cmf.symfony.com/news/getting-closer-to-1-0-release
 
-## Discussion
-
-## Other topics
+For the rest, we mainly updated all the issues in github and created 1.0 milestones.
