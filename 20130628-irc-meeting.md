@@ -2,6 +2,12 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-06-28
 
 # Agenda:
 
+* CMF Bundle Conventions Document (dtl)
+  * Standardize XML mappings, model directories, testing component, etc.
+  * Proposal Advanced[foo]Document, (basic)[foo]Document
+* CMF Website - blog (dtl)
+* Interface repository(s) (dtl/lsmith?)
+
 # Notes:
 
 In attendance: 
