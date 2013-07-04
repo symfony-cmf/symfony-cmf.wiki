@@ -9,6 +9,7 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-06-14
 * CMF Website - blog (dtl)
 * Interface repository(s) (dtl/lsmith?)
 * How to be ready for release end of July? (dbu)
+* Image handling refactoring (lsmith)
 * Tagging round (dbu/lsmith)
 
 # Notes:
