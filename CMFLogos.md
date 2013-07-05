@@ -1,7 +1,8 @@
 Fabien Potencier (approved) 
 ---------------------------
 
-![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF_3.png)
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/fab-horizontal.png)
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/fab-box.png)
 
 Sylvain
 -------
