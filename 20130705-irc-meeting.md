@@ -107,7 +107,7 @@ Sjopet will take a look at creating a PHPCR Driver for ElFinder.
 
 The idea is that Advanced Documents would extend a document so it supports all the CMF features. For example: Mulitlanguage support, Publishworkflow etc.
 It would prevent very long names for documents with multiple features. 
-Naming is still a discussion point, Advanced seem to have to most support. But it will be discussed on the mailing list again.
+Naming is still a discussion point, Advanced seem to have to most support. But it will be discussed [on the mailing list](https://groups.google.com/d/msg/symfony-cmf-devs/ZceDcSiE7eU/aqk8caK6HnAJ) again.
 
 ### PublishWorkflow
 
