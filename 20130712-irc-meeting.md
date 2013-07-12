@@ -4,6 +4,7 @@ IRC transcription: http://irclog.codelabs.nl/transcript/symfony-cmf/2013-07-12
 
 * TreeUiBundle and ElFinder integration (dtl) 
 * Advanced document name (dtl)
+* Tagging round summary
 
 # Notes:
 
