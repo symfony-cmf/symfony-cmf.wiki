@@ -23,7 +23,7 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
 | RoutingBundle             | x  |    |    |    |    |    | @dbu         |
-| MenuBundle                |    |    |    |    |    |    | @dantleech   |
+| MenuBundle                | x  |    | x  |    |    |    | @dantleech   |
 | BlockBundle               |    |    |    |    |    |    | @rmsint      |
 | MediaBundle               |    |    |    |    |    |    | @rmsint?     |
 | ContentBundle             |    |    |    |    |    |    | @dbu         |
