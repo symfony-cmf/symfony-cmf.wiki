@@ -35,3 +35,17 @@ Willem-Jan
 ## Discussion
 
 ## Other topics
+
+dbu should review https://github.com/symfony-cmf/CreateBundle/pull/62
+integration with elfinder: first merge this, and then refactor the cmf_media PR? and then add the elfinder stuff?
+
+**MediaBundle:** 
+write interfaces: no. just add setters, se what it gives. we can extract a Read interface if we realize its needed later on, after 1.0.
+
+**standard doc:**
+* last open point: "we might need to note here that storage specific classes should only be created if needed."
+* dbu will discuss with dan and try to find agreement
+
+first RC tag, meaning no more major BC breaks?
+* MediaBundle, model renaming, MultilangX to XAllFeatures
+* MediaBundle: lets get MediaBundle to a state where we at least can remove the image document from the phpcr-bundle and create-bundle
