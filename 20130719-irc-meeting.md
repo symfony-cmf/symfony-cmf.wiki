@@ -45,6 +45,7 @@ write interfaces: no. just add setters, se what it gives. we can extract a Read 
 **standard doc:**
 * last open point: "we might need to note here that storage specific classes should only be created if needed."
 * dbu will discuss with dan and try to find agreement
+* we have +3 to make BlockBundle an exception and not do XAllFeatures but put the publish workflow into the BaseBlock. for multilanguage we have to check if we can have all blocks multilang.
 
 first RC tag, meaning no more major BC breaks?
 * MediaBundle, model renaming, MultilangX to XAllFeatures
