@@ -11,10 +11,27 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-07-19%20
 
 In attendance: 
 
-* -
+* sjopet, rmsint, Willem-Jan, dbu
 
 ## Round up
+dbu
+* merged the publish workflow refactoring, adjusted other places
+* tagged version beta2
+* reviewed and merged lots of PR
 
+rmsint:
+* for the BlockBundle a refactoring of the twig helper has been merged
+* I am working on moving the documents to xml mapping - but also looking at the standards doc to directly change the names and location of the new classes
+* for the MediaBundle the interface structure is moving very well forward (but sjopet will probably tell more about this) and I wrote initial documentation for it
+
+sjopet
+* I worked on the MediaBundle interface stuff https://github.com/symfony-cmf/MediaBundle/pull/23
+* I have the basics for the elfinder stuff working, futher i need to tie up some loose ends
+* but am still struggeling with https://github.com/sonata-project/SonataAdminBundle/pull/1449 (pager) any input is welcome
+
+Willem-Jan
+* Haven't done much this week, just commented on github. No code this week
+* Hope to pick up the last Jackalope issue this week
 ## Discussion
 
 ## Other topics
