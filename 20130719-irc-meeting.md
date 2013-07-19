@@ -3,6 +3,7 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-07-19%20
 # Agenda:
 
 * state of MediaBundle?
+* state of ckeditor + elfinder and integration of create + ckeditor, todo's for 1.0?
 * when can we do the first RC tag, meaning no more major BC breaks?
 
 # Notes:
