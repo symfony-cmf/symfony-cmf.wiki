@@ -95,9 +95,3 @@ The difference between embedded content and a path should be managed. The Binary
 * What will getImage return? And how will media implementing the FileSystemInterface and BinaryInterface convert to the output?
 * Should `MediaInterface::getImage` be `MediaInterface::getThumbnail`? (dantleech)
 * What about download files? see for example https://github.com/symfony-cmf/symfony-cmf/issues/95 - we could provide a generic controller that provides files out of phpcr-odm, but this could be quite a security issue if not properly restricted.
-
-## Relations Media
-
-This (draft) UML diagram gives an overview of the relations between the CmfMedia interfaces and other components and bundles:
-
-![](https://raw.github.com/rmsint/MediaBundle/test/Resources/public/images/CmfMediaBundle.png)
