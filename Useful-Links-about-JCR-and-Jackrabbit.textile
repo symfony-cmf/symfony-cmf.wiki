@@ -19,7 +19,7 @@ A set of "*Jackalope API Tests*":http://github.com/jackalope/jackalope-api-tests
 
 *JCR and RDBMS/NoSQL*
 
-"JCR or RDBMS - why, when, how?":http://www.scribd.com/doc/11163161/JCR-or-RDBMS-why-when-how and PDF: https://dev.day.com/content/ddc/blog/2009/01/jcrrdbmsreport/_jcr_content/images/jcrrdbmsreport/jcr_rdbms_report_chapuis.pdf
+"JCR or RDBMS - why, when, how?":http://www.scribd.com/doc/11163161/JCR-or-RDBMS-why-when-how and in "PDF format": https://dev.day.com/content/ddc/blog/2009/01/jcrrdbmsreport/_jcr_content/images/jcrrdbmsreport/jcr_rdbms_report_chapuis.pdf
 
 "Querying and Searching using JCR":http://docs.jboss.org/modeshape/latest/manuals/reference/html/jcr-query-and-search.html
 "Object/Content Mapping framework (ocm)":http://incubator.apache.org/graffito/jcr-mapping/index.html
