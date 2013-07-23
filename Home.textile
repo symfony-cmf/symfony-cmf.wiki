@@ -12,7 +12,7 @@ We started building a [[Roadmap]] for version 1.0.
 
 h2. IRC Meetings
 
-[[IRC-Meeting-notes]]
+[[IRC-Meetings]]
 
 h2. Architecture
 
