@@ -22,16 +22,18 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
-| RoutingBundle             | x  |    |    |    |    |    | @dbu         |
-| MenuBundle                | x  |    | x  |    |    |    | @dantleech   |
+| (p) RoutingBundle         | x  |    |    |    |    |    | @dbu         |
+| (p) MenuBundle            | x  |    | x  |    |    |    | @dantleech   |
+| (p) CoreBundle            |    |    |    |    |    |    | @lsmith77    |
+| (p) ContentBundle         |    |    |    |    |    |    | @dantleech   |
 | BlockBundle               |    |    |    |    |    |    | @rmsint      |
 | MediaBundle               |    |    |    |    |    |    | @rmsint?     |
-| ContentBundle             |    |    |    |    |    |    | @dbu         |
-| CoreBundle                |    |    |    |    |    |    | @lsmith77    |
 | SimpleCmsBundle           |    |    |    |    |    |    | @lsmith77    |
 | SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet      |
 | TreeBrowserBundle         |    |    |    |    |    |    | @dantleech?  |
 | DoctrinePHPCRBundle       |    |    |    |    |    |    | @dbu         |
+
+(p) - Priority
 
 Bundles that do not necessarily have to have a stable release:
 
