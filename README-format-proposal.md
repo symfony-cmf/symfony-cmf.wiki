@@ -36,9 +36,4 @@ Pull requests are welcome. Please see our [CONTRIBUTING](https://github.com/symf
 
 Unit and/or functional tests exist for this bundle. See the [Testing documentation](http://symfony.com/doc/master/cmf/components/testing.html) for a guide to running the tests.
 
-
-## Authors
-
-* Cool Dude (cd)
-* Other Dude (od)
-* [And others](https://github.com/symfony-cmf/FooBundle/contributors)
+Thanks to [everyone who has contributed](https://github.com/symfony-cmf/FooBundle/contributors) already.
