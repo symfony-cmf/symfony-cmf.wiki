@@ -18,30 +18,14 @@ If you are using Bar, then there is an optional Foo Bar integration.
 * [CoreBundle](https://github.com/symfony-cmf/CoreBundle)
 
 
-## Installation
+## Documentation
 
-Add a requirement for ```symfony-cmf/foo-bundle``` to your
-composer.json and instantiate the bundle in your `AppKernel.php`:
+For the install guide and reference, see:
 
-    new Symfony\Cmf\Bundle\FooBundle\CmfFooBundle()
+* [FooBundle documentation](http://symfony.com/doc/master/cmf/bundles/foo/index.html)
 
-You must configure the `bar` value in order to use this bundle:
+See also:
 
-```
-cmf_foo:
-    bar: some-value
-```
-
-For other configuration, see:
-
-`php app/console config:dump-reference cmf_foo`
-
-
-## Next steps
-
-See the following documentation:
-
-* [FooBundle documentation](http://symfony.com/doc/master/cmf/bundles/foo/index.html) - reference for this bundle
 * [All Symfony CMF documentation](http://symfony.com/doc/master/cmf/index.html) - complete Symfony CMF reference
 * [Symfony CMF Website](http://cmf.symfony.com/) - introduction, live demo, support and community links
 
@@ -50,8 +34,7 @@ See the following documentation:
 
 Pull requests are welcome. Please see our [CONTRIBUTING](https://github.com/symfony-cmf/symfony-cmf/blob/master/CONTRIBUTING.md) guide.
 
-Unit and/or functional tests exist for this bundle. You can run the tests with
-```phpunit -c .``` in the root directory.
+Unit and/or functional tests exist for this bundle. See the [Testing documentation](http://symfony.com/doc/master/cmf/components/testing.html) for a guide to running the tests.
 
 
 ## Authors
