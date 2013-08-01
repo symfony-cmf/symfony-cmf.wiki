@@ -15,7 +15,7 @@ In attendance:
 
 ## Round up
 
-* rmsint (unable to attend in the morning):
+* rmsint (unable to attend):
  - worked on the xml mappings and moving to persistance.phpcr for the BlockBundle
  - tested elfinder for the MediaBundle and added feedback to https://github.com/symfony-cmf/MediaBundle/issues/28
 
