@@ -3,6 +3,9 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-08-02%20
 # Agenda:
 
 * Next priorities for RC tagging? Bring phpcr/jackalope/odm to RC or BlockBundle et al? (dbu)
+* BlockBundle (rmsint)
+  * merge xml mappings first and pickup other PR and issues after that?
+  * main topics: pwf, testing, standards
 
 # Notes:
 
