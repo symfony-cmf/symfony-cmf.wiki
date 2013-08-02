@@ -22,13 +22,13 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
-| (p) RoutingBundle         | x  |    |    |    |    |    | @dbu         |
-| (p) MenuBundle            | x  |    | x  |    |    |    | @dantleech   |
-| (p) CoreBundle            |    |    |    |    |    |    | @lsmith77    |
-| (p) ContentBundle         |    |    |    |    |    |    | @dantleech   |
-| BlockBundle               |    |    |    |    |    |    | @rmsint      |
+| RoutingBundle             | x  |    |    |    |    |    | @dbu         |
+| MenuBundle                | x  |    | x  |    |    |    | @dantleech   |
+| CoreBundle                | x  |    |    |    |    |    | @lsmith77    |
+| ContentBundle             | x  |    |    |    |    |    | @dantleech   |
+| (p) BlockBundle           |    |    |    |    |    |    | @rmsint      |
 | MediaBundle               |    |    |    |    |    |    | @rmsint?     |
-| SimpleCmsBundle           |    |    |    |    |    |    | @lsmith77    |
+| (p) SimpleCmsBundle       |    |    |    |    |    |    | @lsmith77    |
 | SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet      |
 | TreeBrowserBundle         |    |    |    |    |    |    | @dantleech?  |
 | DoctrinePHPCRBundle       |    |    |    |    |    |    | @dbu         |
