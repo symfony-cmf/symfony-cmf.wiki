@@ -1,13 +1,13 @@
-# Symfony CMF My Bundle
+# Symfony CMF MyBundle Bundle
 
 [![Build Status](https://secure.travis-ci.org/symfony-cmf/MyBundle.png)](http://travis-ci.org/symfony-cmf/MyBundle)
-[![Latest Stable Version](https://poser.pugx.org/symfony-cmf/my-bundle/version.png)](https://packagist.org/packages/symfony-cmf/routing-bundle)
+[![Latest Stable Version](https://poser.pugx.org/symfony-cmf/my-bundle/version.png)](https://packagist.org/packages/symfony-cmf/my-bundle)
 [![Total Downloads](https://poser.pugx.org/symfony-cmf/my-bundle/d/total.png)](https://packagist.org/packages/symfony-cmf/my-bundle)
 
 This bundle is part of the [Symfony Content Management Framework (CMF)](http://cmf.symfony.com/)
 and licensed under the [MIT License](LICENSE).
 
-WRITE BREIEFLY WHAT THE BUNDLE DOES HERE
+WRITE BREIEFLY WHAT THE MY-BUNDLE DOES HERE
 
 ## Requirements
 
@@ -18,7 +18,7 @@ WRITE BREIEFLY WHAT THE BUNDLE DOES HERE
 
 For the install guide and reference, see:
 
-* [MyBundle documentation](http://symfony.com/doc/master/cmf/bundles/my.html)
+* [MyBundle documentation](http://symfony.com/doc/master/cmf/bundles/my-bundle.html)
 
 See also:
 
