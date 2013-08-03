@@ -74,7 +74,7 @@ In attendance:
 - Actions:
 
  - Make checklist for bundle standards
- - RC BlockBundle and COntentBUndle
+ - RC BlockBundle and SimpleCmsBUndle next
  - Determine the state of MediBundle, get overview of remains to be done
  - Start completing documentating the RCed bundles
 
