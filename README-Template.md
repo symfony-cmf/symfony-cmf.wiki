@@ -7,7 +7,7 @@
 This bundle is part of the [Symfony Content Management Framework (CMF)](http://cmf.symfony.com/)
 and licensed under the [MIT License](LICENSE).
 
-WRITE BREIEFLY WHAT THE MY-BUNDLE DOES HERE
+WRITE BRIEFLY WHAT THE MY-BUNDLE DOES HERE
 
 ## Requirements
 
