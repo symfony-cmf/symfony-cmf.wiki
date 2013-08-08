@@ -4,7 +4,7 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 ### Quick Tour
 
-**Goal**: Make people enthousiast about the CMF. Less detail, high add factor. Max. 300 lines.
+**Goal**: Make people enthousiast about the CMF. Less detail, high advertising factor. Max. 300 lines.
 
 * ??
 * ??
