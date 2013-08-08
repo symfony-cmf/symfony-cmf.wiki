@@ -4,7 +4,7 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 ### Quick Tour
 
-**Goal**: Make people enthousiast about the CMF. Less detail, high advertising factor. Max. 300 lines.
+**Goal**: Make people enthousiast about the CMF. Less detail, high advertising factor. Max. 300 lines each.
 
 * ??
 * ??
@@ -13,29 +13,29 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 ### Book
 
-**Goal**: Give people a good knowledge about the CMF to create their own CMSes.
+**Goal**: Give people a good knowledge about the CMF to create their own CMSes.<br>
 **Currently**: The current "getting started" section is a good start for this section
 
 * **Introduction** - the big idea behind the CMF (including "Mission Statement", "Why another CMS" and "What is our target audience" from the doc index)
 * **Installation** - one centralized article which all other resources link to (related [symfony-cmf/symfony-cmf-docs#49](https://github.com/symfony-cmf/symfony-cmf-docs/issues/49))
 * **SimpleCms** - No details. Just show how everything comes together
-- **Routing**
-- **Database layer** - Quick intro to PHPCR ODM (for an example, see the propel intro in the core docs)
-- **Structuring Content** - BlockBundle & MenuBundle
-- **Static Content** - ContentBundle
-- **Editing** - SonataAdminBundle & Create Bundle
+* **Routing**
+* **Database layer** - Quick intro to PHPCR ODM (for an example, see the propel intro in the core docs)
+* **Structuring Content** - BlockBundle & MenuBundle
+* **Static Content** - ContentBundle
+* **Editing** - SonataAdminBundle & Create Bundle
 
 ### Cookbook 
 
-**Goal**: Articles about combining bundles (e.g. multilanguage), common concepts (publish workflow) and tips & tricks. Everything that is usefull, but will make the book articles too long.
-**Structure**: Articles organized by topic
+**Goal**: Articles about combining bundles (e.g. multilanguage), common concepts (publish workflow) and tips & tricks. Everything that is usefull, but will make the book articles too long.<br>
+**Structure**: Articles organized by topic<br>
 **Currently**: "tutorials" and "cookbook", should get some review about what is relevant and what is not.
 
 ### Bundles
 
-**Structure**: All bundles
-**Goal**: Explain people all features of a bundle and how to use them. Following the sections "Introduction", "Installation" and "Usage" (see component docs in the core bundle) and some high level articles specific for this bundle
-**Currently**: Bundles already have docs in the "bundles" section. We must check if these are up to date and follow the previous structure.
+**Structure**: All bundles<br>
+**Goal**: Explain people all features of a bundle and how to use them. Following the sections "Introduction", "Installation" and "Usage" (see component docs in the core bundle) and some high level articles specific for this bundle<br>
+**Currently**: Bundles already have docs in the "bundles" section. We must check if these are up to date and follow the previous structure.<br>
 
 ### Components
 
@@ -43,7 +43,7 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 ### Reference
 
-**Goal**: Each bundle get its own article in which the full configuration is shown and every option is explained. This will mostly interlink with the bundle docs.
+**Goal**: Each bundle get its own article in which the full configuration is shown and every option is explained. This will mostly interlink with the bundle docs.<br>
 **Structure**: Some options are common, for instance `use_sonata_admin`. These are placed in seperate files in the `reference/options` directory (for instance, `use_sonata_admin.rst.inc`) and included in each bundle article which has this option.
 
 # Planning
