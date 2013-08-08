@@ -1,1 +1,55 @@
-Draft table of content for the new documentation structure
+Draft table of contents for the proposed documentation structure by Wouter J:
+
+# Toc Tree
+
+### Quick Tour
+
+**Goal**: Make people enthousiast about the CMF. Less detail, high add factor. Max. 300 lines.
+
+* ??
+* ??
+* ??
+* ??
+
+### Book
+
+**Goal**: Give people a good knowledge about the CMF to create their own CMSes.
+**Currently**: The current "getting started" section is a good start for this section
+
+* **Introduction** - the big idea behind the CMF (including "Mission Statement", "Why another CMS" and "What is our target audience" from the doc index)
+* **Installation** - one centralized article which all other resources link to (related [symfony-cmf/symfony-cmf-docs#49](https://github.com/symfony-cmf/symfony-cmf-docs/issues/49))
+* **SimpleCms** - No details. Just show how everything comes together
+- **Routing**
+- **Database layer** - Quick intro to PHPCR ODM (for an example, see the propel intro in the core docs)
+- **Structuring Content** - BlockBundle & MenuBundle
+- **Static Content** - ContentBundle
+- **Editing** - SonataAdminBundle & Create Bundle
+
+### Cookbook 
+
+**Goal**: Articles about combining bundles (e.g. multilanguage), common concepts (publish workflow) and tips & tricks. Everything that is usefull, but will make the book articles too long.
+**Structure**: Articles organized by topic
+**Currently**: "tutorials" and "cookbook", should get some review about what is relevant and what is not.
+
+### Bundles
+
+**Structure**: All bundles
+**Goal**: Explain people all features of a bundle and how to use them. Following the sections "Introduction", "Installation" and "Usage" (see component docs in the core bundle) and some high level articles specific for this bundle
+**Currently**: Bundles already have docs in the "bundles" section. We must check if these are up to date and follow the previous structure.
+
+### Components
+
+**Goal**: Equal to the Bundles section, but then for the components.
+
+### Reference
+
+**Goal**: Each bundle get its own article in which the full configuration is shown and every option is explained. This will mostly interlink with the bundle docs.
+**Structure**: Some options are common, for instance `use_sonata_admin`. These are placed in seperate files in the `reference/options` directory (for instance, `use_sonata_admin.rst.inc`) and included in each bundle article which has this option.
+
+# Planning
+
+Not every can be done before 1.0. Before 1.0 is released...
+
+ * ...are all book and bundles/components articles written
+ * ...are all bundles/components articles re-read by the owner of the bundle, to ensure everything is correct
+ * ...has every bundle a reference article, containing all configuration (in 3 formats). The explaination of the options isn't required
