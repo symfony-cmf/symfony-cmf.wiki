@@ -118,6 +118,12 @@ $qb->where($qb->expr()->eq(
 ));
 ````
 
+And wait, what about **ordering**? PHPCR orderings operate with `DynamicOperandInterface` classes. The current implementation will *always* use a `PropertyValueInterface`, so we lose functionality. We can reuse the `dynOp` factory with ordering:
+
+````php
+$qb->orderBy($qb->dynOp()->fullTextSearchScore(), 'asc');
+````
+
 ## Lots of factories huh?
 
 It would seem that we can efficiently solve the problems of the current query builder by introducing some new factories. But by now the Query Builder is not looking much like the old **Doctrine ORM** query builder:
