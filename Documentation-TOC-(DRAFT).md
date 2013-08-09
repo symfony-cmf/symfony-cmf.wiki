@@ -6,10 +6,10 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 **Goal**: Make people enthousiast about the CMF. Less detail, high advertising factor. Max. 300 lines each.
 
-* ??
-* ??
-* ??
-* ??
+* **Introduction** - including Decoupled CMS
+* **Routing** - the core of the CMF
+* **PHPCR** - show the awesome tree structure
+* **Using Existing Solutions** - CreateBundle, Sonata, BlockBundle & MenuBundle
 
 ### Book
 
