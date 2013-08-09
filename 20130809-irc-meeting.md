@@ -12,6 +12,8 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-08-09%20
 * TreeBrowserBundle RC1 (lsmith77)
 * SonataDoctrinePhpcrAdminBundle status (lsmith77)
 
+* QueryBuilder (dtl)
+
 # Notes:
 
 In attendance: 
