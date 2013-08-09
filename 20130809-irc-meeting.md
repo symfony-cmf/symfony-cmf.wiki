@@ -21,6 +21,12 @@ In attendance:
 * -
 
 ## Round up
+rmsint:
+* block - finishend XML mappings
+* media:
+  - worked on Create PR - needs to be finishend to continue
+  - blocking ATM is a design decission now concentrated in the MediaManager - it doesn't feel good enough yet
+
 
 ## Discussion
 
