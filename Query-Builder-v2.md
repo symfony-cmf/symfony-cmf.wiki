@@ -1,10 +1,8 @@
-Query Builder v2
-================
+# Query Builder v2
 
 This document proposes a new PHPCR-ODM query builder API and attempts to explain why it is necessary and what was wrong with the previous query builder.
 
-The Current Query Builder
--------------------------
+## The Current Query Builder
 
 The current PHPCR-ODM query builder is based upon the **Doctrine ORM** query builder API and uses and extends the **Doctrine Commons** expression builder.
 
@@ -23,8 +21,7 @@ While this API is good for people coming from the Doctrine ORM, it was created t
 * Ordering by dynamic operands
 * No support for `select`
 
-The Problem with Joins
-~~~~~~~~~~~~~~~~~~~~~~
+### The Problem with Joins
 
 Joining is not implemented in the current query builder, but using the provided API we posit the following:
 
@@ -45,8 +42,7 @@ We can imagine fixing the first problem, the second would require us to create a
 $qb->leftJoin('Doctrine\Foobar\Document\Join', 'b', $qb->joinCond()->equiJoin('foo', 'a', 'bar', 'b'));
 ````
 
-The Problem with Dynamic Operands and Binding Parameters
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+### The Problem with Dynamic Operands and Binding Parameters
 
 Binding parameters is not supported in the Query Builder currently - there is also a note indicating that parameters may not be supported by Jackalope.
 
@@ -122,8 +118,7 @@ $qb->where($qb->expr()->eq(
 ));
 ````
 
-Lots of factories huh?
-----------------------
+## Lots of factories huh?
 
 It would seem that we can efficiently solve the problems of the current query builder by introducing some new factories. But by now the Query Builder is not looking much like the old **Doctrine ORM** query builder:
 
@@ -138,8 +133,7 @@ $qb->where($qb->expr()->eq(
 ));
 ````
 
-The QOM Factory and the Case for a Source Factory
--------------------------------------------------
+## The QOM Factory and the Case for a Source Factory
 
 At this point it might be interesting to look at the original PHPCR method of creating a query:
 
@@ -179,14 +173,13 @@ $qb->from($qb->source()->join(
 
 Unlike the other cases where we have introduced factories, this one is **not** actually required, we can construct the correct PHPCR object graph just by using `from()` and `leftJoin` etc. But this method is just more consistent with how PHPCR *actually* seems to work.
 
-Why even bother? A New Query Builder API
-----------------------------------------
+## Why even bother? A New Query Builder API
 
 If you are convinced so far with the wisdom of using factories you may be equally unconvinced with the look of the API, its way to verbose...
 
 The API below merges the Query Builder and Expression Builder components into one:
 
-````
+````php
 $qb->select()
     ->column('foobar', null, 'a')
     ->column('barfoo', null, 'a');
