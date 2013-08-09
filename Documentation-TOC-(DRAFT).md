@@ -48,7 +48,7 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 # Planning
 
-Not every can be done before 1.0. Before 1.0 is released...
+Not everything can be done before 1.0. Before 1.0 is released...
 
  * ...are all book and bundles/components articles written
  * ...are all bundles/components articles re-read by the owner of the bundle, to ensure everything is correct
