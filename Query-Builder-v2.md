@@ -207,3 +207,26 @@ $q = $qb->getQuery();
 $q->setParameter('test_bar');
 $q->execute();
 ````
+
+### Structure
+
+The query builder will ommit "end()" requirement of similar fluent factory builders and determine
+and validate the context node at runtime
+
+````
+> builder (1..* Fundamental)
+    > select (0..* Column)
+       > column (x)
+    > from (1..1 Source)
+       > document (x)
+       > join (2..2 Source)
+    > where (1..1 Constraint)
+       > andx|orx (2..2 Constraint)
+       > eq|neq|lt|lte|gt|gte|like (1..1 DynamicOperand 1..1 StaticOperand)
+       > not (1..1 Constraint)
+       > sameDocument (x)
+       > descendant (x)
+    > orderBy (0..* Ordering)
+       > ascending (1..1 DynamicOperand)
+       > descending (1..1 DynamicOperand)
+````
