@@ -181,7 +181,7 @@ Unlike the other cases where we have introduced factories, this one is **not** a
 
 ## Why even bother? A New Query Builder API
 
-If you are convinced so far with the wisdom of using factories you may be equally unconvinced with the look of the API, its way to verbose...
+If you are convinced so far with the using factories you may be equally unconvinced with the look of the API, its way to verbose...
 
 The API below merges the Query Builder and Expression Builder components into one:
 
