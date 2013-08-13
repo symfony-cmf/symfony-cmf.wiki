@@ -48,3 +48,4 @@ chairing the meetings, we should rotate alphabetically each week.
 * [[20130726-irc-meeting]]
 * [[20130802-irc-meeting]]
 * [[20130809-irc-meeting]]
+* [[20130816-irc-meeting]]
