@@ -1,5 +1,9 @@
 # Official Logos by Fabien Potencier
 
+The logos have transparent and exist with black or write font. (This page background is white, so the white font is not visible here...)
+
+Please respect the [Official Trademark and Logo rules](http://symfony.com/trademark)!
+
 ## horizontal
 
 ![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/horizontal/SymfonyCMF-01-RVB.png)
