@@ -2,7 +2,7 @@
 
 The logos have transparent and exist with black or write font. (This page background is white, so the white font is not visible here...)
 
-Please respect the [Official Trademark and Logo rules](http://symfony.com/trademark)!
+Please respect the [Official Trademark and Logo policy](http://symfony.com/trademark)!
 
 ## horizontal
 
