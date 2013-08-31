@@ -1,22 +1,25 @@
-Fabien Potencier (approved) 
----------------------------
+# Official Logos by Fabien Potencier
 
-![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/fab-horizontal.png)
-![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/fab-box.png)
+## horizontal
 
-Sylvain
--------
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB.png)
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB.ai
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB.eps
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB.svg
 
-![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/sflogos.png)
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB-white.png)
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB-white.ai
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB-white.eps
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-01-RVB-white.svg
 
-Peter Kokot
------------
+## square
 
-![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/example.png)
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB.png)
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB.ai
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB.eps
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB.svg
 
-Daniel Leech
-------------
-
-![](http://www.dantleech.com/media/cmf-logo.png)
-
-![](http://travel3.dantleech.com/ideas.png)
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB-white.png)
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB-white.ai
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB-white.eps
+https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/cmf-logos/SymfonyCMF-02-RVB-white.svg
