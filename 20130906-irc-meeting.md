@@ -24,6 +24,9 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-09-06%20
 - dbu points out sandbox PR for MediaBundle: https://github.com/symfony-cmf/cmf-sandbox/pull/199
 - dantleech brings up point about the relative verbosness of the logic for adding extra mapping directories for all the bundles, no action planned.
 
+- Synantist raises point about the difficulty of understanding the current documentation for beginners and is pointed to WouterJ and cos work on the new documentation.
+- WouterJ suggests creating issues about problem areas now, i.e. before the revision so that we can be sure to address the problems.
+
 In attendance: 
 
 * dbu
