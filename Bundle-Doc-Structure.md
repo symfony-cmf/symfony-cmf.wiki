@@ -32,12 +32,12 @@ You can install the bundle in 2 different ways:
 * Use the official Git repository (https://github.com/symfony-cmf/BundleName);
 * Install it via Composer (``symfony-cmf/bundle-name`` on `Packagist`_).
 
-.. _`Packagist`: https://packagist.org/packages/symfony-cmf/bundle-name
-
 Usage
 -----
 
 The usage stuff...
+
+.. _`Packagist`: https://packagist.org/packages/symfony-cmf/bundle-name
 ````
 
 ### bundles/bundle_name/other_articles.rst
