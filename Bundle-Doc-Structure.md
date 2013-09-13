@@ -37,7 +37,7 @@ Usage
 
 The usage stuff...
 
-.. _`Packagist`: https://packagist.org/packages/symfony-cmf/bundle-name
+.. _`Packagist`: https://packagist.org/packages/symfony-cmf/bundle-name-bundle
 ````
 
 ### bundles/bundle_name/other_articles.rst
