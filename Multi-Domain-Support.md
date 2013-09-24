@@ -24,6 +24,8 @@ An example of this type of implementation can be seen in the PrestaCms bundle. T
 
 The ExpressionLanguage component seems like the ideal solution although it would require dependency on this new component or Symfony 2.4. Some research needs to be into whether its plausible to enable this new component for the DIC in Symfony 2.3. Otherwise it would be a Symfony 2.4 only feature which may be a deal-breaker in terms of a solution for the CMF.
 
+## Multi-Domain Configuration
+
 Any of these three solutions would involve the addition of some new configuration for multi-domain sites, formats for which is discussed at https://github.com/symfony-cmf/RoutingBundle/pull/156 It appears the current proposed config would be:
 
 ```yml
@@ -43,6 +45,8 @@ cmf_routing:
 ```
 
 The order of the hosts would be respected so that the private host pattern would match before the *.mydomain.com host. The basepath configuration could be optional and fall back to the defaults so in this case for the main website it would use cmf_core settings.
+
+## Additional Notes
 
 Another general question is whether there could be some consolidation of the basepath parameters in existing services regardless. They are spread out over a number of bundles although they seem to be configurable all through the core bundle so perhaps this is a non-issue.
 
