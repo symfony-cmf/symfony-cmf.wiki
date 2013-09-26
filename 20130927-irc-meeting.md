@@ -2,6 +2,8 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-09-27%20
 
 # Agenda:
 
+* Nicolas-Bastien asks if he can get git commit rights on the symfony-cmf organisation. How do we decide and do we have criterion?
+
 # Notes:
 
 In attendance: 
