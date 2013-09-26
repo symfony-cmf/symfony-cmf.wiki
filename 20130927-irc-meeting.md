@@ -3,6 +3,8 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-09-27%20
 # Agenda:
 
 * Nicolas-Bastien asks if he can get git commit rights on the symfony-cmf organisation. How do we decide and do we have criterion?
+* Documentation - pre-requisite for 1.0? (dtl)
+  * Is there / should there be a guieline for bundle documentation?
 
 # Notes:
 
