@@ -22,7 +22,7 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
-| RoutingBundle             | x  |    |    |    |    |    | @dbu         |
+| RoutingBundle             | x  | x  | x  | x  | x  |    | @dbu         |
 | MenuBundle                | x  |    | x  |    |    |    | @dantleech   |
 | CoreBundle                | x  |    |    |    |    |    | @lsmith77    |
 | ContentBundle             | x  |    |    |    |    |    | @dantleech   |
@@ -31,7 +31,7 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 | (p) SimpleCmsBundle       |    |    |    |    |    |    | @lsmith77    |
 | SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet      |
 | TreeBrowserBundle         |    |    |    |    |    |    | @dantleech?  |
-| DoctrinePHPCRBundle       |    |    |    |    |    |    | @dbu         |
+| DoctrinePHPCRBundle       | x  |    |    |    |    |    | @dbu         |
 
 (p) - Priority
 
