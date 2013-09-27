@@ -6,6 +6,7 @@ IRC transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2013-09-27%20
 * Documentation - pre-requisite for 1.0? (dtl)
   * Is there / should there be a guieline for bundle documentation?
 * Can we tag 1.0.0 on monday?
+* cmf namespace for CND
 
 # Notes:
 
