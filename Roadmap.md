@@ -13,7 +13,7 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 * **RF**: Refactoring complete
 * **UT**: Unit tests considered complete - each class has its own unit test
 * **IT**: Integration (functional) test(s) considered complete - the bundle has a web-test-case test application. That does at least simple assertions on all integrations (e.g. test sonata admin, test doctrine event listeners).
-* **DC**: Docs considered complete (both introduction and bundle doc).
+* **DC**: Docs considered complete (both introduction and bundle doc). See also [this github issue](https://github.com/symfony-cmf/symfony-cmf-docs/issues/262) and please update when doc is fine there as well.
 
 | Applications    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |-----------------|----|----|----|----|----|----|--------------|-------------
