@@ -111,3 +111,13 @@ h2. Zuhair Naqvi
  * Inline layout editing with similar to Diem with drag & drop zones and widgets (my clients love this feature of Diem)
  * Symfony dependency injection container for CMF features to be available as services
  * Admin generator themes
+
+h2. Saud Faisal
+ * Ability to import content from other CMS's like Wordpress or Drupal
+ * Never sacrifice good design patterns and solid architecture
+ * Highly modular 
+ * Multisite on the same base install
+ * Integration with enterprise data stores like Neteeza 
+
+
+ 
