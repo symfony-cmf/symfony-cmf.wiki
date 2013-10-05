@@ -8,7 +8,7 @@ The Symfony CMF project makes it easier for **developers** to add **CMS function
 
 h2. Roadmap
 
-We started building a [[Roadmap]] for version 1.0.
+Version 1.0 is about to be released. See the [[Roadmap]].
 
 h2. IRC Meetings
 
