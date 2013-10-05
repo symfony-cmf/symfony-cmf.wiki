@@ -37,4 +37,5 @@ One of the problems with this approach is the "requirement" that each package be
 
 Another would be the requirement of the core bundle to "know" about the other packages, this should happen at run-time and IMO we should not code `if class_exists` - one posibility here would be to make each of the satalite packages bundles - but with the overhead stripped down to a single `CmfFooBundle` file - enabling them to register DI tags and so enabling their products to be picked up by the core bundles compiler pass. 
 
-What I propose here is more work, but ultimately I think the benefits outweigh the costs.
+What I propose here is more work, but ultimately I think the benefits outweigh the costs and will allow the concentrated development of highly developed "stable" core packages which can then be mixed with less stable and more vulnerable satalite packages. Having this level of decoupling might also encourage develops to use the core packages who might otherwise be bothered by the risk of opinionated code which comes with  built-in dependencies.
+
