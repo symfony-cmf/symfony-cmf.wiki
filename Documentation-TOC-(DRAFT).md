@@ -9,8 +9,8 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 * **Introduction** - including Decoupled CMS https://github.com/symfony-cmf/symfony-cmf-docs/issues/244
 * **Routing** - the core of the CMF https://github.com/symfony-cmf/symfony-cmf-docs/issues/245
 * **PHPCR** - show the awesome tree structure https://github.com/symfony-cmf/symfony-cmf-docs/issues/246
-* **Using Existing Solutions** - CreateBundle, Sonata, BlockBundle & MenuBundle
-
+* **Using Existing Solutions** - CreateBundle, Sonata, BlockBundle & MenuBundle https://github.com/symfony-cmf/symfony-cmf-docs/issues/247
+ 
 ### Book
 
 **Goal**: Give people a good knowledge about the CMF to create their own CMSes.<br>
@@ -28,11 +28,15 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 ### Cookbook 
 
+https://github.com/symfony-cmf/symfony-cmf-docs/issues/283
+
 **Goal**: Articles about combining bundles (e.g. multilanguage), common concepts (publish workflow) and tips & tricks. Everything that is usefull, but will make the book articles too long.<br>
 **Structure**: Articles organized by topic<br>
 **Currently**: "tutorials" and "cookbook", should get some review about what is relevant and what is not.
 
 ### Bundles
+
+https://github.com/symfony-cmf/symfony-cmf-docs/issues/262
 
 **Structure**: All bundles<br>
 **Goal**: Explain people all features of a bundle and how to use them. Following the sections "Introduction", "Installation" and "Usage" (see component docs in the core bundle) and some high level articles specific for this bundle<br>
@@ -40,9 +44,11 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 ### Components
 
+https://github.com/symfony-cmf/symfony-cmf-docs/issues/187
+
 **Goal**: Equal to the Bundles section, but then for the components.
 
-### Reference
+### Reference (/)
 
 **Goal**: Each bundle get its own article in which the full configuration is shown and every option is explained. This will mostly interlink with the bundle docs.<br>
 **Structure**: Some options are common, for instance `use_sonata_admin`. These are placed in seperate files in the `reference/options` directory (for instance, `use_sonata_admin.rst.inc`) and included in each bundle article which has this option.
