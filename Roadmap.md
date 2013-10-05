@@ -23,12 +23,12 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
 | RoutingBundle             | x  | x  | x  | x  | x  | x  | @dbu         |
-| MenuBundle                | x  | x  | x  |    |    |    | @dantleech   |
-| CoreBundle                | x  | x  | x  |    |    | x  | @lsmith77    |
+| MenuBundle                | x  | x  | x  | x  | x  |    | @dantleech   |
+| CoreBundle                | x  | x  | x  | x  | x  | x  | @lsmith77    |
 | ContentBundle             | x  | x  | x  |    |    | x  | @dantleech   |
 | (p) BlockBundle           | x  | x  | x  |    |    | x  | @rmsint      |
 | MediaBundle               | x  | x  |    |    |    |    | @rmsint?     |
-| (p) SimpleCmsBundle       | x  | x  | x  |    |    | x  | @lsmith77    |
+| (p) SimpleCmsBundle       | x  | x  | x  | x  | x  | x  | @lsmith77    |
 | SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet      |
 | TreeBrowserBundle         | x  | x  | x  |    |    |    | @dantleech?  |
 | DoctrinePHPCRBundle       | x  |    | x  |    |    |    | @dbu         |
