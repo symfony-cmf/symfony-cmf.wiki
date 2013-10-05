@@ -17,21 +17,21 @@ For outstanding issues, see the 1.0 milestones in the github project, for an ove
 
 | Applications    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |-----------------|----|----|----|----|----|----|--------------|-------------
-| Sandbox         |    |    |    |    |    |    | *free*       |
+| Sandbox         | x  |    | x  |    |    |    | *free*       |
 | Standard Edition|    |    |    |    |    |    | @lsmith77    |
 
 | Bundle                    | FC | RF | BE | IT | FT | DC | Owner        | Reviewed by
 |---------------------------|----|----|----|----|----|----|--------------|-------------
-| RoutingBundle             | x  | x  | x  | x  | x  |    | @dbu         |
-| MenuBundle                | x  |    | x  |    |    |    | @dantleech   |
-| CoreBundle                | x  |    |    |    |    |    | @lsmith77    |
-| ContentBundle             | x  |    |    |    |    |    | @dantleech   |
-| (p) BlockBundle           |    |    |    |    |    |    | @rmsint      |
-| MediaBundle               |    |    |    |    |    |    | @rmsint?     |
-| (p) SimpleCmsBundle       |    |    |    |    |    |    | @lsmith77    |
+| RoutingBundle             | x  | x  | x  | x  | x  | x  | @dbu         |
+| MenuBundle                | x  | x  | x  |    |    |    | @dantleech   |
+| CoreBundle                | x  | x  | x  |    |    | x  | @lsmith77    |
+| ContentBundle             | x  | x  | x  |    |    | x  | @dantleech   |
+| (p) BlockBundle           | x  | x  | x  |    |    | x  | @rmsint      |
+| MediaBundle               | x  | x  |    |    |    |    | @rmsint?     |
+| (p) SimpleCmsBundle       | x  | x  | x  |    |    | x  | @lsmith77    |
 | SonataDoctrinePhpcrBundle |    |    |    |    |    |    | @sjopet      |
-| TreeBrowserBundle         |    |    |    |    |    |    | @dantleech?  |
-| DoctrinePHPCRBundle       | x  |    |    |    |    |    | @dbu         |
+| TreeBrowserBundle         | x  | x  | x  |    |    |    | @dantleech?  |
+| DoctrinePHPCRBundle       | x  |    | x  |    |    |    | @dbu         |
 
 (p) - Priority
 
