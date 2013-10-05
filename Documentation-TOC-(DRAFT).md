@@ -6,9 +6,9 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 
 **Goal**: Make people enthousiast about the CMF. Less detail, high advertising factor. Max. 300 lines each.
 
-* **Introduction** - including Decoupled CMS
-* **Routing** - the core of the CMF
-* **PHPCR** - show the awesome tree structure
+* **Introduction** - including Decoupled CMS https://github.com/symfony-cmf/symfony-cmf-docs/issues/244
+* **Routing** - the core of the CMF https://github.com/symfony-cmf/symfony-cmf-docs/issues/245
+* **PHPCR** - show the awesome tree structure https://github.com/symfony-cmf/symfony-cmf-docs/issues/246
 * **Using Existing Solutions** - CreateBundle, Sonata, BlockBundle & MenuBundle
 
 ### Book
@@ -16,14 +16,15 @@ Draft table of contents for the proposed documentation structure by Wouter J:
 **Goal**: Give people a good knowledge about the CMF to create their own CMSes.<br>
 **Currently**: The current "getting started" section is a good start for this section
 
-* **Introduction** - the big idea behind the CMF (including "Mission Statement", "Why another CMS" and "What is our target audience" from the doc index)
+* **Introduction** - the big idea behind the CMF (including "Mission Statement", "Why another CMS" and "What is our target audience" from the doc index) https://github.com/symfony-cmf/symfony-cmf-docs/issues/243
 * **Installation** - one centralized article which all other resources link to (related [symfony-cmf/symfony-cmf-docs#49](https://github.com/symfony-cmf/symfony-cmf-docs/issues/49))
 * **SimpleCms** - No details. Just show how everything comes together
 * **Routing**
-* **Database layer** - Quick intro to PHPCR ODM (for an example, see the propel intro in the core docs)
-* **Structuring Content** - BlockBundle & MenuBundle
-* **Static Content** - ContentBundle
-* **Editing** - SonataAdminBundle & Create Bundle
+* **Database layer** - Quick intro to PHPCR ODM (for an example, see the propel intro in the core docs) https://github.com/symfony-cmf/symfony-cmf-docs/issues/242
+* **Structuring Content** - BlockBundle & MenuBundle https://github.com/symfony-cmf/symfony-cmf-docs/issues/241
+* **Static Content** - ContentBundle https://github.com/symfony-cmf/symfony-cmf-docs/issues/240
+* **Multilanguage and Translations** - the PHPCR-ODM translation feature and the various helpers https://github.com/symfony-cmf/symfony-cmf-docs/issues/257
+* **Editing** - SonataAdminBundle & Create Bundle https://github.com/symfony-cmf/symfony-cmf-docs/issues/239
 
 ### Cookbook 
 
