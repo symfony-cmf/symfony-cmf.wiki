@@ -1,7 +1,7 @@
-This page is intended to highlight problems with 1.0 which should be fixed in the next major version.
+This page is intended to highlight percieved problems in 1.0 which should be fixed in the next major version.
 
-Implementation Dependencies
-===========================
+Implementation Dependencies (dtl)
+=================================
 
 All CMF bundles provide integration, where applicable, with Sonata Admin and the PHPCR-ODM. Some bundles such as Create provide integrations with Create.js. The MediaBundle provides integrations with elFinder.
 
