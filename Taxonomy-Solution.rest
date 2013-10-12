@@ -1,0 +1,14 @@
+CMF Taxonomy
+============
+
+Why another taxonomy component / bundle?
+----------------------------------------
+
+The taxonomy ecosystem has gone from being quite sparse to being quite dense over the past year:
+
+* Vespolina:
+  * https://github.com/vespolina/VespolinaTaxonomyBundle
+  * https://github.com/vespolina/taxonomy
+* Sylius: https://github.com/Sylius/SyliusTaxonomiesBundle
+* Sonata: https://github.com/sonata-project/SonataClassificationBundle
+* Kunstmaan: https://github.com/Kunstmaan/KunstmaanTaggingBundle
