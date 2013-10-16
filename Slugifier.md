@@ -1,6 +1,11 @@
 Slugifier implementations
 =========================
 
+ * **ddd-php/slug**: https://github.com/ddd-php/Slug/blob/master/Infra/SlugGenerator/DefaultSlugGenerator.php#L45
+   * Signature: `public function slugify(array $fieldValues, array $options = array())`
+   * Always returns a string
+   * No special handling of special strings
+   * Doesn't throw Exceptions
  * **cocur/slugify**: https://github.com/cocur/slugify/blob/master/src/Cocur/Slugify/Slugify.php
    * Signature: `public function slugify($string, $separator = '-')`
    * Always returns a string
