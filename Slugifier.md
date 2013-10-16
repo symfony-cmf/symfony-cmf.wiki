@@ -1,7 +1,7 @@
 Slugifier implementations
 =========================
 
- * **ddd-php/slug**: https://github.com/ddd-php/Slug/blob/master/Infra/SlugGenerator/DefaultSlugGenerator.php#L45
+ * **ddd/slug**: https://github.com/ddd-php/Slug/blob/master/Infra/SlugGenerator/DefaultSlugGenerator.php#L45
    * Signature: `public function slugify(array $fieldValues, array $options = array())`
    * Always returns a string
    * No special handling of special strings
