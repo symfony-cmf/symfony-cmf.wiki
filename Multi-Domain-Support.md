@@ -53,3 +53,5 @@ Another general question is whether there could be some consolidation of the bas
 This looks to be a 1.1 feature although some kind of guide for how to implement this for CMF 1.0 seems like it would be very valuable as being a (potentially) centralized multi-site/domain cms platform without much configuration is a valuable feature of a content repository implementation.
 
 The other bit we need for really good multi domain support would be some fallback rule system. For this we might in the end still need services to be aware of the multi domain configuration.
+
+See also discussions on the mailinglist and https://github.com/symfony-cmf/RoutingBundle/issues/196#issuecomment-27386846
