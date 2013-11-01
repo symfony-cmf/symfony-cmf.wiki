@@ -1,5 +1,8 @@
 Right now we have different "base path" configuration options in various Bundles. For proper multi domain support we will need to allow configuration of multiple base paths for the different (sub)domains.
 
+* multi domain: same content in different looks. (the menu and navigation bundles are built with this in mind)
+* multi tenant: one instance with multiple separate sites. (phpcr workspaces should make this fairly easy, the menu and navigation bundles are built with this in mind, needs checks on security and acl)
+
 ## Possible Implementation Approaches
 
 ### 1. Dynamic basepath parameters in bundle configuration
