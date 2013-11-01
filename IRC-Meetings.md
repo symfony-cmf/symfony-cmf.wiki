@@ -53,4 +53,4 @@ chairing the meetings, we should rotate alphabetically each week.
 * [[20130913-irc-meeting]]
 * [[20130920-irc-meeting]]
 * [[20130927-irc-meeting]]
-* [[20131011-irc-meeting]]
+* [[20131101-irc-meeting]]
