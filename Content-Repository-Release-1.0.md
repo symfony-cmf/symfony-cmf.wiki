@@ -1,6 +1,6 @@
-RC versions of the repositories are tagged.
+# Archived information for the release planning
 
-# October
+**October 2013**
 
 ## PHPCR
 * **Ready**
