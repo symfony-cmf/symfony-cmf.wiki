@@ -46,16 +46,16 @@ Bundles that do not necessarily have to have a stable release:
 
 <table>
 <tr><th>Prio</th><th>Topic</th><th>Status</th><th>Lead</th><th>Devs</th><th>Notes</th></tr>
-<tr><td>MUST</td><td>Frontend Editing</td><td>Ready to use</td><td>dbu</td><td></td><td>Main issue now us adding "collection" support to enable creating new content. There is a <a href="https://github.com/symfony-cmf/symfony-cmf-website/pull/9">PR open</a> to add this into the CMF website.</td></tr>
+<tr><td>MUST</td><td><strike>Frontend Editing</strike></td><td>DONE</td><td>dbu</td><td></td><td></td></tr>
 <tr><td>MUST</td><td><strike>XML Import/Export</strike></td><td>DONE</td><td>dbu</td><td></td><td></td></tr>
 <tr><td>MUST</td><td><strike>Menu and routing</strike></td><td>DONE</td><td>dbu</td><td>uwej711</td><td>For CMF 1.1 we will have to look into Knp Menu 2.x as the 1.x version reads out the entire menu tree before deciding what actually needs to be rendered.</td></tr>
-<tr><td>MUST</td><td>Documentation</td><td>Ready to use</td><td>WouterJ</td><td>dbu</td><td>Documentation for all pieces is in place, but neither complete nor particularly accessible for beginners.</td></tr>
+<tr><td>MUST</td><td><strike>Documentation</strike></td><td>Ready to use</td><td>WouterJ</td><td>dbu</td><td>Documentation for all pieces is in place, but neither complete nor particularly accessible for beginners.</td></tr>
 <tr><td>MUST</td><td><strike>Blocks</strike></td><td>DONE</td><td>elhornair</td><td>uwej711, rande</td><td></td></tr>
 <tr><td>MUST</td><td><strike>Administration</strike></td><td>DONE</td><td>nacmartin</td><td>jakuza</td><td></td></tr>
 <tr><td>MUST</td><td><strike>i18n</strike></td><td>DONE</td><td>brki</td><td>dbu</td><td>MultilangContentBundle is refactored into phpcr-odm. Routing is locale aware</td></tr>
-<tr><td>SHOULD</td><td>Asset Management</td><td>TODO</td><td>rmsint</td><td>dbu</td><td><a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle">Issues</a></td></tr>
+<tr><td>SHOULD</td><td><strike>Asset Management</strike></td><td>DONE</td><td>rmsint</td><td>dbu</td><td><a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=AssetManagementBundle">Issues</a></td></tr>
 <tr><td>COULD</td><td><strike>Blog example (incl. RSS)</strike></td><td>DONE</td><td>lsmith77</td><td></td><td>See <a href="https://github.com/symfony-cmf/symfony-cmf-website">symfony CMF website code</a></td></tr>
-<tr><td>COULD</td><td>Security</td><td>TODO</td><td>uwej711</td><td></td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>. <strong>For 1.0 we provide minimal role based security</strong></td></tr>
+<tr><td>COULD</td><td><strike>Security</strike></td><td>DONE</td><td>uwej711</td><td></td><td>Have some sort of authorization system to have content with limited access. <a href="https://github.com/symfony-cmf/symfony-cmf/issues?labels=security">Issues</a>. <strong>For 1.0 we provide minimal role based security</strong></td></tr>
 <tr><td>COULD</td><td><strike>Search</strike></td><td>DONE</td><td>lsmith77</td><td></td><td><a href="https://github.com/symfony-cmf/SearchBundle">SearchBundle</a> integrated into the sandbox.</td></tr>
 </table>
 
