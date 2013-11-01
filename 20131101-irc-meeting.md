@@ -21,9 +21,8 @@ In attendance:
 
 ### Timeline for 1.1
 
- * Decided to stick with the [previous decision](http://symfony.com/doc/master/cmf/contributing/releases.html): one month after the core release. That means the feature freeze is end November and release will be end December
- * WouterJ thought it was to soon for big changes
- * Decided the main focus for 1.1 should be bug fixes, testing improvements, finishing things we couldn't finish for 1.0 (such as phpcr-odm joins) and input from other users. 1.2 would be a release with big new features.
+ * Decided to stick with the [previous decision](http://symfony.com/doc/master/cmf/contributing/releases.html): one month after the core release. That means the feature freeze for 1.1 is end November and release will be end December
+ * Due to the short development phrase, decided the main focus for 1.1 should be bug fixes, testing improvements, finishing things we couldn't finish for 1.0 (such as phpcr-odm joins) and input from other users. 1.2 would be a release with big new features.
  * Also decided to keep the versions of bundles more or less the same, to not confuse the users and to avoid problems with the documentation.
 
 ### 1.1 roadmap
