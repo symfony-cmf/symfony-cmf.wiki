@@ -66,7 +66,6 @@ Some time before release, we have to do a feature freeze and focus on making the
 
 * Jackalope-Doctrine-DBAL
   * <strike>basic full text search (just LIKE '%foo%' or custom inverted index)</strike>
-  * versioning
 * <strike>sitemap: widget that may be used by other widgets in order to place nodes into the sitemap at creation (f.e. article widget places the article in the right place in the nav structure at creation), manage sitemap via an overview</strike> (already possible with the MenuBundle or SonataSEOBundle)
 * <strike>integrate SonataCacheBundle</strike> (DONE)
 * <strike>integrate SonataMediaBundle</strike> (DONE)
