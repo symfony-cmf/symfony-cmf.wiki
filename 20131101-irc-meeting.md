@@ -41,3 +41,4 @@ In attendance:
 
  * ["Removal of integrations in "core" packages"](https://github.com/symfony-cmf/symfony-cmf/wiki/1.1-Ideas#removal-of-integrations-in-core-packages-dtl): disagreed, it will cause a headache for dependency management and maintance. Concluded to make it a low priority, especially because dantleech was not available.
  * Speed improvements: logging to analyze speed problems; adding caching (e.g. ContentBundle + SonataCacheBundle). WouterJ is going benchmark the CMF using the Twig stopwatch tag.
+ * Decided to create a list on cmf.symfony.com which keeps track of the talks/workshops about the CMF.
