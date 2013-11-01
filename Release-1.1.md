@@ -3,7 +3,7 @@
 
 *If you want something added here, please create github issues and ask on the symfony-cmf-devs mailinglist to have them put in the 1.1 milestone. Only things that you commit to work on go into this milestone.
 
-## Finalize Bundles for 1.1
+## Finalize remaining bundles
 
 For outstanding issues, see the 1.1 milestones in the github project, for an overview the [dashboard](http://cmf.davidbu.ch/?q=&facets[Milestones][]=1.1).
 
