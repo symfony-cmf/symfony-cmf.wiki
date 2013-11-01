@@ -27,7 +27,7 @@ In attendance:
 
 ### 1.1 roadmap
 
- * Besides the previous mentioned things, the following problems will be finished this month (more things can be added if people assign them to it):
+ * Besides the previous mentioned things, the following ideas/features will be finished this month (more things can be added if people assign them to it):
 
     * dbu: bugfixes around admin, forms and phpcr, CreateBundle ORM support and maybe SyliusTaxonomyPhpcr support
     * rmsint: integration SonataMediaBundle and maybe split MediaBundle to component + bundle
