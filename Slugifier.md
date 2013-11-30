@@ -1,6 +1,11 @@
 Slugifier implementations
 =========================
 
+ * **bacon/bacon-string-utils**: https://github.com/Bacon/BaconStringUtils/blob/master/src/BaconStringUtils/Slugifier.php
+    * Signature: `public function slugify($string)`
+    * Always returns a string
+    * Unicode handling
+    * Doesn't throw exceptions
  * **ddd/slug**: https://github.com/ddd-php/Slug/blob/master/Infra/SlugGenerator/DefaultSlugGenerator.php#L45
    * Signature: `public function slugify(array $fieldValues, array $options = array())`
    * Always returns a string
