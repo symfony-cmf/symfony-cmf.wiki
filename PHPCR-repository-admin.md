@@ -1,16 +1,17 @@
-There are currently two ways of having a "phpmyadmin" like tool for your PHPCR repositories stored in Jackrabbit.
+There are currently three ways of having a "phpmyadmin" like tool for your PHPCR repositories stored in Jackrabbit.
 
-* [PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser)
+* [phpcr-browser](https://github.com/marmelab/phpcr-browser)
 * [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/)
+* [PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser) (abandoned)
 
-The first one is the most easy one to setup. It will enable you to view your reposotory trees, and to delete selected nodes. The second one is a bit more complex to setup, but will give you all the admin power you need, like: 
+The first one is the most easy one to setup. It will enable you to view your repository trees, and dig into each node and property. The second one is a bit more complex to setup, but will give you all the admin power you need, like: 
 
 * Drag and dropping of nodes with subnodes
 * Removing nodes
 * Editing properties
 * Searching
 
-This manual will focus on setting up the second one, as the first one is already described within the README.md of that repository. The second one is based on a modified version of jackrabbitexplorer which works well on PHPCR repositories. Background details can be found [here](http://blog.netvlies.nl/techniek-code/phpcr-repository-admin)
+This manual will focus on setting up the second one, as the first one is already described within the `README.md` of that repository. The second one is based on a modified version of jackrabbitexplorer which works well on PHPCR repositories. Background details can be found [here](http://blog.netvlies.nl/techniek-code/phpcr-repository-admin)
 
 Currently Jackrabbitexplorer doesnt support viewing weak references (properties are left out). Due to a bug in jackrabbit see https://issues.apache.org/jira/browse/JCR-3260 . As soon as this bug is fixed in a new stable release, a new jackrabbitexporer will be published.
 
