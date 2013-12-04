@@ -1,12 +1,16 @@
 There are both web and CLI interfaces for managing repositories.
 
-## Web Interfaces
-
-There are "phpmyadmin" style tools to browse a PHPCR repository.
+#### There are "phpmyadmin" style tools to browse a PHPCR repository.
 
 * [marmelab phpcr-browser](https://github.com/marmelab/phpcr-browser) (php, readonly)
 * [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/) (java, only for jackrabbit)
 * <strike>[PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser)</strike> (deprecated in favor of marmelab phpcr-browser)
+
+#### Shells
+
+* [dantleech phpcr-shell](https://github.com/dantleech/phpcr-shell)
+* [jackrabbit built in cli](http://wiki.apache.org/jackrabbit/InteractiveCommandLine)
+
 
 ### Marmelab phpcr-browser
 
@@ -64,11 +68,6 @@ When running jackrabbit standalone on 8080
 
 ### Screenshots and background details
 See [netvlies blog](http://www.netvlies.nl/blog/techniek-code/phpcr-repository-admin-using-jackrabbitexplorer)
-
-## Shells
-
-* [dantleech phpcr-shell](https://github.com/dantleech/phpcr-shell)
-* [jackrabbit built in cli](http://wiki.apache.org/jackrabbit/InteractiveCommandLine)
 
 ### PHPCR-Shell
 
