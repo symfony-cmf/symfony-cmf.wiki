@@ -2,7 +2,7 @@ There are both web and CLI interfaces for managing repositories.
 
 ## Web Interfaces
 
-There are currently three ways of having a "phpmyadmin" like tool for your PHPCR repositories stored in Jackrabbit.
+There are "phpmyadmin" style tools to browse a PHPCR repository.
 
 * [marmelab phpcr-browser](https://github.com/marmelab/phpcr-browser) (php, readonly)
 * [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/) (java, only for jackrabbit)
