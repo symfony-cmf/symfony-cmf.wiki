@@ -2,7 +2,7 @@ There are currently three ways of having a "phpmyadmin" like tool for your PHPCR
 
 * [marmelab phpcr-browser](https://github.com/marmelab/phpcr-browser) (php, readonly)
 * [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/) (java, only for jackrabbit)
-* -[PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser)- (deprecated in favor of marmelab phpcr-browser)
+* --[PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser)-- (deprecated in favor of marmelab phpcr-browser)
 
 # Marmelab phpcr-browser
 
