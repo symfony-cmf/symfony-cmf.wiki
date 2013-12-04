@@ -1,10 +1,12 @@
 There are currently three ways of having a "phpmyadmin" like tool for your PHPCR repositories stored in Jackrabbit.
 
-* [phpcr-browser](https://github.com/marmelab/phpcr-browser)
+* [marmelab phpcr-browser](https://github.com/marmelab/phpcr-browser)
 * [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/)
 * [PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser) (abandoned)
 
-The first one is the most easy one to setup. It will enable you to view your repository trees, and dig into each node and property. The second one is a bit more complex to setup, but will give you all the admin power you need, like: 
+`phpcr-browser` is the easiest one to setup. It will enable you to view your repository trees, and dig into each node and property. It is written in PHP (Silex) and JavaScript, and does not allow write or delete operations for now.
+
+`Jackrabbitexplorer` is a bit more complex to setup. It's actually a JCR brower, written in Java, and it only works for Jackrabbit persistence. However, it will give you all the admin power you need, like: 
 
 * Drag and dropping of nodes with subnodes
 * Removing nodes
