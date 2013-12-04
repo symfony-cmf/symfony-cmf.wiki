@@ -1,14 +1,4 @@
-# Shells
-
-* [dantleech phpcr-shell](https://github.com/dantleech/phpcr-shell)
-* [jackrabbit built in cli](http://wiki.apache.org/jackrabbit/InteractiveCommandLine)
-
-## PHPCR-Shell
-
-This is a Symfony2 console application which wraps the standard PHPCR-Util commands in
-an interactive shell.
-
-It is inspired both by the standard MySQL shell and standard filesystem navigation commands (`ls`, `cd`, `mv`, etc).
+There are both web and CLI interfaces for managing repositories.
 
 # Web Interfaces
 
@@ -74,3 +64,15 @@ When running jackrabbit standalone on 8080
 
 ## Screenshots and background details
 See [netvlies blog](http://www.netvlies.nl/blog/techniek-code/phpcr-repository-admin-using-jackrabbitexplorer)
+
+# Shells
+
+* [dantleech phpcr-shell](https://github.com/dantleech/phpcr-shell)
+* [jackrabbit built in cli](http://wiki.apache.org/jackrabbit/InteractiveCommandLine)
+
+## PHPCR-Shell
+
+This is a Symfony2 console application which wraps the standard PHPCR-Util commands in
+an interactive shell.
+
+It is inspired both by the standard MySQL shell and standard filesystem navigation commands (`ls`, `cd`, `mv`, etc).
