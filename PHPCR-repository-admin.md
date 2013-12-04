@@ -1,21 +1,29 @@
 There are currently three ways of having a "phpmyadmin" like tool for your PHPCR repositories stored in Jackrabbit.
 
-* [marmelab phpcr-browser](https://github.com/marmelab/phpcr-browser)
-* [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/)
-* [PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser) (abandoned)
+* [marmelab phpcr-browser](https://github.com/marmelab/phpcr-browser) (php, readonly)
+* [Jackrabbitexplorer](http://code.google.com/p/jackrabbitexplorer/) (java, only for jackrabbit)
+* -[PHPCRBrowser](https://github.com/symfony-cmf/phpcrbrowser)- (deprecated in favor of marmelab phpcr-browser)
 
-`phpcr-browser` is the easiest one to setup. It will enable you to view your repository trees, and dig into each node and property. It is written in PHP (Silex) and JavaScript, and does not allow write or delete operations for now.
+# Marmelab phpcr-browser
 
-`Jackrabbitexplorer` is a bit more complex to setup. It's actually a JCR brower, written in Java, and it only works for Jackrabbit persistence. However, it will give you all the admin power you need, like: 
+This is a Silex application and very simple to set up. It will enable you to view your repository trees, and dig into each node and property. It is written in pure PHP (Silex) and JavaScript. The drawback is that for now, there is no write support, so you can not create, edit or delete nodes and properties.
+
+Setup instructions are found in the [readme of the git repository](https://github.com/marmelab/phpcr-browser).
+
+# Jackrabbitexplorer
+This is a Java application that works with Jackrabbit. The plus is that it will give you all the admin power you need, like: 
 
 * Drag and dropping of nodes with subnodes
 * Removing nodes
 * Editing properties
 * Searching
 
-This manual will focus on setting up the second one, as the first one is already described within the `README.md` of that repository. The second one is based on a modified version of jackrabbitexplorer which works well on PHPCR repositories. Background details can be found [here](http://blog.netvlies.nl/techniek-code/phpcr-repository-admin)
+Currently Jackrabbitexplorer doesnt support viewing weak references (properties are left out). Due to a bug in jackrabbit see https://issues.apache.org/jira/browse/JCR-3260 . As soon as this bug is fixed in a new stable release, the authors promise a new jackrabbitexporer release.
 
-Currently Jackrabbitexplorer doesnt support viewing weak references (properties are left out). Due to a bug in jackrabbit see https://issues.apache.org/jira/browse/JCR-3260 . As soon as this bug is fixed in a new stable release, a new jackrabbitexporer will be published.
+## Setting up jackrabbitexplorer
+
+*This setup guide is based on [this blog post by netvlies](
+http://www.netvlies.nl/blog/techniek-code/phpcr-repository-admin-using-jackrabbitexplorer).*
 
 ## Prerequisites for setting up
 
@@ -51,4 +59,4 @@ When running jackrabbit standalone on 8080
 * RMI URL: http://localhost:8080/rmi
 
 ## Screenshots and background details
-[http://blog.netvlies.nl/techniek-code/phpcr-repository-admin](http://blog.netvlies.nl/techniek-code/phpcr-repository-admin)
+See [netvlies blog](http://www.netvlies.nl/blog/techniek-code/phpcr-repository-admin-using-jackrabbitexplorer)
