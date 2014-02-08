@@ -8,7 +8,7 @@ There are both web and CLI interfaces for managing repositories.
 
 #### Shells
 
-* [dantleech phpcr-shell](https://github.com/dantleech/phpcr-shell)
+* [phpcr-shell](https://github.com/phpcr/phpcr-shell)
 * [jackrabbit built in cli](http://wiki.apache.org/jackrabbit/InteractiveCommandLine)
 
 
