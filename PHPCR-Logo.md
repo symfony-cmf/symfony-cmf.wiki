@@ -4,6 +4,6 @@ If you are interested in designing one send a mail to <a href="mailto:symfony-cm
 
 ### dantleech
 
-The "frame" is supposed to represent a storage framework, the boxes something like "shipping containers". My inkscape skills are not that great :)
+The "frame" is supposed to represent a storage framework, the boxes something like "shipping containers". Just the basic idea. My inkscape skills are not that great :)
 
 ![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/phpcr-logo-daniel.png)
