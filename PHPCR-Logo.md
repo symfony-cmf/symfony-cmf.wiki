@@ -10,4 +10,4 @@ The "frame" is supposed to represent a storage framework, the boxes something li
 
 ### David Romani
 
-![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/phpcr-logo-draft-davidromani.png)
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/PHPCR-logo-draft-davidromani.png)
