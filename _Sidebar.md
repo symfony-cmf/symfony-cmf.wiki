@@ -1,0 +1,3 @@
+- [Release 1.1](https://github.com/symfony-cmf/symfony-cmf/wiki/Release-1.1)
+- [Future Ideas](https://github.com/symfony-cmf/symfony-cmf/wiki/Future-ideas)
+- [Documentation TOC](https://github.com/symfony-cmf/symfony-cmf/wiki/Documentation-TOC-(DRAFT))
