@@ -12,8 +12,10 @@ The "frame" is supposed to represent a storage framework, the boxes something li
 
 ### Two
 
+Supposed to be an elephant, would tidy it up some more.
+
 ![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/phpcr-logo-daniel-2.png)
 
 ### David Romani
 
-![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/phpcr-logo-draft-davidromani.png)
+<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/PHPCR-logo-draft-davidromani.png" width=400 height=492/>
