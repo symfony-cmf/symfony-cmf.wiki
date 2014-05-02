@@ -8,6 +8,8 @@ The "frame" is supposed to represent a storage framework, the boxes something li
 
 ![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/phpcr-logo-daniel.png)
 
+![](https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/phpcr-logo-daniel-2.png)
+
 ### David Romani
 
 <img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/PHPCR-logo-draft-davidromani.png" width=400 height=492/>
