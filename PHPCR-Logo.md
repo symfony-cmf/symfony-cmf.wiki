@@ -26,6 +26,6 @@ Supposed to be an elephant, would tidy it up some more.
 
 ### Seitwerk
 
-<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/seitwerk-colours.jpg"/>
+<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/seitwerk-colours.png"/>
 
-<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/seitwerk-variations.jpg"/>
+<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/seitwerk-variations.png"/>
