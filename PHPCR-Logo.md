@@ -19,3 +19,13 @@ Supposed to be an elephant, would tidy it up some more.
 ### David Romani
 
 <img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/PHPCR-logo-draft-davidromani.png" width=400 height=492/>
+
+### marti-dev
+
+<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/marti-dev.jpg"/>
+
+### Seitwerk
+
+<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/seitwerk-colours.png"/>
+
+<img src="https://raw.github.com/wiki/symfony-cmf/symfony-cmf/images/phpcr-logos/seitwerk-variations.png"/>
