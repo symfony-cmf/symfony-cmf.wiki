@@ -1,2 +1,1 @@
 - [Future Ideas](https://github.com/symfony-cmf/symfony-cmf/wiki/Future-ideas)
-- [Documentation TOC](https://github.com/symfony-cmf/symfony-cmf/wiki/Documentation-TOC-(DRAFT))
