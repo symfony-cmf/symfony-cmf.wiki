@@ -1,5 +1,6 @@
 * Please try to add github issue links to your points where they exist
 * Remove things that are on a Release x.y page or that got implemented
+* See also [[Feature brainstorming]]
 
 # Bundle improvements
 
