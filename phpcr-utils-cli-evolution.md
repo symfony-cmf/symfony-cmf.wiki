@@ -1,1 +1,0 @@
-Moved to https://github.com/phpcr/phpcr-shell/wiki/UI-Improvements
