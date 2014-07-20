@@ -10,7 +10,7 @@ a CMS.
 The subject of the tutorial will be something like a job website, a blog or a forum.
 
 The tutorial will be abstracted into *blocks*, for example there could be a block called
-**Routing and Menu**. The user could then choose to follow the "Combined Menu and Routing" path or 
+**Routing and Menu**. The user could then choose to follow the **Combined Menu and Routing** path or 
 **Separate Menu and Routing**.
 
 Each block can then further be broken down, e.g. **Separate Menu and Routing** would be have a
