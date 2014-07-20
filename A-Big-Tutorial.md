@@ -33,4 +33,10 @@ would assume that the application was in the state according to this path.
 
 The user would be responsible for translating the instructions appropriately if they have choosen an "alternative path".
 
+Testing
+-------
 
+It would be ideal to be able to automatically test the instructions given in the tutorial.
+
+This could be done by adding some custom markup to the Sphinx documentation and having some
+sort of client which could parse the documentation and execute the steps.
