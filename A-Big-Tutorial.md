@@ -16,6 +16,8 @@ The tutorial will be abstracted into *blocks*, for example there could be a bloc
 Each block can then further be broken down, e.g. **Separate Menu and Routing** would be have a
 path for **Routing Auto** and a path for **Manual Routing**.
 
+![structured_tutorial](https://cloud.githubusercontent.com/assets/530801/3637673/8a1be8f4-1018-11e4-98d3-c0c3134b5e5c.png)
+
 Maintaining consistency
 -----------------------
 
