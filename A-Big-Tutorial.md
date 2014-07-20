@@ -1,4 +1,3 @@
-
 The Idea
 --------
 
@@ -20,12 +19,16 @@ path for **Routing Auto** and a path for **Manual Routing**.
 Maintaining consistency
 -----------------------
 
-It would be ideal for each "block" to be treated as a black box - i.e. no matter which path a user
+It would be ideal for each block to be treated as a black box - i.e. no matter which path a user
 takes, the state of the application would look the same after the user has completed a block. This
 would enable subsequent blocks to make assumptions about the state of the application.
 
-But this probably would not be possible, in which case we should define a "Primary Path" and each block
-would assume that the application was in the state according to this path. The user would be responsible
-for translating the instructions appropriately if they have choosen an "alternative path".
-the user chooses an alternative path, they would have to adapt they're code accordingly.
+The Primary Path
+----------------
+
+But this probably would not be possible, in which case we should define a *Primary Path* and each block
+would assume that the application was in the state according to this path.
+
+The user would be responsible for translating the instructions appropriately if they have choosen an "alternative path".
+
 
