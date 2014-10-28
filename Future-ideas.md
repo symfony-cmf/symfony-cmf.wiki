@@ -45,10 +45,6 @@ Finish grouped admin list and implement it for the block and maybe the media bun
 
 https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/pull/141
 
-### Sonata Admin support for editing of mutable arrays
-
-Phpcr inherintly supports the concept of arrays (associative and non) on documents. Currently there is not a good way to allow users to edit these arrays for associative arrays so they can specify the keys. This would be helpful for the MenuNode::routeParameters field as it is an assoc array and there is no way to modify it through the front end currently. This issue really applies to Symfony 2 forms in general and Sonata Admin in general. https://github.com/symfony-cmf/MenuBundle/issues/143
-
 ### Versioning
 
 * linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit and phpcr-odm supports it)
@@ -75,20 +71,6 @@ http://stackoverflow.com/questions/14315031/best-way-to-implements-a-tag-based-s
 
 Another cool feature for 1.1 would be to revive the support for http://wiki.iks-project.eu/index.php/Stanbol
 
-## SeoPage models
-
-Currently the recommendation for seo on CMF is to use Sonata Seo. This requires a lot of manual code to actually set the title, keywords/descriptions, etc. for pages and any other entities/models in the system that should contain meta information. Perhaps we can create a SeoPage or MetaInfo entity/model with...
-
-1. Title
-2. Keywords
-3. Description
-4. Checkbox as to whether the title should be used as is or whether we should append parent element titles
-5. Extras (array field containing key => value of additional metas such as og:site_name)
-
-We could also include an Admin class for managing a SeoPage, mappings for both ORM and Phpcr. This would allow you to add meta info to any entity/model. It would be great if the extras were configurable so you could add/remove extras by updating the config and they would show up in the form (since meta information is volatile and one site may require metas another doesnt).
-
-We could provide a MetaReferrerInterface which pages could implement with a method getMeta. A request listener could then take care of pulling the metas off the item and using the Sonata Seo Bundle to set the title and metas.
-
 # PHPCR-ODM
 
 ## One to one mapping between node-type and document
@@ -101,14 +83,6 @@ I think a one-to-one mapping between node type and document would have huge bene
 ## Content deployment
 
 # Jackalope
-
-## generic PHPCR UI app
-
-A PHPCR browser to manage nodes and properties.
-
-## PSR-3 (logging) support for Jackalope
-
-To finally have a data collector for the web profiler
 
 ## indexing into ElasticSearch for Jackalope
 
