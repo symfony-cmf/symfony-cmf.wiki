@@ -37,6 +37,20 @@ See this PR https://github.com/symfony-cmf/MediaBundle/pull/50
 
 Work on the SonataMediaBundle to integrate it with the CmfMediaBundle for phpcr (rmsint)
 
+## Seo
+
+### Sitemap
+
+Creation of a sitemap in different formats based on cmf routes and its content
+https://github.com/symfony-cmf/SeoBundle/issues/132. 
+
+### ErrorHandling
+
+Finish (just a merge) ErrorHandling 
+suggestions of routes https://github.com/symfony-cmf/SeoBundle/issues/1
+
+And some smaller improvements.
+
 ## Sonata Admin
 
 ### Grouped Admins
@@ -48,6 +62,10 @@ https://github.com/sonata-project/SonataDoctrinePhpcrAdminBundle/pull/141
 ### Versioning
 
 * linear versioning control in admin backend (the phpcr level is implemented in jackalope-jackrabbit and phpcr-odm supports it)
+
+### Common Features for all implementations
+
+Make all admin implementations more equal to increase maintainability, move code duplications to the AdminBundle.
 
 # Cross-bundle improvements
 
