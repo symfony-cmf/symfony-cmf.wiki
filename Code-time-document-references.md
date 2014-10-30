@@ -14,10 +14,25 @@ Structural nodes are Documents which, after being created, are locked from being
 
 If a Structural Document is not found, then an Exception should be thrown.
 
+e.g.
+
+````php
+<?php
+
+/**
+ * @ODM\Document(structural=true)
+ */
+class FooDocument
+{
+}
+````
+
+These documents could be created with **Repository Initializers**.
+
 ### Advantages
 
-- The internal document structure is maintained throughout the lifetime of the application
-- Other components are agnostic to this feature
+- The internal document structure of the CMS is maintained throughout the lifetime of the application
+- Other components (CmfMenuBundle, RoutingBundle) are agnostic to this feature
 
 ### Problems
 
