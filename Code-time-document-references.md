@@ -14,9 +14,18 @@ Structural nodes are Documents which, after being created, are locked from being
 
 If a Structural Document is not found, then an Exception should be thrown.
 
+### Advantages
+
+- The internal document structure is maintained throughout the lifetime of the application
+- Other components are agnostic to this feature
+
+### Problems
+
+- Multi site / context (see below)
+
 ## Roles
 
-Roles would allow the developer 
+Roles would allow the developer to reference documents with a static name, e.g.:
 
 ````
 {{ path('@privacy_policy') }}
@@ -26,3 +35,17 @@ Roles would allow the developer
 {{ knp_menu('@main_menu') }}
 ````
 
+### Problems
+
+- The internal structure of the website can still be changed (or is that a feature?)
+- Multi site / context (see below)
+- Other components need to be aware of this feature (e.g. CmfMenuBundle, RoutingBundle)
+
+## Multisite problem
+
+Both of the solutions above will not work in a multisite/context setup.
+
+But I think this is a general problem which could be solved by introducing a `scope` which
+could, for example, automatically limit Document queries to a subtree.
+
+So I don't think this is necessarily a problem
