@@ -27,7 +27,7 @@ class FooDocument
 }
 ````
 
-These documents could be created with **Repository Initializers**.
+These documents could be created with **Repository Initializers**, at the PHPCR level such Nodes could have a `phpcr:locked` mixin or somesuch.
 
 ### Advantages
 
