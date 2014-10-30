@@ -70,6 +70,8 @@ Assigning roles could be achieved either by:
         - menu: 1234-1234-1234-1236
 ````
 
+The 2nd solution is the cleanest as it would be impossible to have duplicate roles.
+
 ## Multisite problem
 
 Both of the solutions above will not work in a multisite/context setup.
