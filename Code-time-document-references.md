@@ -55,6 +55,20 @@ Roles would allow the developer to reference documents with a static name, e.g.:
 - The internal structure of the website can still be changed (or is that a feature?)
 - Multi site / context (see below)
 - Other components need to be aware of this feature (e.g. CmfMenuBundle, RoutingBundle)
+- How to assign the roles.
+
+Assigning roles could be achieved either by:
+
+a) Assinging a property to the node with the "role". (and searching for and removing the property from any previous node with that role or
+b) Having a central "configuration" document/node (f.e. `/cms`) which contains the roles, e.g.
+
+````
+/cms
+    + roles/ [cmf:role]
+        - privacy_policy: 1234-1234-1234-1234
+        - footer: 1234-1234-1234-1235
+        - menu: 1234-1234-1234-1236
+````
 
 ## Multisite problem
 
