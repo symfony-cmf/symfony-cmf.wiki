@@ -59,7 +59,7 @@ Roles would allow the developer to reference documents with a static name, e.g.:
 
 Assigning roles could be achieved either by:
 
-1. Assinging a property to the node with the "role". (and searching for and removing the property from any previous node with that role or
+1. Assigning a property to the node with the "role". (and searching for and removing the property from any previous node with that role) or...
 2. Having a central "configuration" document/node (f.e. `/cms`) which contains the roles, e.g.
 
 ````
