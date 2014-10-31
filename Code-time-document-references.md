@@ -6,6 +6,30 @@ When developing a CMS implementation the developer should not be coding to data 
 
 Currently it is necessary to hard code paths to documents. The problem is that these paths may change during the lifetime of the application, causing the application to fail.
 
+## Use cases
+
+### Rendering a menu
+
+Rendering a certain menu from a TWIG template
+
+````jinja
+{{ knp_menu_render('main')
+````
+
+When the above TWIG function is called, the `main` node will be expected to exist at `/<path-to-menu-base>/main`. If the `main` node does not exist then the application will not display the menu - but this is not good behavior as this is surely not the developers intention.
+
+### Linking to a certain page
+
+The site requires certain pages to exist and be linkable from a TWIG template:
+
+````jinja
+<div class="footer">
+    <a href="{{ path('/path/to/contents/privacy-terms') }}">Privacy</a>
+</div>
+````
+
+Here we reference the content document containing the "Privacy terms". The problem is that the path to this document is mutable. If the user changes the path of this document the application will explode.
+
 ## Solutions
 
 ### Structural nodes
