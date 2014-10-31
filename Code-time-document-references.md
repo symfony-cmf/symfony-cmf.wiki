@@ -81,6 +81,8 @@ Roles would allow the developer to reference documents with a static name, e.g.:
 - Other components need to be aware of this feature (e.g. CmfMenuBundle, RoutingBundle)
 - How to assign the roles.
 
+### Role Assignation
+
 Assigning roles could be achieved either by:
 
 1. Assigning a property to the node with the "role". (and searching for and removing the property from any previous node with that role) or...
