@@ -1,4 +1,4 @@
-For now, this page just collects ideas and links to issues that are about a version 2.0
+This will not happen very soon! But we start to collect ideas and links to issues that involve radical BC breaks and need to wait for 2.0. (A comprehensive upgrade guide will be provided, of course)
 
 See also [[Future ideas]] for some older discussion what could be done.
 
