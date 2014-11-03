@@ -1,5 +1,3 @@
-Almost exactly a year since the last IRC meeting..
-
 # Agenda:
 
 * CMF next step: What, priorization and who?
