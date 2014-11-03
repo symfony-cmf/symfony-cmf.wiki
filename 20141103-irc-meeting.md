@@ -1,3 +1,5 @@
+IRC meeting at freenode, in the #symfony-cmf channel.
+
 # Agenda:
 
 * CMF next step: What, priorization and who?
