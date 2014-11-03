@@ -1,4 +1,6 @@
-IRC meeting at freenode, in the #symfony-cmf channel.
+This IRC meeting will be held at 20:00 CET, in the #symfony-cmf channel on freenode.
+
+The topic will be the next steps for the CMF
 
 # Agenda:
 
