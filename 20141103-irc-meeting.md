@@ -14,6 +14,7 @@ The topic will be the next steps for the CMF
 * Document "roles", e.g. `knp_menu('@main_menu')`, `path('@privacy_police')`. See [this discussion](https://github.com/symfony-cmf/MenuBundle/issues/213#issuecomment-60997510)
 * Improving admin experience: GUI, available features for the admin, removing useless settings, etc. (wouterj)
 * Reorganizing the docs (using the best practices?) (wouterj)
+* Creating bridges for implementations (wouterj)
 
 
 See also [this email discussion](https://groups.google.com/forum/#!topic/symfony-cmf-devs/1Spfaj7MZSM)
