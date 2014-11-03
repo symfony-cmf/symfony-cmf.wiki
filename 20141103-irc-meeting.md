@@ -8,6 +8,7 @@ Almost exactly a year since the last IRC meeting..
 * CmfTreeUiBundle (dtl)
 * PHPCR-ODM node type integration (dtl)
 * Admin GUI - SonataAdmin and other (ng-admin)?
+* Roles, Context and Multisite (dtl)
 * Document "roles", e.g. `knp_menu('@main_menu')`, `path('@privacy_police')`. See [this discussion](https://github.com/symfony-cmf/MenuBundle/issues/213#issuecomment-60997510)
 
 
