@@ -5,7 +5,7 @@ The topic will be the next steps for the CMF
 # Agenda:
 
 * CMF next step: What, priorization and who?
-  * **Jackalope 2.0** (dtl, WouterJ)
+  * *Jackalope 2.0* (dtl, WouterJ)
   * CmfTreeUiBundle (dtl)
   * PHPCR-ODM node type integration (dtl)
   * ORM support for all core bundles
