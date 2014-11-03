@@ -9,8 +9,9 @@ The topic will be the next steps for the CMF
 * Jackalope 2.0 (dtl, WouterJ)
 * CmfTreeUiBundle (dtl)
 * PHPCR-ODM node type integration (dtl)
-* Roles, Context and Multisite (dtl)
-* Document "roles", e.g. `knp_menu('@main_menu')`, `path('@privacy_police')`. See [this discussion](https://github.com/symfony-cmf/MenuBundle/issues/213#issuecomment-60997510)
+* Roles
+  * Document "roles", e.g. `knp_menu('@main_menu')`, `path('@privacy_police')`. See [this discussion](https://github.com/symfony-cmf/MenuBundle/issues/213#issuecomment-60997510)
+  * Context and Multisite (dtl)
 * Improving admin experience: GUI, available features for the admin, removing useless settings, etc. (wouterJ, ElectricMaxxx)
 * Reorganizing the docs (using the best practices?) (wouterj)
 * Creating bridges for implementations (wouterj)
