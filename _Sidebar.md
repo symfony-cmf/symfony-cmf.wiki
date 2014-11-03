@@ -1,1 +1,2 @@
 - [Future Ideas](https://github.com/symfony-cmf/symfony-cmf/wiki/Future-ideas)
+- [Release 1.3](https://github.com/symfony-cmf/symfony-cmf/wiki/Release-1.3)
