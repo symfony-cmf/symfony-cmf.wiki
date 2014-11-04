@@ -36,4 +36,9 @@ Integrate into the CMF https://github.com/symfony-cmf/symfony-cmf/issues/211
 
 ## REST write support
 
-This would open the road for things like marmelab/admin-ng
+Unify the ContentBundle / CreateBundle REST support, so that we can read/write/delete any content based on the actual routing structure.
+
+Furthermore look into providing a generic REST API on top of PHPCR (potentially based on Jackrabbit Oak's REST API). Also look into SyliusResourceBundle, Marmelab PHPCR-API and other related projects.
+
+This would open the road for things like marmelab/admin-ng.
+
