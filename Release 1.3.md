@@ -2,6 +2,8 @@ See http://cmf.davidbu.ch/ for an overview of open issues.
 
 Tentative release plan: Feature freeze and alpha end of december, 1.3 release end of january.
 
+An important event will be the CMF hackathon in Würzburg, most likely 12/13 december.
+
 ## Jackalope
 
 We hope to wrap up Jackalope 1.2 soon.
