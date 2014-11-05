@@ -2,7 +2,7 @@ This IRC meeting will be held at 20:00 CET, in the #symfony-cmf channel on freen
 
 The topic will be the next steps for the CMF
 
-*Sprint plan for 1.3 is at [[Release 1.3]]*
+*Sprint plan that resulted from this IRC meeting is at [[Release 1.3]]*
 
 # Agenda:
 
