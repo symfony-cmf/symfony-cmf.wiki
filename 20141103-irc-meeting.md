@@ -45,7 +45,7 @@ Full transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2014-11-03%2
 - dbu: we have many ideas what could be done. but of course it all takes people to implement them
     - general agreement that we should choose high priority tickets and do them. 
       woutrej: less features more fixing things.
-    - dbu: because its hard we shouldnt stop trying
+    - dbu: just because its hard to focus on timely release we shouldnt stop trying
 
 - dbu proposes we each pick a topic from the agenda and explain why it should be a priority
 - electric max steps forward
@@ -61,16 +61,17 @@ Full transcription: http://irclog.codelabs.nl/view/symfony-cmf?from=2014-11-03%2
 - Lukas talks about improving Jackalope
 - lsmith: i wish we could push oak support .. but right now it seems oak doesnt out of the box have the apis .. and getting the  old apis requires too much java foo
   - proposes that we invest time in REST support both for the "CMF" content/route documents and PHPCR.
+- dbu: FOSHttpCacheBundle integration into cmf.
 
-- -- everybody has had their turn --
+- -- everybody had had their turn --
 - Dbu proposes that we do not concentrate on the remaining topics.
 - talk of KnpMenu2.0 -- already an open pull request for that.
 - General agreement that we should not invest time now in TreeUiBundle but instead focus on improving the existing TreeBrowserBundle as
   part of the proposed admin UX improvements
-- dbu thinks there are "low handling fruits" in Sonata but we should look into other solitions, e.g. Kunstmaan, ng-admin
-- ElextricMaxx announces CMF hackday sometime in early January in Würzburg
+- dbu thinks there are "low handling fruits" in Sonata we should do, but we should also look into other solitions, e.g. Kunstmaan, ng-admin
+- ElextricMaxx announces CMF hackday in Würzburg => is going to take place 12/13th december
   - WouterJ proposes that we could profit from the Symfony DX hackdays
-  - also that we could have a dual IRC/physical meetup
+  - also that we could have a dual IRC/physical hackday
 
 - Dantleech talks about Jackalope 2.0
   - Basically tidy up the Transport and move things up from Jackalope FS / Doctrine-Dbal implementations
