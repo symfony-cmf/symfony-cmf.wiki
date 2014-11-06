@@ -23,10 +23,6 @@ The initial use case for this is being able to insert wiki-style links in your d
 
 It would be great to have a simple way to allow users to hook into the current ContentAwareProvider which provides menus from PHPCR so that they could embed menu nodes that contained a reference to a service id which would provide the menu. In other words, you could have a Projects MenuNode of a special type MenuServiceProviderNode which had a getMenuServiceProviderId method that the ContentAwareProvider (or another provider) would use to get from the service from the container and build a menu to be inserted at that spot. Discussion at https://github.com/symfony-cmf/MenuBundle/issues/138
 
-### KnpMenu 2.0
-
-Once this is out, we need to update this bundle to adapt to it.
-
 ## Media
 
 ### Split out Media component
@@ -90,6 +86,15 @@ http://stackoverflow.com/questions/14315031/best-way-to-implements-a-tag-based-s
 Another cool feature for 1.1 would be to revive the support for http://wiki.iks-project.eu/index.php/Stanbol
 
 # PHPCR-ODM
+
+## Integration with ORM and other object-mapper systems
+
+We should be able to link doctrine entities, mongo/couch documents or also non-doctrine things with adapters. There have been a bunch of half-finished efforts for this:
+
+* https://github.com/ElectricMaxxx/DoctrineOrmOdmAdapter
+* https://github.com/hacfi/ObjectBridgeBundle
+* https://github.com/netvlies/DoctrineBridgeBundle
+* https://github.com/Atlantic18/DoctrineExtensions/blob/master/lib/Gedmo/References/ReferencesListener.php
 
 ## One to one mapping between node-type and document
 
