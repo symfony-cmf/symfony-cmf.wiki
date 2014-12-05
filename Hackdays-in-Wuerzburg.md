@@ -20,3 +20,9 @@ The timetable is relativly flexible.
 - 12:00 - 13:00 Lunch/Pizza
 - 13:00 - 18:00 Working
 - 18:00 - 18:30 Conclusion
+
+## Registered Guys
+
+Both days: Lukas, David, Dan, Max, Marco Pivetta, Marco Jantke
+
+One Day: Christoph Hautzinger (Fr.) 
