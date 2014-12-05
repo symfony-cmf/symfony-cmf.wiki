@@ -5,7 +5,7 @@ Gneisenaustraße 10/11
 
 ## Topics
 
-The Symfony2 CMF, particularly [Release-1.3]
+The Symfony2 CMF, particularly [[Release-1.3]]
 
 ## Timetable:
 
