@@ -10,7 +10,8 @@ The timetable is relativly flexible.
 ### Friday 12. of Dec.
 
 - 14:00 - 15:00 Finding/Grooming
-- 15:00 - 18/19:00 Working on Tasks
+- 15:00 - 18:30 Working on Tasks
+- from 18:30 Finding a place for a dinner
 
 ### Saturday 12. of Dec. 
 
