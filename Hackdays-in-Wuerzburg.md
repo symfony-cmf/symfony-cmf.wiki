@@ -23,6 +23,6 @@ The timetable is relativly flexible.
 
 ## Registered Guys
 
-Both days: Lukas, David, Dan, Max, Marco Pivetta, Marco Jantke
+Both days: Lukas, David, Dan, Max, Marco Pivetta, Marco Jantke, Steven Klar
 
 One Day: Christoph Hautzinger (Fr.) 
