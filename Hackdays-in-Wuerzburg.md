@@ -5,7 +5,7 @@ Gneisenaustraße 10/11
 
 ## Timetable:
 
-The timetable is relativly flexible.
+The timetable is flexible but should give you a rough idea.
 
 ### Friday 12. of Dec.
 
