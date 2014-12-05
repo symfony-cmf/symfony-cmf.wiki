@@ -1,4 +1,4 @@
-## Loacation
+## Location
 Mayflower GmbH
 Gneisenaustraße 10/11
 97074 Würzburg
