@@ -17,7 +17,7 @@ The Symfony2 CMF, particularly [[Release-1.3]]
 - 15:00 - 18:30 Working on Tasks
 - from 18:30 Finding a place for a dinner
 
-**Saturday 12. of Dec.**
+**Saturday 13. of Dec.**
 
 - 08:00 - 09:00 Grooming
 - 09:00 - 12:00 Working
