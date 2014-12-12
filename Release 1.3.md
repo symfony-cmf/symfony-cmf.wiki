@@ -31,8 +31,9 @@ dtl: As said I hinted in the meeting I think we can fix this through the introdu
 
 ## SeoBundle
 
-Error handling: https://github.com/symfony-cmf/SeoBundle/pull/192
-XML Sitemap: https://github.com/symfony-cmf/SeoBundle/issues/132
+(/) Error handling: https://github.com/symfony-cmf/SeoBundle/pull/192
+
+XML Sitemap: https://github.com/symfony-cmf/SeoBundle/pull/196
 
 ## FOSHttpCacheBundle 
 
@@ -42,7 +43,7 @@ Integrate into the CMF https://github.com/symfony-cmf/symfony-cmf/issues/211
 
 Unify the ContentBundle / CreateBundle REST support, so that we can read/write/delete any content based on the actual routing structure.
 
-Furthermore look into providing a generic REST API on top of PHPCR (potentially based on Jackrabbit Oak's REST API). Also look into SyliusResourceBundle, Marmelab PHPCR-API and other related projects.
+Furthermore look into providing a generic REST API on top of PHPCR (potentially based on Jackrabbit Oak's REST API). Also look into [SyliusResourceBundle](https://github.com/Sylius/Sylius/pull/2066/), Marmelab PHPCR-API and other related projects.
 
 This would open the road for things like marmelab/admin-ng.
 
