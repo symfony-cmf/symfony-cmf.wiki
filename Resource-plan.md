@@ -1,4 +1,5 @@
 - [ ] Implement API doc bundle
+- [ ] Implement router listener to transform HTML response to JSON response
 - [ ] Implement Puli filesystem
 - [ ] Add Hateoas provider to SonataAdminBundle
   - [ ] Make PR to BlazingaHateoasBundle to add provider registration pass
