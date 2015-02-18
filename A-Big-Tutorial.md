@@ -4,7 +4,7 @@ The Idea
 The idea is that there is a single tutorial with the aim of producing a CMS. This tutorial would
 cover all aspects of the Symfony CMF.
 
-The turtorial will always start with "Creating a new project" and end with the user having created
+The tutorial will always start with "Creating a new project" and end with the user having created
 a CMS.
 
 The subject of the tutorial will be something like a job website, a blog or a forum.
