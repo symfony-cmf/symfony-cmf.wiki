@@ -17,6 +17,22 @@ The initial use case for this is being able to insert wiki-style links in your d
 * linear workflow: draft, ready, published, archived... (we have a basic publish workflow solution in CoreBundle)
   * page preview of drafts with access control
 
+## Content
+
+### Referencing content from templates
+
+The integration between code / templates and dynamic content is a difficult problem that is not addressed by the cmf so far. See https://github.com/symfony-cmf/symfony-cmf/issues/212 for the discussion.
+
+dtl: As said I hinted in the meeting I think we can fix this through the introduction of a bigger feature i.e. site "contexts" and "resource location". Which would be a major feature and would kill not a few birds with one stone including Multi-site, centralized base-path management Referencing and resources with static identifiers.
+
+## REST write support
+
+Unify the ContentBundle / CreateBundle REST support, so that we can read/write/delete any content based on the actual routing structure.
+
+Furthermore look into providing a generic REST API on top of PHPCR (potentially based on Jackrabbit Oak's REST API). Also look into [SyliusResourceBundle](https://github.com/Sylius/Sylius/pull/2066/), Marmelab PHPCR-API and other related projects.
+
+This would open the road for things like marmelab/admin-ng.
+
 ## Media
 
 ### Split out Media component
@@ -33,13 +49,6 @@ Work on the SonataMediaBundle to integrate it with the CmfMediaBundle for phpcr 
 
 Creation of a sitemap in different formats based on cmf routes and its content
 https://github.com/symfony-cmf/SeoBundle/issues/132. 
-
-### ErrorHandling
-
-Finish (just a merge) ErrorHandling 
-suggestions of routes https://github.com/symfony-cmf/SeoBundle/issues/1
-
-And some smaller improvements.
 
 ## Sonata Admin
 
