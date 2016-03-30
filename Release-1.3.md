@@ -4,7 +4,8 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * [x] jackalope and doctrine
 
 # ready
-* [ ] Testing
+* Testing
+* Slugifier API
 
 # almost there
 * [x] slugifier: https://github.com/symfony-cmf/slugifier-api/pull/2
