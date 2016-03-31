@@ -2,10 +2,10 @@ Status of release for 1.3 (resp. 1.4 for routing)
 
 # released
 * [x] jackalope and doctrine
+* [x] https://github.com/symfony-cmf/slugifier-api/releases/tag/1.0.0
 
 # ready
 * Testing
-* Slugifier API
 
 # almost there
 * [x] slugifier: https://github.com/symfony-cmf/slugifier-api/pull/2
