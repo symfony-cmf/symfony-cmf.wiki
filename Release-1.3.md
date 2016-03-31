@@ -5,6 +5,7 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * [x] https://github.com/symfony-cmf/slugifier-api/releases/tag/1.0.0
 * [x] https://github.com/symfony-cmf/Testing/releases/tag/1.3.0
 * [x] https://github.com/symfony-cmf/Routing/releases/tag/1.4.0
+* [x] https://github.com/symfony-cmf/SimpleCmsBundle/releases/tag/1.3.0
 
 # ready
 
@@ -14,7 +15,6 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * [ ] content-bundle: adjust to Testing 1.3 stable
 * [ ] block-bundle: adjust composer.json to Testing 1.3 stable
 * [ ] media-bundle: adjust to Testing 1.3 stable
-* [ ] simple-cms-bundle: https://github.com/symfony-cmf/SimpleCmsBundle/pull/156
 * [ ] seo-bundle: adjust to Testing 1.3 stable
 * [ ] routing-auto: make a decision for https://github.com/symfony-cmf/RoutingAuto/issues/52. It can be fixed now without having to provide a BC layer (as it was not yet included in a stable release). Fixing it after the stable release would make things more difficult.
 * [ ] routing-auto-bundle: fix https://github.com/symfony-cmf/RoutingAutoBundle/issues/179
