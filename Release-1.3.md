@@ -15,9 +15,9 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * [x] https://github.com/symfony-cmf/TreeBrowserBundle/releases/tag/1.2.0
 * [x] https://github.com/symfony-cmf/symfony-cmf/releases/tag/1.3.0
 * [x] https://github.com/symfony-cmf/RoutingAuto/releases/tag/1.1.0
+* [x] https://github.com/symfony-cmf/RoutingAutoBundle/releases/tag/1.1.0
 
 # almost there
-* [ ] routing-auto-bundle: fix https://github.com/symfony-cmf/RoutingAutoBundle/issues/179
 * [ ] seo-bundle: adjust to Testing 1.3 stable https://github.com/symfony-cmf/SeoBundle/pull/277
 
 # standard edition
