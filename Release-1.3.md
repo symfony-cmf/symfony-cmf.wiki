@@ -4,6 +4,7 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * [x] jackalope and doctrine
 * [x] https://github.com/symfony-cmf/slugifier-api/releases/tag/1.0.0
 * [x] https://github.com/symfony-cmf/Testing/releases/tag/1.3.0
+* [x] https://github.com/symfony-cmf/CoreBundle/releases/tag/1.3.0
 * [x] https://github.com/symfony-cmf/Routing/releases/tag/1.4.0
 * [x] https://github.com/symfony-cmf/RoutingBundle/releases/tag/1.4.0
 * [x] https://github.com/symfony-cmf/SimpleCmsBundle/releases/tag/1.3.0
@@ -11,7 +12,6 @@ Status of release for 1.3 (resp. 1.4 for routing)
 # ready
 
 # almost there
-* [ ] CoreBundle: adjust to slugifier stable release 1.0
 * [ ] content-bundle: adjust to Testing 1.3 stable
 * [ ] block-bundle: adjust composer.json to Testing 1.3 stable
 * [ ] media-bundle: adjust to Testing 1.3 stable
