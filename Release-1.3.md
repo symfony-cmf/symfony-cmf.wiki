@@ -9,7 +9,7 @@ Status of release for 1.3 (resp. 1.4 for routing)
 
 # almost there
 * [ ] CoreBundle: adjust to slugifier stable release 1.0
-* [ ] Routing: adjust composer.json to Testing 1.3. do we care about https://github.com/symfony-cmf/Routing/blob/master/composer.json#L25 ?
+* [ ] Routing: adjust composer.json to Testing 1.3.
 * [ ] RoutingBundle: adjust composer.json to Routing 1.4 and Testing 1.3 stable
 * [ ] content-bundle: adjust to Testing 1.3 stable
 * [ ] block-bundle: adjust composer.json to Testing 1.3 stable
