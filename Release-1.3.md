@@ -8,7 +8,6 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * Testing
 
 # almost there
-* [x] slugifier: https://github.com/symfony-cmf/slugifier-api/pull/2
 * [ ] CoreBundle: adjust to slugifier stable release 1.0
 * [ ] Routing: adjust composer.json to Testing 1.3. do we care about https://github.com/symfony-cmf/Routing/blob/master/composer.json#L25 ?
 * [ ] RoutingBundle: adjust composer.json to Routing 1.4 and Testing 1.3 stable
