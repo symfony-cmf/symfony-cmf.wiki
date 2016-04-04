@@ -16,12 +16,10 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * [x] https://github.com/symfony-cmf/symfony-cmf/releases/tag/1.3.0
 * [x] https://github.com/symfony-cmf/RoutingAuto/releases/tag/1.1.0
 * [x] https://github.com/symfony-cmf/RoutingAutoBundle/releases/tag/1.1.0
+* [x] https://github.com/symfony-cmf/SeoBundle/releases/tag/1.2.0
 
 * [x] https://github.com/symfony-cmf/standard-edition/releases/tag/1.3.0
 
-# almost there
-* [ ] seo-bundle: adjust to Testing 1.3 stable https://github.com/symfony-cmf/SeoBundle/pull/277
-
 # sandbox
 * [x] we need to fix up SonataTranslationBundle to work with the current sonata and symfony 2.* versions
-* [ ] tag stable releases of all bundles used
+* [x] tag stable releases of all bundles used
