@@ -19,7 +19,4 @@ Status of release for 1.3 (resp. 1.4 for routing)
 * [x] https://github.com/symfony-cmf/SeoBundle/releases/tag/1.2.0
 
 * [x] https://github.com/symfony-cmf/standard-edition/releases/tag/1.3.0
-
-# sandbox
-* [x] we need to fix up SonataTranslationBundle to work with the current sonata and symfony 2.* versions
-* [x] tag stable releases of all bundles used
+* [x] https://github.com/symfony-cmf/cmf-sandbox/releases/tag/1.3.0
