@@ -9,7 +9,12 @@ Check with symfony 3 and see if there are BC breaks we need to do and stop worki
 ## Unbundling Sonata Admin
 
 Move all sonata admins into one common bundle so that the feature bundles do not contain sonata things.
+Each bundle should provide symfony form types instead, useful for general purpose and making the sonata admin things trivial to build.
 
 ## Weed out deprecated stuff
 
 Hunt down everything deprecated and remove it.
+
+## Abandon unused Bundles
+
+We should try to cut down on the number of bundles we support, to allow us to focus better. If new people turn up and volunteer to maintain something we can't maintain anymore, all the better.
