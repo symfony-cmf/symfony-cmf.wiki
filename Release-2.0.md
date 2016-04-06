@@ -4,7 +4,7 @@ See also [[Future ideas]] for some older discussion what could be done.
 
 ## Symfony 3.x support
 
-Check with symfony 3 and see if there are BC breaks we need to do and stop working with symfony 2.x
+Bundles should target Symfony 3 and 2.8. If possible (without BC layers), supporting 2.7 should be included as well.
 
 ## Unbundling Sonata Admin
 
