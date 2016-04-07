@@ -1,3 +1,5 @@
+We miss a PSR for slugifiers. In the meantime, we created https://github.com/symfony-cmf/slugifier-api/ to have a general interface for slugifiers.
+
 Slugifier implementations
 =========================
 
