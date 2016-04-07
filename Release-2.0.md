@@ -1,4 +1,4 @@
-This will not happen very soon! But we start to collect ideas and links to issues that involve radical BC breaks and need to wait for 2.0. (A comprehensive upgrade guide will be provided, of course)
+2.0 is the chance to clean out legacy code or even do radical BC breaks where we need them. (A comprehensive upgrade guide will be provided, of course)
 
 See also [[Future ideas]] for some older discussion what could be done.
 
@@ -6,7 +6,7 @@ See also [[Future ideas]] for some older discussion what could be done.
 
 Bundles should target Symfony 3 and 2.8. If possible (without BC layers), supporting 2.7 should be included as well.
 
-## Unbundling Sonata Admin
+## Unbundling Sonata Admin + Provide Form Types for CMF Models
 
 Move all sonata admins into one common bundle so that the feature bundles do not contain sonata things.
 Each bundle should provide symfony form types instead, useful for general purpose and making the sonata admin things trivial to build.
