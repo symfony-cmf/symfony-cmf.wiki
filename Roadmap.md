@@ -4,7 +4,8 @@ We release every 6 months, about one month after Symfony core did its release. S
 
 ## Release Planning
 
-* [[Release 1.3]]
+* [[Release 2.0]] (planned): October 2016
+* [[Release 1.3]]: 2.4.2016
 * Release 1.2: 14.10.2015
 * Release 1.1: 14.5.2014
 * Release 1.0: 14.10.2013
