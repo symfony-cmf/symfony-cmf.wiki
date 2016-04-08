@@ -11,19 +11,19 @@ Package             Lead Maintainer
 *Bundles*
 ----------------------------------------
 BlockBundle         
-CoreBundle          
+CoreBundle          David (@dbu)
 ContentBundle       
 CreateBundle        Wouter (@WouterJ)
 MenuBundle          
 ResourceBundle      
 ResourceRestBundle  
-RoutingBundle       
+RoutingBundle       David (@dbu)
 RoutingAutoBundle   Dan (@dantleech)
 SeoBundle           
 TreeBrowserBundle   Wouter (@WouterJ)
 *Components*
 ----------------------------------------
-Routing             
+Routing             David (@dbu)
 RoutingAuto         Dan (@dantleech)
 Testing             Wouter (@WouterJ)
 Resource            
