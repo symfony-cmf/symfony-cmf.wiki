@@ -18,3 +18,5 @@ Hunt down everything deprecated and remove it.
 ## Abandon unused Bundles
 
 We should try to cut down on the number of bundles we support, to allow us to focus better. If new people turn up and volunteer to maintain something we can't maintain anymore, all the better.
+
+See [CMF-Packages] for the list of what will become unmaintained.
