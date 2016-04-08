@@ -1,0 +1,51 @@
+Maintained Packages
+-------------------
+
+These packages are actively maintained by the Symfony CMF team. The lead
+maintainer is the responsible for releasing new versions and leading
+development for the package.
+
+==================  ====================
+Package             Lead Maintainer
+==================  ====================
+*Bundles*
+----------------------------------------
+BlockBundle         
+CoreBundle          
+ContentBundle       
+CreateBundle        Wouter (@WouterJ)
+MenuBundle
+ResourceBundle      
+ResourceRestBundle  
+RoutingBundle       
+RoutingAutoBundle   
+SeoBundle           Max (@ElectricMaxxx)
+TreeBrowserBundle   Wouter (@WouterJ)
+*Components*
+----------------------------------------
+Routing
+RoutingAuto
+Testing             Wouter (@WouterJ)
+Resource
+*Misc*
+----------------------------------------
+Slugifier API
+CMF Sandbox 
+Standard Edition    Wouter (@WouterJ)
+Symfony CMF
+==================  ====================
+
+Abandoned Packages
+------------------
+
+In order to provide better support for the maintained packages, the following
+packages will not recieve new features. To support legacy applications, security
+and bug fixes will still be released. If you are willing to become part of the
+Symfony CMF team and are willing to lead development for one of these packages,
+join #symfony-cmf on IRC or send a mail to the
+`mailing list <https://groups.google.com/forum/#!forum/symfony-cmf-devs>`_.
+
+* SearchBundle 
+* MediaBundle 
+* SimpleCmsBundle 
+* BlogBundle (*no stable version available*)
