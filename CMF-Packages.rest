@@ -14,25 +14,25 @@ BlockBundle
 CoreBundle          
 ContentBundle       
 CreateBundle        Wouter (@WouterJ)
-MenuBundle
+MenuBundle          
 ResourceBundle      
 ResourceRestBundle  
 RoutingBundle       
 RoutingAutoBundle   
-SeoBundle           Max (@ElectricMaxxx)
+SeoBundle           
 TreeBrowserBundle   Wouter (@WouterJ)
 *Components*
 ----------------------------------------
-Routing
-RoutingAuto
+Routing             
+RoutingAuto         
 Testing             Wouter (@WouterJ)
-Resource
+Resource            
 *Misc*
 ----------------------------------------
-Slugifier API
-CMF Sandbox 
+Slugifier API       
+CMF Sandbox         
 Standard Edition    Wouter (@WouterJ)
-Symfony CMF
+Symfony CMF         
 ==================  ====================
 
 Abandoned Packages
