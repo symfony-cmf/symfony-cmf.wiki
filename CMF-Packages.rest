@@ -32,7 +32,7 @@ Resource
 Slugifier API       
 CMF Sandbox         
 Standard Edition    Wouter (@WouterJ)
-Symfony CMF         
+symfony-cmf         David (@dbu)
 ==================  ====================
 
 Abandoned Packages
