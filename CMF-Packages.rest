@@ -18,7 +18,7 @@ MenuBundle
 ResourceBundle      
 ResourceRestBundle  
 RoutingBundle       
-RoutingAutoBundle   
+RoutingAutoBundle   Dan (@dantleech)
 SeoBundle           
 TreeBrowserBundle   Wouter (@WouterJ)
 *Components*
