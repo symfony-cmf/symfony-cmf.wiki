@@ -24,7 +24,7 @@ TreeBrowserBundle   Wouter (@WouterJ)
 *Components*
 ----------------------------------------
 Routing             
-RoutingAuto         
+RoutingAuto         Dan (@dantleech)
 Testing             Wouter (@WouterJ)
 Resource            
 *Misc*
