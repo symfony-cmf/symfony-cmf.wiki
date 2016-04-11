@@ -15,11 +15,11 @@ CoreBundle          David (@dbu)
 ContentBundle       
 CreateBundle        Wouter (@WouterJ)
 MenuBundle          
-ResourceBundle      
-ResourceRestBundle  
+ResourceBundle      Max (@electricmaxxx)
+ResourceRestBundle  Max (@electricmaxxx)
 RoutingBundle       David (@dbu)
 RoutingAutoBundle   Dan (@dantleech)
-SeoBundle           
+SeoBundle           Max (@electricmaxxx)
 TreeBrowserBundle   Wouter (@WouterJ)
 *Components*
 ----------------------------------------
