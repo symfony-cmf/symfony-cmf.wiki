@@ -1,0 +1,1 @@
+This page will propose standards for CMF 2.0
