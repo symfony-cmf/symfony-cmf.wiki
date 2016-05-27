@@ -7,24 +7,25 @@ See also [[Future ideas]] for some older discussion what could be done.
 ### Standards
 
 1. Library file structure: use src/ and test/ directories.
-3. Drop PHP 5.4 support
-  1. Use of separate libraries for heavy integrations
-  2. Use of ::class
-  3. New array syntax.
-4. Removing the %parameters% from the DI XML files
-5. Minimum Symfony version: 2.8/3.0, 2.7 if possible.
-6. Use PSR-4
-7. Unbundle Sonata admin, provide form types for CMF models.
-8. Weed out deprecated things.
+1. Use of separate libraries for heavy integrations
+4. Removing the class parameters from the DI XML files
 
 ### Features / Actions
 
 1. REST interfaces.
-2. Abandon unused bundles.
 
 ## Notes
 
 ### Standards
+
+#### 3. Bump PHP requirement to ^5.5.6
+
+This means that new packages can use:
+
+  * Use of ::class
+  * New array syntax.
+
+Current code **cannot be updated** (as it causes many merge conflicts). These packages will be updated completely to PHP 5.5 as soon as CMF 1.x support is dropped (which is planned for [May 2018](http://symfony.com/roadmap?version=2.7#checker)).
 
 #### 5. Symfony 3.x support
 
