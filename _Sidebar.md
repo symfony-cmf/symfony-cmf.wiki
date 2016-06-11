@@ -1,2 +1,3 @@
 - [Future Ideas](https://github.com/symfony-cmf/symfony-cmf/wiki/Future-ideas)
-- [Release 2.0 planning](https://github.com/symfony-cmf/symfony-cmf/wiki/Release-2.0)
+- [Release 2.0 Planning](https://github.com/symfony-cmf/symfony-cmf/wiki/Release-2.0)
+- [CMF Packages](https://github.com/symfony-cmf/symfony-cmf/wiki/CMF-Packages)
