@@ -2,6 +2,15 @@
 
 See also [[Future ideas]] for some older discussion what could be done.
 
+## State
+
+See the milestones of each repository:
+
+* https://github.com/symfony-cmf/core-bundle/milestone/5
+* https://github.com/symfony-cmf/routing-bundle/milestone/5
+* https://github.com/symfony-cmf/content-bundle/milestone/4
+* https://github.com/symfony-cmf/menu-bundle/milestone/3 (already has a 2.0 version but that version does not support symfony 3)
+
 ## Proposal
 
 ### Standards
