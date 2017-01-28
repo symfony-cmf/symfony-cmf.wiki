@@ -19,7 +19,7 @@ Package Release Checklist
 When releasing a stable minor or major version, also do:
 
  * [ ] Create a new maintaince branch from master: `git branch 2.0 origin/master`
- * [ ] Update `branch-alias` in `composer.json` to the new dev version (e.g. `2.1`)
+ * [ ] Update `branch-alias` in `composer.json` to the new dev version (e.g. `2.1`) **in the master branch**
 
 Application Release Checklist
 ---
