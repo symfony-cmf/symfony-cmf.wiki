@@ -7,6 +7,8 @@ This page contains checklists CMF maintainers can/should follow when releasing n
 Package Release Checklist
 ---
 
+ * [ ] Check the package milestone on GitHub and make sure the milestone is empty
+ * [ ] Check the open issues and pull requests: There should be no important bugs pending for a fix
  * [ ] Add the version to the CHANGELOG file
  * [ ] Make sure `minimum-stability` is correctly set in `composer.json` (correctly means: `RC` when tagging an RC version, `stable` when tagging a stable version)
  * [ ] Check if the Travis config includes `DEPS=low`, `DEPS=dev` and all supported Symfony versions in between.
