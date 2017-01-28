@@ -16,6 +16,11 @@ Package Release Checklist
  * [ ] Tag a **signed** release on the terminal: `git tag -s 2.0.1` (without `v` prefix), Tag message: `Released 2.0.1`
  * [ ] Create a release on GitHub (go to the releases page, "Draft a new release" and create a release for the new tag)
 
+When releasing a stable minor or major version, also do:
+
+ * [ ] Create a new maintaince branch from master: `git branch 2.0 origin/master`
+ * [ ] Update `branch-alias` in `composer.json` to the new dev version (e.g. `2.1`)
+
 Application Release Checklist
 ---
 
