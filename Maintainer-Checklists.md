@@ -49,7 +49,7 @@ Release CMF packages following [Package Release Checklist](#package-release-chec
  * [ ] BlockBundle
  * [ ] SonataPhpcrAdminIntegrationBundle
 
-After releasing all packages, release the Symfony CMF apps:
+After releasing all packages, release the Symfony CMF apps following the [Application Release Checklist](#application-release-checklist):
 
  * [ ] Standard Edition
  * [ ] CMF sandbox
