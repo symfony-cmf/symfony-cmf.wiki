@@ -40,6 +40,7 @@ Release CMF packages following [Package Release Checklist](#package-release-chec
  * [ ] Routing
  * [ ] RoutingAuto
  * [ ] Resource
+ * [ ] Slugifier API
 
 <!-- -->
 
