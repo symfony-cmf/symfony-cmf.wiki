@@ -1,4 +1,4 @@
-Disclaimer: This is currently a loosly list of ideas, which needs to be completed
+Disclaimer: This is currently a loosly list of ideas (of @electricmaxxx), which needs to be completed
 
 ### Hierarchy Restrictions
 
