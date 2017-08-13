@@ -46,3 +46,8 @@ We still can keep branches on the many repos. We "import" them into the mono rep
 * * ToDo: Get complete test suites running
 * * ToDo: cleant `.travis.yml` the Sylius way
 * [ ] Implement workflow in Webhooks using the existing scripts
+* [ ] `splitt.sh` instead of own scripts
+
+# Way to get it live
+
+The current work completely is on a separate organisation not to destroy the original repositories. At the end i would have a working mono repo including test setup and sync setup. This repo will replace the actual `symfony-cmf/symfony-cmf` repo and feed all maintained repos, which should be read-only then.
