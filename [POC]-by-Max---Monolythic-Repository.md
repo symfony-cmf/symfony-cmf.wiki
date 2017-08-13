@@ -38,13 +38,13 @@ We still can keep branches on the many repos. We "import" them into the mono rep
 
 * [x] create a mono repo and pull all repositories
 * * ToDo: add/pull without merge commits
-* [x] Script to pull a specific branch of a remote repo into the mono repo on a specific branch ther
-* * ToDo: when new, do a `add` instead of a `pull`
-* * ToDo: Sync branches, create prefixed branch on mono repo if does not exist, pull on that
+* Script to pull a specific branch of a remote repo into the mono repo on a specific branch ther
+* * [ ] ToDo: when new, do a `add` instead of a `pull`
+* * [ ] ToDo: Sync branches, create prefixed branch on mono repo if does not exist, pull on that
 * [x] Script to push a directory on a specific branch to a remote repo on a specif branch
-* [ ] Travis Testing
-* * ToDo: Get complete test suites running
-* * ToDo: cleant `.travis.yml` the Sylius way
+* Travis Testing
+* * [ ] ToDo: Get complete test suites running
+* * [ ] ToDo: clean `.travis.yml` the Sylius way
 * [ ] Implement workflow in Webhooks using the existing scripts
 * [ ] `splitt.sh` instead of own scripts
 
