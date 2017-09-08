@@ -1,5 +1,3 @@
-# Roadmap for 2.1
-
 We decided to do a quick and short release aproximately one month after symfony anounces Symfony 4.0. So we would like to do some changes to be completely compatible with Symfony 4.0 and each of us could add/chose one or more tasks he will definetly finalize until november.
 
 ## Symfony 4.0
