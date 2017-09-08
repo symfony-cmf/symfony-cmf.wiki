@@ -4,9 +4,17 @@ We decided to do a quick and short release aproximately one month after symfony 
 
 In general our code is tested on Symfony 3.3 so it should work with Symfony 4.0 at all. What we should do are quick fixes on best practice and add flex support for our bundles. Symfoyn itself is on its way to create a checklist https://github.com/symfony/symfony-docs/issues/8371
 
-## Task Electrimaxxx - REST interface on content-bundle
+## Task electrimaxxx - REST interface on content-bundle
 
 Since years we dream of having a complete REST interface on content-bundle. That means we are able to POST, PATCH and DELETE on routes of our content object, that we currently call by GET only. Having those routes we have to adjust our route enhancer to do method aware action matches.
+
+## Task dbu - ???
+
+tbd. or delete
+
+## Task WouterJ - ???
+
+tbd. or delete
 
 
 
