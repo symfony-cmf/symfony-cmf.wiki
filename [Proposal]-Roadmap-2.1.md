@@ -4,7 +4,7 @@ We decided to do a quick and short release aproximately one month after symfony 
 
 ## Symfony 4.0
 
-In general our code is tested on Symfony 3.3 so it should work with Symfony 4.0 at all. What we should do are quick fixes on best practice and add flex support for our bundles.
+In general our code is tested on Symfony 3.3 so it should work with Symfony 4.0 at all. What we should do are quick fixes on best practice and add flex support for our bundles. Symfoyn itself is on its way to create a checklist https://github.com/symfony/symfony-docs/issues/8371
 
 ## Task Electrimaxxx - REST interface on content-bundle
 
