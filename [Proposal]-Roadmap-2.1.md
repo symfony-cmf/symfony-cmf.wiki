@@ -1,3 +1,19 @@
+# Roadmap for 2.1
+
+We decided to do a quick and short release aproximately one month after symfony anounces Symfony 4.0. So we would like to do some changes to be completely compatible with Symfony 4.0 and each of us could add/chose one or more tasks he will definetly finalize until november.
+
+## Symfony 4.0
+
+In general our code is tested on Symfony 3.3 so it should work with Symfony 4.0 at all. What we should do are quick fixes on best practice and add flex support for our bundles.
+
+## Task Electrimaxxx - REST interface on content-bundle
+
+Since years we dream of having a complete REST interface on content-bundle. That means we are able to POST, PATCH and DELETE on routes of our content object, that we currently call by GET only. Having those routes we have to adjust our route enhancer to do method aware action matches.
+
+
+
+# Ideas Section
+
 Disclaimer: This is currently a loosly list of ideas (of @electricmaxxx), which needs to be completed
 
 ### Hierarchy Restrictions
